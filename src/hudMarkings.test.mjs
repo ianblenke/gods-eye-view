@@ -26,6 +26,7 @@ const HUD_FILES = [
   './ui/styles/overlays.css',
   './ui/styles/responsive.css',
   './ui/styles/cockpit.css',
+  './ui/styles/hud-styles.css',
 ];
 
 test('[hud-markings-001] shows no classification marking in a HUD file, in any letter case', () => {
