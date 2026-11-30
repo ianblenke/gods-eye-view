@@ -14,6 +14,11 @@ import {
 import { msg } from '../i18n/marker.js';
 import { AIRCRAFT_CLASS_LABELS } from './aircraftClass.js';
 import { aircraftEmergency } from './aircraftEmergency.js';
+import {
+  VESSEL_CATEGORY_CONTEXT,
+  VESSEL_CATEGORY_LABELS,
+} from './vesselCategoryLabels.js';
+import { vesselCategory } from './vesselTypes.js';
 import { fireDetectionKey } from './firmsLabels.js';
 import { fromDegrees, fromRadians } from '../geo/ellipsoid.js';
 import { horizonFrom } from '../geo/horizon.js';
@@ -177,6 +182,9 @@ const HIDDEN_FACTS = new Set([
   'cetacean',
   // Locator pin placement guides the camera.
   'pinHeightM',
+  // What a vessel's category is read from; the card shows its type.
+  'typeBroad',
+  'virtual',
   // Shown as the card's route line instead.
   'routeOrigin',
   'routeDestination',
@@ -206,9 +214,11 @@ const HIDDEN_FACTS = new Set([
   'emergencySource',
   'emergencyKind',
   'military',
+  // Shown as the card's paragraph instead.
+  'description',
   // Repeats of what another fact already says, and feed bookkeeping.
   'parts',
-  // Controls whether a sighting's position can be shared.
+  // Controls whether a sighting's or an aircraft's position can be shared.
   'positionUnconfirmed',
   'roads',
   'link',
@@ -380,6 +390,14 @@ const finite = (value) =>
     : Number.isFinite(Number(value))
       ? Number(value)
       : null;
+
+/**
+ * The record field that tells a layer's kinds of item apart; the card names
+ * the kind, so the field is not listed as a fact too.
+ */
+const RECORD_KIND_FIELDS = Object.freeze({
+  'telegeography-submarine-cables': 'feature',
+});
 
 /** Items a layer lists beside its main kind, told apart by a record field. */
 const RECORD_KINDS = Object.freeze({
@@ -569,8 +587,22 @@ const CODE_WORDS = Object.freeze({
 export function codeWord(field, code) {
   return CODE_WORDS[field]?.[text(code)] || '';
 }
+/** The catalog context a station category translates in, by its scale (as the Weather card does). */
+const BAND_CONTEXTS = Object.freeze({
+  'US AQI': 'US AQI category',
+  'PM2.5': 'EEA hourly quality',
+  PM10: 'EEA hourly quality',
+  O3: 'EEA hourly quality',
+  NO2: 'EEA hourly quality',
+  SO2: 'EEA hourly quality',
+  CO: 'EEA hourly quality',
+});
 /** Code words whose English means something else elsewhere in the catalog. */
-const CODE_CONTEXTS = Object.freeze({ 'motion:stopped': 'vehicle motion' });
+const CODE_CONTEXTS = Object.freeze({
+  'motion:stopped': 'vehicle motion',
+  // The card word of an unlisted type, never another screen's plural label.
+  'aircraftClass:unknown': 'aircraft class',
+});
 
 /**
  * Words for the UI to show through t(): `{text, values?, context?, fixed?}`
@@ -717,10 +749,25 @@ export function recordFacts(
     ...Object.keys(record || {}).filter((field) => !FACT_ORDER.includes(field)),
   ];
   for (const field of fields) {
-    if (field.startsWith('__gev') || HIDDEN_FACTS.has(field) || seen.has(field))
+    if (
+      field.startsWith('__gev') ||
+      HIDDEN_FACTS.has(field) ||
+      seen.has(field) ||
+      linksAs(field, record[field])
+    )
       continue;
     seen.add(field);
-    const formatted = formatFact(field, record[field], { nowMs, kind });
+    // A US AQI reads as the Weather card shows it: above 500 it is "500+"
+    // (the record keeps the computed number).
+    const scale = text(record.scale);
+    const formatted =
+      field === 'value' && scale === 'US AQI' && Number(record.value) > 500
+        ? { value: '500+' }
+        : field === 'band' && BAND_CONTEXTS[scale] && text(record.band)
+          ? said(text(record.band), text(record.band), null, {
+              context: BAND_CONTEXTS[scale],
+            })
+          : formatFact(field, record[field], { nowMs, kind });
     if (!formatted) continue;
     if (formatted.age !== undefined) {
       observedAgeMs ??= formatted.age;
@@ -729,7 +776,7 @@ export function recordFacts(
     if (facts.length < MAX_FACTS)
       facts.push({
         field,
-        // An index goes by the scale it is on (AQHI, AQI).
+        // An index goes by the scale it is on (US AQI).
         label:
           (field === 'value' && text(record.scale)) ||
           FACT_LABELS[field] ||
@@ -757,6 +804,51 @@ function propertyFacts(properties) {
   return recordFacts(keep);
 }
 
+/** Longest description a card shows, in characters. */
+const MAX_DESCRIPTION = 1000;
+
+/**
+ * A record's description (or, for a context-store record, its feature's), as
+ * the card's paragraph, or null.
+ */
+function recordDescription(record, properties) {
+  const said = (
+    text(record?.description) || text(properties?.description)
+  ).replace(/\s+/g, ' ');
+  if (!said) return null;
+  const letters = Array.from(said);
+  return letters.length > MAX_DESCRIPTION
+    ? `${letters
+        .slice(0, MAX_DESCRIPTION - 1)
+        .join('')
+        .trimEnd()}…`
+    : said;
+}
+
+/** A Wikipedia reference's language and title ("en:MAREA", or a title). */
+function wikipediaParts(value) {
+  const wikipedia = text(value);
+  const [lang, ...title] = wikipedia.includes(':')
+    ? wikipedia.split(':')
+    : ['en', wikipedia];
+  // The language part becomes the link's host, so only a language code is
+  // let through.
+  return wikipedia && /^[a-z]{2,3}(-[a-z0-9]+)*$/.test(lang)
+    ? { lang, title: title.join(':') }
+    : null;
+}
+
+/**
+ * Whether a field is one of the card's links (recordLinks) rather than a fact:
+ * a Wikipedia article, a Wikidata item or a web address.
+ */
+function linksAs(field, value) {
+  if (field === 'wikipedia') return Boolean(wikipediaParts(value));
+  if (field === 'wikidata') return /^Q\d+$/.test(text(value));
+  if (field === 'website') return /^https?:\/\//.test(text(value));
+  return false;
+}
+
 /** Reference links a record carries. */
 function recordLinks(record, properties) {
   const flat = {
@@ -767,29 +859,22 @@ function recordLinks(record, properties) {
     ...(record || {}),
   };
   const links = [];
-  const wikipedia = text(flat.wikipedia);
-  if (wikipedia) {
-    const [lang, ...title] = wikipedia.includes(':')
-      ? wikipedia.split(':')
-      : ['en', wikipedia];
-    // The language part becomes the link's host, so only a language code is
-    // let through.
-    if (/^[a-z]{2,3}(-[a-z0-9]+)*$/.test(lang))
-      links.push({
-        kind: 'wikipedia',
-        label: msg('Wikipedia'),
-        href: `https://${lang}.wikipedia.org/wiki/${encodeURIComponent(title.join(':').replace(/ /g, '_'))}`,
-      });
-  }
+  const wikipedia = wikipediaParts(flat.wikipedia);
+  if (wikipedia)
+    links.push({
+      kind: 'wikipedia',
+      label: msg('Wikipedia'),
+      href: `https://${wikipedia.lang}.wikipedia.org/wiki/${encodeURIComponent(wikipedia.title.replace(/ /g, '_'))}`,
+    });
   const wikidata = text(flat.wikidata);
-  if (/^Q\d+$/.test(wikidata))
+  if (linksAs('wikidata', wikidata))
     links.push({
       kind: 'wikidata',
       label: msg('Wikidata'),
       href: `https://www.wikidata.org/wiki/${wikidata}`,
     });
   const website = text(flat.website);
-  if (/^https?:\/\//.test(website))
+  if (linksAs('website', website))
     links.push({ kind: 'website', label: msg('Website'), href: website });
   const geolocationLabel = text(record?.geolocation?.label);
   const geolocationHref = text(record?.geolocation?.href);
@@ -1256,7 +1341,11 @@ export function describeEntity(
     recordPosition(stored) ||
     recordPosition(identity);
   const fromRecord = record
-    ? recordFacts(record, { nowMs, kind: kind.kind })
+    ? recordFacts(record, {
+        nowMs,
+        kind: kind.kind,
+        skip: RECORD_KIND_FIELDS[layerId] ? [RECORD_KIND_FIELDS[layerId]] : [],
+      })
     : null;
   const fromStore = stored ? propertyFacts(stored.properties) : null;
   const facts = [...(fromRecord?.facts || [])];
@@ -1317,9 +1406,13 @@ export function describeEntity(
     aircraftModel:
       kind.kind === 'aircraft' && record
         ? {
-            typeCode: text(record.typeCode ?? record.type) || null,
+            typeCode:
+              text(record.stationType) ||
+              text(record.typeCode ?? record.type) ||
+              null,
             category: record.category ?? null,
             callsign: text(record.callsign) || null,
+            transmitter: record.transmitter === true,
           }
         : null,
     photo: cardPhoto(dataManager, layerId, record),
@@ -1355,6 +1448,9 @@ export function describeEntity(
             }
           : null,
     observedAgeMs: fromRecord?.observedAgeMs ?? null,
+    // What the item's data says it is, as a paragraph; null when it says
+    // nothing.
+    description: recordDescription(record, stored?.properties),
     links: recordLinks(record, stored?.properties),
     observationHref:
       layerId === 'wildlife-sightings' &&
@@ -1747,6 +1843,7 @@ function tallyBy(records, labelOf, { keep = 4 } = {}) {
 
 const AIRCRAFT_CLASS_NAMES = {
   airliner: msg('Airliners'),
+  regionaljet: msg('Airliners'),
   widebody: msg('Widebodies'),
   bizjet: msg('Business jets'),
   light: msg('Light aircraft'),
@@ -1756,13 +1853,17 @@ const AIRCRAFT_CLASS_NAMES = {
   quadjet: msg('Four-engine jets'),
   vehicle: msg('Airport vehicles'),
   station: msg('Ground stations / obstacles'),
+  testtransmitter: msg('Ground stations / obstacles'),
+  // A type the classifier does not know joins the tail.
+  unknown: msg('Other'),
 };
 
 /**
  * What a layer's items are made of, for Context: one or two ways of splitting
  * them, each a list of labelled counts that add up to `total`. Aircraft split
  * into civilian in the air, military in the air and on the ground, then by
- * type of aircraft; vessels by type of ship; satellites by class; earthquakes
+ * type of aircraft; vessels by category (the vessels row's chips), then by
+ * type of ship; satellites by class; earthquakes
  * by magnitude. Counts cover the records the layer hands out (it may cap
  * them), inside `rect` when one is given.
  * @param {object} dataManager
@@ -1810,6 +1911,25 @@ export function layerBreakdown(dataManager, layerId, { rect = null } = {}) {
       ),
     });
   } else if (kind === 'vessel') {
+    splits.push({
+      title: msg('Category'),
+      parts: tallyBy(
+        records,
+        (record) =>
+          VESSEL_CATEGORY_LABELS[
+            vesselCategory({
+              type: record.shipType,
+              typeBroad: record.typeBroad,
+              mmsi: record.mmsi,
+              destination: record.destination,
+              virtual: record.virtual,
+            })
+          ],
+        // Every category its own row, as its chip: a folded tail would join
+        // the Other category's row and differ from the Other chip.
+        { keep: Infinity },
+      ).map((part) => ({ ...part, context: VESSEL_CATEGORY_CONTEXT })),
+    });
     splits.push({
       title: msg('Type'),
       parts: tallyBy(records, (record) => shipTypeName(record.shipType)),
