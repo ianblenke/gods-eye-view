@@ -685,17 +685,17 @@
     "change": "upstream-sync-11"
   },
   "cctv-card-frames-001": {
-    "hash": "39d5892ccffb941d3e2c094a86764359092746c27fcb6e86defce7a586677a2e",
+    "hash": "9e80dec190b3b3ca15c88fa9962267de4171e9ab75e106ecedca1dcd98805c3f",
     "since": "2026-12-01",
     "change": "upstream-sync-14"
   },
   "cctv-card-frames-002": {
-    "hash": "945c1bc68e46d45ce45aa31e171467f4a2dee8b90335f8a56a73dd585bcacfdc",
+    "hash": "8423b266eba61f96c024a8021fca9557fabd95f4effbf71c68caa6ea080e37c4",
     "since": "2026-12-01",
     "change": "upstream-sync-14"
   },
   "cctv-card-frames-003": {
-    "hash": "f355f99d136374e6e89df6f5435a6e11ba031699adecc04214a66009c7bd5fc0",
+    "hash": "a3be700079c174e734fec470a6c8f5209ed52e4b4e5700faaf1c6d18e5a7cbfa",
     "since": "2026-12-01",
     "change": "upstream-sync-14"
   },
