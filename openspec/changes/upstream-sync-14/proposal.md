@@ -25,6 +25,7 @@ Upstream has more commits after that point. A large cleanup and a large feature 
 
 - `beemaps-frames`, `beemaps-bursts`, `scene-layers`, `up42-scenes-layer` and `skywatch-scenes-layer`: each layer tells the panel about a change through the panel handle.
 - `coverage-gate`: each test run loads the catalog loader.
+- `hud-markings`: the HUD shows no classification text of a host.
 - `qa-scripts`: the register checks 116 scripts.
 
 ## Impact

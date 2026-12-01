@@ -21,6 +21,7 @@
 - [x] 1.19 Write the test of directions-source-001.
 - [x] 1.20 Search the merged tree for breaks of fork behaviour that no test finds.
 - [x] 1.21 Write the test of coverage-gate-102.
+- [x] 1.22 Write the test of hud-markings-005.
 
 ## 2. Host evidence
 

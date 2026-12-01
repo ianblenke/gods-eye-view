@@ -37,6 +37,7 @@ For the panel handle, the upstream catalog tests failed before the fix. The fork
 - A layer does not keep the panel handle: the test of the panel notice of that layer fails.
 - A layer calls the handle in `destroy`: the test of the panel notice of that layer fails.
 - The gate imports a loader file that the project does not have: the test of `coverage-gate-102` fails.
+- The HUD view shows the classification text of a host: the test of `hud-markings-005` fails.
 - The file `hud-styles.css` has a classification marking: the test of `hud-markings-001` fails.
 - The gate does not import the catalog loader: the test of `coverage-gate-108` fails.
 - The route source does not call the global `fetch` function: the test of `directions-source-001` fails.

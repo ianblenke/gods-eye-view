@@ -541,7 +541,7 @@ test('HUD visual styles normalize, persist and update #intel-hud[data-hud-style]
   assert.equal(root.dataset.hudStyle, DEFAULT_HUD_STYLE);
 });
 
-test('setIdentity sets and restores the system line and the accent attribute', async (t) => {
+test('[hud-markings-005] shows no classification text of a host, and sets and restores the system line and the accent attribute', async (t) => {
   const { hud, root } = mount(t);
   await nextTick();
   const initialSystem = root.querySelector('.hud-system').textContent;
