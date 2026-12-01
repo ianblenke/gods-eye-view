@@ -69,7 +69,7 @@
 ## 2. Host evidence
 
 - [ ] 2.1 Run each test file alone in the image.
-- [ ] 2.2 Run `make precheck`.
+- [x] 2.2 Run `make precheck`.
 - [ ] 2.3 Run `make lint`.
 - [ ] 2.4 Run `openspec validate --specs`.
 
