@@ -19,9 +19,14 @@ function harness(t) {
   };
   globalThis.document = {
     hidden: false,
-    createElement: () => ({
-      getContext: () => ({ drawImage: (...args) => draws.push(args) }),
-    }),
+    createElement: () => {
+      const canvas = {
+        getContext: () => ({
+          drawImage: (...args) => draws.push([canvas, ...args]),
+        }),
+      };
+      return canvas;
+    },
   };
   t.after(() => Object.assign(globalThis, kept));
   t.mock.timers.enable({ apis: ['Date', 'setInterval'], now: 1000 });
@@ -46,12 +51,12 @@ function harness(t) {
     },
   });
   const slot = () => ({ frame: null, stamp: 0, failCount: 0, lastAttemptAt: 0 });
-  const fetch = (id, into) =>
-    cards.fetchCardFrame({ camera: { id } }, into, 5000);
+  const fetch = (id, into, options) =>
+    cards.fetchCardFrame({ camera: { id } }, into, 5000, options);
   return { state, cards, images, draws, slot, fetch, ticks: () => ticks };
 }
 
-test('[cctv-card-frames-001] draws a frame that arrives into the slot of the camera', (t) => {
+test('[cctv-card-frames-001] draws a frame that arrives and puts it into the slot of the camera', (t) => {
   const h = harness(t);
   const into = h.slot();
   h.fetch('a', into);
@@ -66,12 +71,14 @@ test('[cctv-card-frames-001] draws a frame that arrives into the slot of the cam
   assert.equal(into.frame.width, 192);
   assert.equal(into.frame.height, 108);
   assert.equal(into.stamp, 1040);
-  assert.deepEqual(h.draws, [[image, 0, 0, 192, 108]]);
+  assert.equal(h.draws.length, 1);
+  assert.equal(h.draws[0][0], into.frame);
+  assert.deepEqual(h.draws[0].slice(1), [image, 0, 0, 192, 108]);
   assert.equal(image.onload, null);
   assert.equal(image.onerror, null);
 });
 
-test('[cctv-card-frames-002] keeps the smallest time between two requests and counts a frame that fails', (t) => {
+test('[cctv-card-frames-002] keeps the smallest time before a request without a user gesture, and counts a frame that fails', (t) => {
   const h = harness(t);
   const into = h.slot();
   h.fetch('a', h.slot());
@@ -79,17 +86,19 @@ test('[cctv-card-frames-002] keeps the smallest time between two requests and co
   h.fetch('b', h.slot());
   t.mock.timers.tick(100);
   h.fetch('c', into);
+  t.mock.timers.tick(50);
+  h.fetch('gesture', h.slot(), { userGesture: true });
   t.mock.timers.tick(200);
   h.fetch('d', h.slot());
   assert.equal(h.state._cardMinFetchSpacingMs, 100);
-  assert.equal(h.state._cardFetchCount, 4);
+  assert.equal(h.state._cardFetchCount, 5);
   h.images[2].onerror();
   assert.equal(into.frame, null);
   assert.equal(into.failCount, 1);
-  assert.equal(h.state._cardFetchInFlightCount, 3);
+  assert.equal(h.state._cardFetchInFlightCount, 4);
 });
 
-test('[cctv-card-frames-003] starts one loop, and the stop detaches each open request', (t) => {
+test('[cctv-card-frames-003] starts one loop, and detaches each open request when it stops the loop', (t) => {
   const h = harness(t);
   h.cards.startCardFrameLoop();
   h.cards.startCardFrameLoop();

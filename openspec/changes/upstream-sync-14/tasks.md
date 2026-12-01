@@ -42,5 +42,5 @@
 - [ ] 3.4 Run the two review agents in each round.
 - [ ] 3.5 Write review.md.
 - [ ] 3.6 Run `make gates CHANGE=upstream-sync-14` on the final tree.
-- [ ] 3.7 Open the pull request.
+- [x] 3.7 Open the pull request.
 - [ ] 3.8 Merge the pull request only when the owner says so.

@@ -46,15 +46,17 @@ For the panel handle, the upstream catalog tests failed before the fix. This cha
 
 CI of the pull request failed with two errors that the runs on the development machine did not show.
 
-- The file `cctv/cards.js` had 74 lines with no coverage, and the ledger allows 64. A test of another file ran the frame request only when its real timer fired in time. Three fork tests now run that code with a controlled clock.
+- The file `cctv/cards.js` had 74 lines with no coverage, and at that time the ledger allowed 64. A test of another file ran the frame request only when its real timer fired in time. Three fork tests now run that code with a controlled clock.
 - The upstream test `airQuality/card.test.mjs` left two live timers. The test file now destroys each layer that it makes, and then waits 500 milliseconds.
 
 Each code change below makes a test fail:
 
 - The canvas gets a different width: the test of `cctv-card-frames-001` fails.
+- The slot gets a copy of the canvas: the test of `cctv-card-frames-001` fails.
 - The code keeps the last time between two requests: the test of `cctv-card-frames-002` fails.
+- The code records the time of a request that a user gesture starts: the test of `cctv-card-frames-002` fails.
 - The loop starts a second timer: the test of `cctv-card-frames-003` fails.
-- The stop does not remove the `src` attribute: the test of `cctv-card-frames-003` fails.
+- The code does not remove the `src` attribute when it stops the loop: the test of `cctv-card-frames-003` fails.
 
 Purpose at archive time of `cctv-card-frames`: Ask for the frame of each camera card and put it into the slot of the camera. Stop each open request with the loop.
 
