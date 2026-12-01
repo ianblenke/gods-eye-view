@@ -135,9 +135,13 @@ test('[coverage-gate-102] loads the Vue loader in each test run when the project
   rmSync(project, { recursive: true, force: true });
   const plain = buildTestRuns({ testFiles: ['src/a.test.mjs'], allocationFiles: [], outDir: '/out' });
   assert.equal(plain[0].args.some((arg) => arg.startsWith('--import=')), false);
+  const bare = mkdtempSync(path.join(tmpdir(), 'gev-no-loader-'));
+  const none = buildTestRuns({ testFiles: ['src/a.test.mjs'], allocationFiles: [], outDir: '/out', imports: loaderImports(bare) });
+  assert.equal(none[0].args.some((arg) => arg.startsWith('--import=')), false);
+  rmSync(bare, { recursive: true, force: true });
 });
 
-test('[coverage-gate-108] loads the catalog loader after the Vue loader in each test run when the project has it', () => {
+test('[coverage-gate-108] loads the catalog loader after the Vue loader in each test run when the project has the catalog loader', () => {
   const project = mkdtempSync(path.join(tmpdir(), 'gev-catalogs-'));
   mkdirSync(path.join(project, 'src/testSupport'), { recursive: true });
   writeFileSync(path.join(project, 'src/testSupport/loadCatalogs.mjs'), '');

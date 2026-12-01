@@ -8,9 +8,9 @@ Upstream has more commits after that point. A large cleanup and a large feature 
 
 - Merge the upstream commit `2f735607f` into the fork in one merge commit.
 - Resolve the 14 conflicts of the merge by hand.
-- Repaint the rows of five fork layers through the panel handle of `init`. Upstream refuses a layer that has `setRowControlsListener`, so the application did not start.
+- Repaint the rows of six fork layers through the panel handle of `init`. Upstream refuses a layer that has `setRowControlsListener`, so the application did not start.
 - Load the translation catalogs in each test run of the gate, as the upstream test runner does.
-- Show no government marking in the HUD. Upstream gives the HUD a default marking again.
+- Show no classification marking of a government in the HUD. Upstream gives the HUD a default marking again.
 - Change the fork tests and some upstream tests to agree with the merged code.
 - Add the backfill scenario `directions-source-001`, because upstream removed the test that ran the default transport.
 - Run the adopt command for each upstream file that the merge brings and that has a coverage gap.
@@ -33,6 +33,8 @@ Rule 23: the change adds one test file that the fork writes: `src/layers/directi
 
 Rule 25: upstream removed the row controls listener. The change writes again the scenarios `beemaps-frames-023`, `beemaps-bursts-030`, `scene-layers-026`, `up42-scenes-layer-028` and `skywatch-scenes-layer-028`. It retires no scenario.
 
+Rule 25: upstream removed the function `refreshLayerStats`. The change writes the test of `layer-lifecycle-002` again and keeps the scenario text.
+
 The change adds no route and no QA script of the fork.
 
 ## Known limits and later changes
@@ -40,4 +42,5 @@ The change adds no route and no QA script of the fork.
 - Known limit `host-identity`: Upstream lets a host program set a HUD classification text. The fork keeps the value and shows it nowhere.
 - Known limit `dead-style`: The upstream file `hud-styles.css` has rules for the removed HUD element. They have no effect.
 - Known limit `leak-record`: The record `openspec/trace/upstream-test-findings.json` gets 2 more upstream test files with a live timer. The record has no end date.
+- Known limit `catalog-coverage`: The catalog loader runs in each test process. So some lines of the i18n modules have coverage with no test of their results.
 - Known limit `later-upstream`: Upstream has more commits after `2f735607f`. Later syncs merge them.

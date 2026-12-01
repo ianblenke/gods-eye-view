@@ -242,7 +242,7 @@ These events are a status answer, a press, an answer of a request, the end of a 
 Origin: spec-first
 
 #### Scenario: Tell the panel about each change `beemaps-bursts-030`
-- **WHEN** a test gives `init` a panel handle that counts its calls, and then makes each change of the list below
+- **WHEN** a test sets a row controls listener and then makes each change of the list below
 - **THEN** a status answer calls the listener once
 - **AND** a press of "quote" calls it when the request starts and when the answer arrives, and a press with no box calls it once
 - **AND** a press of "list" calls it when the request starts and when the answer arrives
@@ -250,7 +250,7 @@ Origin: spec-first
 - **AND** a press of the Confirm chip calls it when the request starts and when the answer arrives
 - **AND** a press of "cancel" without a quote, a press while another request is open and a press after `disable` call it zero times
 - **AND** `enable`, `disable` and `destroy` call the listener zero times
-- **AND** after `destroy`, no press and no `update` call the panel handle
+- **AND** after `setRowControlsListener(null)` no change calls a listener
 
 ### Requirement: Browser source
 The browser source MUST send the requests of the layer to the four burst routes. It MUST NOT retry a request. It MUST classify the answer of a confirm request.

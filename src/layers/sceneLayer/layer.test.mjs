@@ -827,7 +827,7 @@ for (const S of SERVICES) {
     assert.equal(h.layer.getStats().count, 0);
   });
 
-  test(`[scene-layers-026] ${S.label}: calls the listener for a search, an update, a press with no box, a selection and the end of a thumbnail request`, async () => {
+  test(`[scene-layers-026] ${S.label}: tells the panel for a search, an update, a press with no box, a selection and the end of a thumbnail request`, async () => {
     const where = { at: Cesium.Cartesian3.fromDegrees(10, 60) };
     const h = harness({ pick: () => where.at });
     let calls = 0;

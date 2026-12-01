@@ -786,7 +786,7 @@ test('[skywatch-scenes-layer-027] aborts a search and a status request in flight
   assert.equal(h.layer.getStats().count, 0);
 });
 
-test('[skywatch-scenes-layer-028] calls the listener for a search, an update, a press with no box, a selection and the end of a thumbnail request', async () => {
+test('[skywatch-scenes-layer-028] tells the panel for a search, an update, a press with no box, a selection and the end of a thumbnail request', async () => {
   const where = { at: Cesium.Cartesian3.fromDegrees(10, 60) };
   const h = harness({ pick: () => where.at });
   let calls = 0;

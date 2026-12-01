@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { createDirectionsSource } from './source.js';
 
-test('[directions-source-001] sends the request of a source with no options through the global fetch', async (t) => {
+test('[directions-source-001] sends the request of a source with no options through the global fetch function', async (t) => {
   const fetchMock = t.mock.method(globalThis, 'fetch', async () =>
     Response.json({ ok: true, route: 'one' }),
   );

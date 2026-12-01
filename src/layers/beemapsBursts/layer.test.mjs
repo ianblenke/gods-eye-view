@@ -1734,14 +1734,21 @@ test('[beemaps-bursts-030] tells the panel zero times for presses after disable'
 test('[beemaps-bursts-030] tells the panel zero times after destroy', async () => {
   const h = harness();
   await h.ready();
-  const n = h.notices();
   const quote = h.chip('quote').onClick;
   const list = h.chip('list').onClick;
-  h.layer.destroy();
   await quote();
-  await list();
+  h.unlock();
+  const presses = [
+    quote,
+    list,
+    h.chip('cancel').onClick,
+    h.confirmChip().onClick,
+  ];
+  const before = h.notices();
+  h.layer.destroy();
+  for (const press of presses) await press();
   await h.layer.update();
-  assert.equal(h.notices(), n);
+  assert.equal(h.notices(), before);
 });
 
 test('[beemaps-bursts-002] sends no confirm request when enable is called again while a quote is shown', async () => {
@@ -2322,7 +2329,7 @@ test('[beemaps-bursts-002] sends no confirm request when the layer is destroyed 
   assert.equal(h.calls.confirm.length, 0);
 });
 
-test('[beemaps-bursts-030] calls the listener zero times for enable, disable and destroy', async () => {
+test('[beemaps-bursts-030] tells the panel zero times for enable, disable and destroy', async () => {
   const h = harness();
   h.layer.init(h.viewer, { panel: h.panel });
   const n = h.notices();

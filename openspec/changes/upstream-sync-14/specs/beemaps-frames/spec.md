@@ -37,6 +37,6 @@ Origin: spec-first
 
 #### Scenario: Tell the panel about each change `beemaps-frames-023`
 - **WHEN** a test gives `init` a panel handle, and then presses the chip
-- **THEN** the handle is called when the request starts and when it ends, and when `update` ends
+- **THEN** the layer calls the handle when the request starts and when it ends, and when `update` ends
 - **AND** a press that has no box calls the handle once
 - **AND** after `destroy`, no press and no `update` call the handle

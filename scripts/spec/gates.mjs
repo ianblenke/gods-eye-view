@@ -96,7 +96,7 @@ export function localEnvFiles(root, tracked) {
     .sort();
 }
 
-/** The loaders that each test run imports: the Vue loader and the catalog loader, when the project has them. */
+/** The loaders that each test run imports: the Vue loader and the catalog loader, each one when the project has it. */
 export function loaderImports(root) {
   return ['./build/registerVue.js', './src/testSupport/loadCatalogs.mjs'].filter((file) =>
     existsSync(path.join(root, file)),

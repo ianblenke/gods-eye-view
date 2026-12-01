@@ -1,0 +1,46 @@
+## Context
+
+Upstream main is later than `2f735607f`. The shared ancestor with the fork is `7646568a9`, the last commit of the thirteenth sync.
+
+## Decisions
+
+### D1: Stop before the large upstream changes
+
+The merge stops at `2f735607f`. The next upstream commit starts a cleanup of more than 1400 files.
+
+### D2: Use the panel handle
+
+Each of the six fork layers keeps the handle that `init` gets, and calls its `invalidate` function. This is the upstream pattern.
+
+### D3: Keep the HUD rule
+
+The fork gives `_defaultClassification` an empty value. The HUD view of the fork has no classification element. The test of `hud-markings-001` also reads `hud-styles.css`.
+
+### D4: Edits of tests for the merged code
+
+- `layerPanelContract.test.mjs` gives the fork layers Reticulum, GDACS and OSH Systems an answer, so each one can start.
+- `intelHudView.test.mjs` expects no classification element.
+- `layerState.test.mjs` uses the token `8` for the air quality layer, which the fork gave that layer before.
+- `qaRegister.test.mjs` counts 116 scripts.
+- `manager.test.mjs` sends the activity event through the panel handle of a layer.
+
+### D5: One backfill test keeps the coverage
+
+Upstream removed the test that made a route source with no `fetchImpl` option. The file `source.js` did not change. The change adds one test of the fork for it.
+
+Purpose at archive time of `directions-source`: Get a route from the route proxy. Use the transport that the caller gives. With none, use the global fetch function.
+
+### D6: Evidence of the tests
+
+For the panel handle, the upstream catalog tests failed before the fix. The fork tests were written after the code. Each change below makes a test fail:
+
+- A layer does not keep the panel handle: the test of the panel notice of that layer fails.
+- A layer calls the handle in `destroy`: the test of the panel notice of that layer fails.
+- The gate imports a loader file that the project does not have: the test of `coverage-gate-102` fails.
+- The file `hud-styles.css` has a classification marking: the test of `hud-markings-001` fails.
+- The gate does not import the catalog loader: the test of `coverage-gate-108` fails.
+- The route source does not call the global `fetch` function: the test of `directions-source-001` fails.
+
+## Risks
+
+An upstream change to a shape that a fork layer reads can break the layer while the tests pass. A search agent that only reads then searched the tree at commit `91562e943` for such breaks. It found the row listener fault and the HUD banner fault.
