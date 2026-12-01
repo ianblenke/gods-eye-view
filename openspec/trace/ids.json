@@ -365,7 +365,7 @@
     "change": "beemaps-burst-panel"
   },
   "beemaps-bursts-030": {
-    "hash": "860856a69523f7a8a161d78761f12ef7cc48c931b3988e4c0fbae3cd5bd5cc73",
+    "hash": "2aa0fe86fc78685880e4a37817f847e7ad914b1fc5a6ccaf02f5bb649d4ca506",
     "since": "2026-10-16",
     "change": "beemaps-burst-panel"
   },
@@ -480,7 +480,7 @@
     "change": "beemaps-frames"
   },
   "beemaps-frames-023": {
-    "hash": "709ce09f61195686eb24e445f21103a55d826c6a3d9830d2565178563380061f",
+    "hash": "7ed63f8f4bc1a0e6467f6b6e6b5fd74ca67ef9d67fe8a506242af9572fc24400",
     "since": "2026-10-15",
     "change": "beemaps-frames"
   },
@@ -1440,7 +1440,7 @@
     "change": "traffic-timing-child"
   },
   "coverage-gate-102": {
-    "hash": "42759fffc83b612b75a160cbe4c836b02d6b291ff0e2b5d6fbfe73ccfb290670",
+    "hash": "c8bb7622871d4b230d33a76b816469eaa0d0be54a3ee403c2578967e8ae4d786",
     "since": "2026-11-22",
     "change": "upstream-sync-11"
   },
@@ -3303,6 +3303,11 @@
     "hash": "53a95b97bc9d928e6f9c0a4f30917b9d247c5c6cdc35365970ff152976396c47",
     "since": "2026-09-16",
     "change": "remove-classification-banner"
+  },
+  "hud-markings-005": {
+    "hash": "3d9a295099cfd04d85d7f2f0779d44427cd066dd988b10069b296fa26e415434",
+    "since": "2026-12-01",
+    "change": "upstream-sync-14"
   },
   "i18n-catalogs-001": {
     "hash": "9f45eaed366db486fb10967f56ea9c5011db8b53d89871f9946080c9d629831b",

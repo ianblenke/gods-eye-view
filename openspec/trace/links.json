@@ -537,7 +537,6 @@
     "src/layers/beemapsBursts/layer.test.mjs › [beemaps-bursts-029] starts a new timer for the rest of the lock when the timer runs too early"
   ],
   "beemaps-bursts-030": [
-    "src/layers/beemapsBursts/layer.test.mjs › [beemaps-bursts-030] calls the listener zero times for enable, disable and destroy",
     "src/layers/beemapsBursts/layer.test.mjs › [beemaps-bursts-030] tells the panel at the start and at the answer of a confirm, whatever the answer was",
     "src/layers/beemapsBursts/layer.test.mjs › [beemaps-bursts-030] tells the panel at the start and at the answer of a list, for a good and a failed answer",
     "src/layers/beemapsBursts/layer.test.mjs › [beemaps-bursts-030] tells the panel at the start and at the answer of a quote, and once for a view with no box",
@@ -545,6 +544,7 @@
     "src/layers/beemapsBursts/layer.test.mjs › [beemaps-bursts-030] tells the panel once for a status answer, and not for a status that was aborted",
     "src/layers/beemapsBursts/layer.test.mjs › [beemaps-bursts-030] tells the panel zero times after destroy",
     "src/layers/beemapsBursts/layer.test.mjs › [beemaps-bursts-030] tells the panel zero times for a cancel press without a quote",
+    "src/layers/beemapsBursts/layer.test.mjs › [beemaps-bursts-030] tells the panel zero times for enable, disable and destroy",
     "src/layers/beemapsBursts/layer.test.mjs › [beemaps-bursts-030] tells the panel zero times for presses after disable",
     "src/layers/beemapsBursts/layer.test.mjs › [beemaps-bursts-030] tells the panel zero times for presses while another request is open"
   ],
@@ -1596,7 +1596,7 @@
     "src/tooling/spec/gates.test.mjs › [coverage-gate-107] runs at most half of the processors of the machine at the same time, and at least two"
   ],
   "coverage-gate-108": [
-    "src/tooling/spec/gates.test.mjs › [coverage-gate-108] loads the catalog loader after the Vue loader in each test run when the project has it"
+    "src/tooling/spec/gates.test.mjs › [coverage-gate-108] loads the catalog loader after the Vue loader in each test run when the project has the catalog loader"
   ],
   "credential-boundary-001": [
     "src/tooling/bundleCredentials.test.mjs › [credential-boundary-001] a fixture build has only the four allowed sentinels",
@@ -1718,7 +1718,7 @@
     "src/tooling/devServerFiles.test.mjs › [dev-server-files-002] Vite refuses the files of the log and cache folders and loads the files of the app"
   ],
   "directions-source-001": [
-    "src/layers/directions/source.forkBackfill.test.mjs › [directions-source-001] sends the request of a source with no options through the global fetch"
+    "src/layers/directions/source.forkBackfill.test.mjs › [directions-source-001] sends the request of a source with no options through the global fetch function"
   ],
   "director-001": [
     "src/director/document.forkBackfill.test.mjs › [director-001] The export keeps authored text and time",
@@ -4096,6 +4096,9 @@
   ],
   "hud-markings-004": [
     "src/hudMarkings.test.mjs › [hud-markings-004] has no style rule for the removed element"
+  ],
+  "hud-markings-005": [
+    "src/ui/views/intelHudView.test.mjs › [hud-markings-005] shows no classification text of a host, and sets and restores the system line and the accent attribute"
   ],
   "i18n-catalogs-001": [
     "src/i18n/catalog.test.mjs › [i18n-catalogs-001] ar catalog matches the code (npm run i18n)",
@@ -6726,8 +6729,8 @@
     "src/layers/sceneLayer/layer.test.mjs › [scene-layers-025] SkyFi: releases everything on destroy and can initialize again"
   ],
   "scene-layers-026": [
-    "src/layers/sceneLayer/layer.test.mjs › [scene-layers-026] Planet: calls the listener for a search, an update, a press with no box, a selection and the end of a thumbnail request",
-    "src/layers/sceneLayer/layer.test.mjs › [scene-layers-026] SkyFi: calls the listener for a search, an update, a press with no box, a selection and the end of a thumbnail request"
+    "src/layers/sceneLayer/layer.test.mjs › [scene-layers-026] Planet: tells the panel for a search, an update, a press with no box, a selection and the end of a thumbnail request",
+    "src/layers/sceneLayer/layer.test.mjs › [scene-layers-026] SkyFi: tells the panel for a search, an update, a press with no box, a selection and the end of a thumbnail request"
   ],
   "scene-layers-027": [
     "src/layers/sceneLayer/layer.test.mjs › [scene-layers-027] Planet: gives each entity of a selected scene the style of a selected footprint",
@@ -7157,7 +7160,7 @@
     "src/layers/skywatchScenes/layer.test.mjs › [skywatch-scenes-layer-027] releases everything on destroy and can initialize again"
   ],
   "skywatch-scenes-layer-028": [
-    "src/layers/skywatchScenes/layer.test.mjs › [skywatch-scenes-layer-028] calls the listener for a search, an update, a press with no box, a selection and the end of a thumbnail request"
+    "src/layers/skywatchScenes/layer.test.mjs › [skywatch-scenes-layer-028] tells the panel for a search, an update, a press with no box, a selection and the end of a thumbnail request"
   ],
   "skywatch-scenes-layer-029": [
     "src/layers/skywatchScenes/layer.test.mjs › [skywatch-scenes-layer-029] refuses each other parameter and changes nothing",
@@ -8681,7 +8684,7 @@
     "src/layers/up42Scenes/layer.test.mjs › [up42-scenes-layer-027] releases everything on destroy and can initialize again"
   ],
   "up42-scenes-layer-028": [
-    "src/layers/up42Scenes/layer.test.mjs › [up42-scenes-layer-028] calls the listener for a search, an update, a press with no box, a selection and the end of a thumbnail request"
+    "src/layers/up42Scenes/layer.test.mjs › [up42-scenes-layer-028] tells the panel for a search, an update, a press with no box, a selection and the end of a thumbnail request"
   ],
   "up42-scenes-layer-029": [
     "src/layers/up42Scenes/layer.test.mjs › [up42-scenes-layer-029] refuses each other parameter and changes nothing",

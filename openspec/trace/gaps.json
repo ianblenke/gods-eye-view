@@ -43664,7 +43664,6 @@
         "a readout keeps its text node and changes its text": 1,
         "a summary being worked out when the HUD goes is dropped and asked again": 1,
         "a view unmounted leaves the HUD at rest until a mounted view says": 1,
-        "setIdentity overrides and restores the system and accent lines": 1,
         "the HUD store accepts a supplied HUD without visibility notifications": 1,
         "the corners are in the document from mount, before IntelHUD presents them": 1,
         "the first view renders the corners, edges and bottom bar": 1,
