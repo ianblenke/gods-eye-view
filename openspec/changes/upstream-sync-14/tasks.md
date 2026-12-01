@@ -1,0 +1,85 @@
+## 1. Plan, merge and fork edits
+
+- [x] 1.1 Merge the upstream commit `2f735607f`.
+- [x] 1.2 Resolve the 14 conflicts of the merge.
+- [x] 1.3 Remove the default HUD marking, and scan `hud-styles.css` in the test of the markings.
+- [x] 1.4 Repaint the rows of the five fork layers through the panel handle.
+- [x] 1.5 Load the catalog loader in each test run of the gate.
+- [x] 1.6 Change the fork tests and the upstream tests to agree with the merged code.
+- [x] 1.7 Write the test of beemaps-frames-023.
+- [x] 1.8 Keep the tests of these scenarios of `beemaps-frames`: 
+- **WHEN** the layer is enabled and a press gets an answer with 3 frames
+- **THEN** the data source has 3 entities, and the id of each entity is "beemaps:" followed by the , 
+- **WHEN** a press fails after a good answer
+- **THEN** the data source keeps its entities, and the info text starts with the message of the failure
+- **AND** the stats have , 
+- **WHEN** a test disables the layer while a request runs
+- **THEN** the request is aborted, an answer that arrives afterwards changes nothing, and the data source is hidden and has no entity
+- **AND** the stats have , 
+- **WHEN** a test calls , 
+- **WHEN** a test gives .
+- [x] 1.9 Write the test of beemaps-bursts-030.
+- [x] 1.10 Keep the tests of these scenarios of `beemaps-bursts`: 
+- **WHEN** a test gives .
+- [x] 1.11 Write the test of scene-layers-026.
+- [x] 1.12 Keep the tests of these scenarios of `scene-layers`: 
+- **WHEN** the layer is enabled and a press gets an answer with 3 scenes
+- **THEN** the data source has 3 entities for 3 scenes with one ring each
+- **AND** the id of each entity is "<layer>:" followed by the , 
+- **WHEN** a press fails after a good answer
+- **THEN** the data source keeps its entities, the list stays, and the info text starts with the message of the failure
+- **AND** the stats have , 
+- **WHEN** a test disables the layer while a search, a status request and a thumbnail request run
+- **THEN** the layer aborts each request, and an answer that arrives afterwards changes nothing
+- **AND** the data source is hidden and has no entity, and the stats have , 
+- **WHEN** a test calls , 
+- **WHEN** a test gives .
+- [x] 1.13 Write the test of up42-scenes-layer-028.
+- [x] 1.14 Keep the tests of these scenarios of `up42-scenes-layer`: 
+- **WHEN** the layer is enabled and a press gets an answer with 3 scenes
+- **THEN** the data source has 3 entities, and the id of each entity is "up42-scenes:" followed by the , 
+- **WHEN** a press fails after a good answer
+- **THEN** the data source keeps its entities, the list stays, and the info text starts with the message of the failure
+- **AND** the stats have , 
+- **WHEN** a test disables the layer while a search, a status request and a thumbnail request run
+- **THEN** the layer aborts each request, and an answer that arrives afterwards changes nothing
+- **AND** the data source is hidden and has no entity, and the stats have , 
+- **WHEN** a test calls , 
+- **WHEN** a test gives .
+- [x] 1.15 Write the test of skywatch-scenes-layer-028.
+- [x] 1.16 Keep the tests of these scenarios of `skywatch-scenes-layer`: 
+- **WHEN** the layer is enabled and a press gets an answer with 3 scenes
+- **THEN** the data source has 3 entities, and the id of each entity is "skywatch-scenes:" followed by the , 
+- **WHEN** a press fails after a good answer
+- **THEN** the data source keeps its entities, the list stays, and the info text starts with the message of the failure
+- **AND** the stats have , 
+- **WHEN** a test disables the layer while a search, a status request and a thumbnail request run
+- **THEN** the layer aborts each request, and an answer that arrives afterwards changes nothing
+- **AND** the data source is hidden and has no entity, and the stats have , 
+- **WHEN** a test calls , 
+- **WHEN** a test gives .
+- [x] 1.17 Write the test of qa-scripts-023.
+- [x] 1.18 Keep the tests of these scenarios of `qa-scripts`: 
+- **WHEN** the register checks the tracked QA scripts of this repository
+- **THEN** it checks all 116 tracked QA scripts
+- **AND** the register reports no QA error
+- **AND** the script qa-browserEvidence names .
+- [x] 1.19 Write the test of coverage-gate-108.
+
+## 2. Host evidence
+
+- [ ] 2.1 Run each test file alone in the image.
+- [ ] 2.2 Run `make precheck`.
+- [ ] 2.3 Run `make lint`.
+- [ ] 2.4 Run `openspec validate --specs`.
+
+## 3. Lead work in the image
+
+- [ ] 3.1 Check the second parent of the merge commit against the upstream remote.
+- [ ] 3.2 Run the adopt command for each upstream file with a coverage gap.
+- [ ] 3.3 Run `make ratchet CHANGE=upstream-sync-14`.
+- [ ] 3.4 Run the two review agents in each round.
+- [ ] 3.5 Write review.md.
+- [ ] 3.6 Run `make gates CHANGE=upstream-sync-14` on the final tree.
+- [ ] 3.7 Open the pull request.
+- [ ] 3.8 Merge the pull request only when the owner says so.

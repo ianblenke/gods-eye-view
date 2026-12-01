@@ -1,0 +1,41 @@
+## Why
+
+The owner asked on 2026-11-30 to run the fourteenth upstream sync.
+The thirteenth sync merged upstream up to `7646568a9`. This change merges 440 commits, up to the commit `2f735607f`.
+Upstream has more commits after that point. A large cleanup and a large feature start there, so later syncs merge them.
+
+## What Changes
+
+- Merge the upstream commit `2f735607f` into the fork in one merge commit.
+- Resolve the 14 conflicts of the merge by hand.
+- Repaint the rows of five fork layers through the panel handle of `init`. Upstream refuses a layer that has `setRowControlsListener`, so the application did not start.
+- Load the translation catalogs in each test run of the gate, as the upstream test runner does.
+- Show no government marking in the HUD. Upstream gives the HUD a default marking again.
+- Change the fork tests and some upstream tests to agree with the merged code.
+- Run the adopt command for each upstream file that the merge brings and that has a coverage gap.
+
+## Capabilities
+
+### New Capabilities
+
+None.
+
+### Modified Capabilities
+
+- `beemaps-frames`, `beemaps-bursts`, `scene-layers`, `up42-scenes-layer` and `skywatch-scenes-layer`: each layer tells the panel about a change through the panel handle.
+- `coverage-gate`: each test run loads the catalog loader.
+- `qa-scripts`: the register checks 116 scripts.
+
+## Impact
+
+Rule 23: this change adds no code file that the fork writes.
+
+Rule 25: upstream removed the row controls listener. The change writes again the scenarios `beemaps-frames-023`, `beemaps-bursts-030`, `scene-layers-026`, `up42-scenes-layer-028` and `skywatch-scenes-layer-028`. It retires no scenario.
+
+The change adds no route and no QA script of the fork.
+
+## Known limits and later changes
+
+- Known limit `host-identity`: Upstream lets a host program set a HUD classification text. The fork keeps the value and shows it nowhere.
+- Known limit `dead-style`: The upstream file `hud-styles.css` has rules for the removed HUD element. They have no effect.
+- Known limit `later-upstream`: Upstream has more commits after `2f735607f`. Later syncs merge them.

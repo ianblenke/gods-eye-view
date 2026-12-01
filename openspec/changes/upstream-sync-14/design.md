@@ -1,0 +1,28 @@
+## Context
+
+Upstream main is later than `2f735607f`. The shared ancestor with the fork is `7646568a9`, the last commit of the thirteenth sync.
+
+## Decisions
+
+### D1: Stop before the large upstream changes
+
+The merge stops at `2f735607f`. The next upstream commit starts a cleanup of more than 1400 files.
+
+### D2: Use the panel handle
+
+Each of the five fork layers keeps the handle that `init` gets, and calls its `invalidate` function. This is the upstream pattern.
+
+### D3: Keep the HUD rule
+
+The fork gives `_defaultClassification` an empty value. The HUD view of the fork has no classification element. The test of `hud-markings-001` also reads `hud-styles.css`.
+
+### D4: Edits of upstream tests
+
+- `layerPanelContract.test.mjs` gives the fork layers Reticulum, GDACS and OSH Systems an answer, so each one can start.
+- `intelHudView.test.mjs` expects no classification element.
+- `layerState.test.mjs` uses the token `8` for the air quality layer, which the fork gave that layer before.
+- `qaRegister.test.mjs` counts 116 scripts.
+
+## Risks
+
+An upstream change to a shape that a fork layer reads can break the layer while the tests pass. The tasks check this after the merge.
