@@ -258,10 +258,10 @@ Origin: spec-first
 - **AND** the layer can be initialized again after `destroy`
 
 #### Scenario: Tell the panel about each change `beemaps-frames-023`
-- **WHEN** a test gives `init` a panel handle, and then presses the chip
-- **THEN** the layer calls the handle when the request starts and when it ends, and when `update` ends
-- **AND** a press that has no box calls the handle once
-- **AND** after `destroy`, no press and no `update` call the handle
+- **WHEN** a test sets a row controls listener, and then presses the chip
+- **THEN** the listener is called when the request starts and when it ends, and when `update` ends
+- **AND** a press that has no box calls the listener once
+- **AND** after `setRowControlsListener(null)` the listener is not called
 
 ### Requirement: Registration
 The application MUST register the layer in the catalog, the share link, the layer panel and the credits, and MUST keep it out of voice.

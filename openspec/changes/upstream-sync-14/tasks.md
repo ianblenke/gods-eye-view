@@ -22,6 +22,10 @@
 - [x] 1.20 Search the merged tree for breaks of fork behaviour that no test finds.
 - [x] 1.21 Write the test of coverage-gate-102.
 - [x] 1.22 Write the test of hud-markings-005.
+- [x] 1.23 Write the test of cctv-card-frames-001.
+- [x] 1.24 Write the test of cctv-card-frames-002.
+- [x] 1.25 Write the test of cctv-card-frames-003.
+- [x] 1.26 Destroy each layer at the end of `airQuality/card.test.mjs`.
 
 ## 2. Host evidence
 
@@ -35,8 +39,8 @@
 - [x] 3.1 Check the second parent of the merge commit against the upstream remote.
 - [x] 3.2 Run the adopt command for each upstream file with a coverage gap.
 - [x] 3.3 Run `make ratchet CHANGE=upstream-sync-14`.
-- [x] 3.4 Run the two review agents in each round.
-- [x] 3.5 Write review.md.
+- [ ] 3.4 Run the two review agents in each round.
+- [ ] 3.5 Write review.md.
 - [ ] 3.6 Run `make gates CHANGE=upstream-sync-14` on the final tree.
 - [ ] 3.7 Open the pull request.
 - [ ] 3.8 Merge the pull request only when the owner says so.

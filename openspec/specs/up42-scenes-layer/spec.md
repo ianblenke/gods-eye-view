@@ -344,11 +344,11 @@ Origin: spec-first
 - **AND** the layer can initialize again after `destroy`
 
 #### Scenario: Tell the panel about each change `up42-scenes-layer-028`
-- **WHEN** a test gives `init` a panel handle, and then presses the chip
-- **THEN** the layer calls the handle when the search starts and when it ends, and when `update` ends
-- **AND** a press that has no box calls the handle once
-- **AND** a selection calls the handle once, and the end of its thumbnail request calls the handle once more
-- **AND** after `destroy`, no press and no `update` call the handle
+- **WHEN** a test sets a row controls listener, and then presses the chip
+- **THEN** the layer calls the listener when the search starts and when it ends, and when `update` ends
+- **AND** a press that has no box calls the listener once
+- **AND** a selection calls the listener once, and the end of its thumbnail request calls the listener once more
+- **AND** after `setRowControlsListener(null)` the layer does not call the listener
 
 ### Requirement: Scene selection
 The layer MUST select a scene of its answer through the parameter `scene`. It MUST show the thumbnail of the selected scene as one card of the overlay host. It MUST close each image that it does not show now.

@@ -177,6 +177,7 @@
     "src/layers/perimeters/cards.forkBackfill.test.mjs",
     "src/ui/contextActions.forkBackfill.test.mjs",
     "src/layers/directions/source.forkBackfill.test.mjs",
+    "src/layers/cctv/cards.forkBackfill.test.mjs",
     "src/tooling/spec/upstreamFindings.test.mjs",
     "src/voice/panel/nativeActivityBranches.test.mjs",
     "src/voice/panel/observers.forkBackfill.test.mjs",

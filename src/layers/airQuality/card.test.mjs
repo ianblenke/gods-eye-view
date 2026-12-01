@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { createAirQualityLayer } from './index.js';
+import { createAirQualityLayer as makeLayer } from './index.js';
 import { createAirQualitySource } from './providers.js';
 import { interpretHourly } from './interpretation.js';
 import { fromDegrees, toLonLatH } from '../../geo/ellipsoid.js';
@@ -11,6 +11,19 @@ import {
   layerKeyRequirementTooltip,
   presentLayerToggle,
 } from '../../ui/layerPanel.js';
+
+// A fork edit: end each layer and let each short timer run, so that no live
+// timer stays when the test process ends.
+const layers = [];
+const createAirQualityLayer = (...args) => {
+  const layer = makeLayer(...args);
+  layers.push(layer);
+  return layer;
+};
+test.after(async () => {
+  for (const layer of layers) layer.destroy?.();
+  await new Promise((resolve) => setTimeout(resolve, 500));
+});
 
 const ALL = ['PM2.5', 'PM10', 'O3', 'NO2', 'SO2', 'CO'];
 

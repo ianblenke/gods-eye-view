@@ -13,6 +13,8 @@ Upstream has more commits after that point. A large cleanup and a large feature 
 - Show no classification marking of a government in the HUD. Upstream gives the HUD a default marking again.
 - Change the fork tests and some upstream tests to agree with the merged code.
 - Add the backfill scenario `directions-source-001`, because upstream removed the test that ran the default transport.
+- Add the backfill scenarios `cctv-card-frames-001` to `cctv-card-frames-003`. Only a real timer ran that code in other tests, so its coverage was not the same on each machine.
+- Close each layer at the end of the upstream test `airQuality/card.test.mjs`.
 - Run the adopt command for each upstream file that the merge brings and that has a coverage gap.
 
 ## Capabilities
@@ -20,6 +22,7 @@ Upstream has more commits after that point. A large cleanup and a large feature 
 ### New Capabilities
 
 - `directions-source`: the default transport of the route source. It is a backfill.
+- `cctv-card-frames`: the frame requests of the camera cards. It is a backfill.
 
 ### Modified Capabilities
 
@@ -30,7 +33,7 @@ Upstream has more commits after that point. A large cleanup and a large feature 
 
 ## Impact
 
-Rule 23: the change adds one test file that the fork writes: `src/layers/directions/source.forkBackfill.test.mjs`. The change adds it to `openspec/ownership.json`.
+Rule 23: the change adds two test files that the fork writes: `src/layers/directions/source.forkBackfill.test.mjs` and `src/layers/cctv/cards.forkBackfill.test.mjs`. The change adds them to `openspec/ownership.json`.
 
 Rule 25: upstream removed the row controls listener. The change writes again the scenarios `beemaps-frames-023`, `beemaps-bursts-030`, `scene-layers-026`, `up42-scenes-layer-028` and `skywatch-scenes-layer-028`. It retires no scenario.
 
@@ -45,4 +48,5 @@ The change adds no route and no QA script of the fork.
 - Known limit `leak-record`: The record `openspec/trace/upstream-test-findings.json` gets 2 more upstream test files with a live timer. The record has no end date.
 - Known limit `catalog-coverage`: The catalog loader runs in each test process. So some lines of the i18n modules have coverage with no test of their results.
 - Known limit `mutation-record`: Decision D6 names no code change that makes the test of `qa-scripts-023` or of `layer-lifecycle-002` fail.
+- Known limit `ci-timer`: The live timer of `airQuality/card.test.mjs` showed only in CI. No run on the development machine showed it, so the cause of that timer has no proof.
 - Known limit `later-upstream`: Upstream has more commits after `2f735607f`. Later syncs merge them.
