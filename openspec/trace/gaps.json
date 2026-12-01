@@ -181,21 +181,6 @@
       "origin": "upstream-sync-2",
       "since": "2026-10-02"
     },
-    "scripts/build-aircraft-views.mjs": {
-      "loaded": false,
-      "lines": 111,
-      "branches": null,
-      "functions": null,
-      "totals": {
-        "lines": 111,
-        "branches": null,
-        "functions": null
-      },
-      "sha": "ca6ef1cd503ed76333274afef1d6dc6d6d36cc547dea32da61695621443711ba",
-      "untrue": false,
-      "origin": "upstream-sync-13",
-      "since": "2026-11-26"
-    },
     "scripts/build-bright-stars.mjs": {
       "loaded": true,
       "lines": 30,
@@ -825,21 +810,6 @@
       "untrue": false,
       "origin": "gates-coverage-race",
       "since": "2026-10-03"
-    },
-    "scripts/test-blender.mjs": {
-      "loaded": false,
-      "lines": 16,
-      "branches": null,
-      "functions": null,
-      "totals": {
-        "lines": 16,
-        "branches": null,
-        "functions": null
-      },
-      "sha": "59556638e704fb3036d147c2e29d352d68518f4a0ec2faa2fab2f0ac199185fa",
-      "untrue": false,
-      "origin": "upstream-sync-13",
-      "since": "2026-11-26"
     },
     "scripts/track-regression.mjs": {
       "loaded": false,
@@ -2333,7 +2303,7 @@
       "functions": 6,
       "totals": {
         "lines": 955,
-        "branches": 309,
+        "branches": 310,
         "functions": 63
       },
       "sha": "af4cb413a2b18ee678067626d8033917e40bffa2d47826703df7b3c5181f0b6c",
@@ -2731,21 +2701,6 @@
       "origin": "pre-spec",
       "since": "2026-09-15"
     },
-    "server/standalone/vite.config.js": {
-      "loaded": true,
-      "lines": 0,
-      "branches": 1,
-      "functions": 0,
-      "totals": {
-        "lines": 57,
-        "branches": 5,
-        "functions": 2
-      },
-      "sha": "a19e52d7c4b2997de7ed0eb74c9de1153d4264c5889e588325a68132a0b5cafd",
-      "untrue": false,
-      "origin": "pre-spec",
-      "since": "2026-09-15"
-    },
     "src/agent/worldPacket.js": {
       "loaded": true,
       "lines": 4,
@@ -3091,21 +3046,6 @@
       "origin": "upstream-sync-11",
       "since": "2026-11-21"
     },
-    "src/app/layers/cyclones.js": {
-      "loaded": true,
-      "lines": 0,
-      "branches": 1,
-      "functions": 0,
-      "totals": {
-        "lines": 10,
-        "branches": 3,
-        "functions": 1
-      },
-      "sha": "abd7289cd0020791594045ac888520063ab923d2723a1312ea22855d0fa9fe63",
-      "untrue": false,
-      "origin": "upstream-sync-11",
-      "since": "2026-11-21"
-    },
     "src/app/layers/earthquakeRipples.js": {
       "loaded": true,
       "lines": 9,
@@ -3211,21 +3151,6 @@
       "origin": "upstream-sync",
       "since": "2026-09-25"
     },
-    "src/app/layers/militaryInstallations.js": {
-      "loaded": true,
-      "lines": 4,
-      "branches": 2,
-      "functions": 0,
-      "totals": {
-        "lines": 36,
-        "branches": 6,
-        "functions": 3
-      },
-      "sha": "7d400fca6b35dd743f875027f7bb032cc8dd03e6272217f7d5059b8440dd17b8",
-      "untrue": false,
-      "origin": "upstream-sync-2",
-      "since": "2026-10-02"
-    },
     "src/app/layers/perimeters.js": {
       "loaded": true,
       "lines": 0,
@@ -3260,10 +3185,10 @@
       "loaded": true,
       "lines": 0,
       "branches": 1,
-      "functions": 4,
+      "functions": 3,
       "totals": {
         "lines": 23,
-        "branches": 4,
+        "branches": 5,
         "functions": 5
       },
       "sha": "71c8a709023a03d1f68067ae3e920019b6e352d6667d8e49e8302ed2c6efab75",
@@ -3274,11 +3199,11 @@
     "src/app/layers/satellites.js": {
       "loaded": true,
       "lines": 0,
-      "branches": 0,
-      "functions": 1,
+      "branches": 1,
+      "functions": 0,
       "totals": {
         "lines": 29,
-        "branches": 2,
+        "branches": 4,
         "functions": 2
       },
       "sha": "1bcc2174d251551e3b4ade26398f3f959cb9721a5c43a0d3bbf7bf8ad8f253d2",
@@ -3300,36 +3225,6 @@
       "untrue": false,
       "origin": "upstream-sync-11",
       "since": "2026-11-21"
-    },
-    "src/app/layers/streetLevel.js": {
-      "loaded": true,
-      "lines": 0,
-      "branches": 1,
-      "functions": 0,
-      "totals": {
-        "lines": 40,
-        "branches": 7,
-        "functions": 3
-      },
-      "sha": "8641a61451f81906b2a631426e9171511599a0349ac45e12e6dd89af0bda2005",
-      "untrue": false,
-      "origin": "upstream-sync-6",
-      "since": "2026-10-17"
-    },
-    "src/app/layers/submarineCables.js": {
-      "loaded": true,
-      "lines": 0,
-      "branches": 1,
-      "functions": 0,
-      "totals": {
-        "lines": 12,
-        "branches": 3,
-        "functions": 1
-      },
-      "sha": "2f4b59212d205b0c2a06aebb919ea2947ed3bb819fef90d31c39312d8cb41812",
-      "untrue": false,
-      "origin": "upstream-sync",
-      "since": "2026-09-25"
     },
     "src/app/layers/transit.js": {
       "loaded": true,
@@ -3533,7 +3428,7 @@
       "functions": 0,
       "totals": {
         "lines": 2431,
-        "branches": 647,
+        "branches": 648,
         "functions": 82
       },
       "sha": "42c4c66e6c54f478131eaf339e8ac8f6a64083742035e9c29baa98bbf86f6983",
@@ -3848,7 +3743,7 @@
       "functions": 1,
       "totals": {
         "lines": 956,
-        "branches": 302,
+        "branches": 303,
         "functions": 61
       },
       "sha": "8496eba58df9ac53ca6daf00debfdd6ab694d9def0e0fc31f58d8da0561ffc8b",
@@ -3870,21 +3765,6 @@
       "untrue": false,
       "origin": "pre-spec",
       "since": "2026-09-15"
-    },
-    "src/data/aircraftClass.js": {
-      "loaded": true,
-      "lines": 0,
-      "branches": 1,
-      "functions": 0,
-      "totals": {
-        "lines": 491,
-        "branches": 39,
-        "functions": 1
-      },
-      "sha": "701a783b8c801d84c2ce0962757da69249b8b4fecb5ce02b05d3ef4ba166cbf0",
-      "untrue": false,
-      "origin": "gates-coverage-race",
-      "since": "2026-10-03"
     },
     "src/data/aircraftIconLayer.js": {
       "loaded": true,
@@ -3934,7 +3814,7 @@
     "src/data/aircraftMotionRegime.js": {
       "loaded": true,
       "lines": 0,
-      "branches": 11,
+      "branches": 10,
       "functions": 0,
       "totals": {
         "lines": 336,
@@ -4039,7 +3919,7 @@
     "src/data/analystEngine.js": {
       "loaded": true,
       "lines": 47,
-      "branches": 68,
+      "branches": 66,
       "functions": 5,
       "totals": {
         "lines": 1244,
@@ -4073,7 +3953,7 @@
       "functions": 7,
       "totals": {
         "lines": 668,
-        "branches": 226,
+        "branches": 227,
         "functions": 49
       },
       "sha": "91bde72f1b67a81bf093edb7c4adfd09d262120bfcda458e97651b4187a89380",
@@ -4113,12 +3993,12 @@
     },
     "src/data/bhoteKoshiEvent.js": {
       "loaded": true,
-      "lines": 257,
-      "branches": 220,
-      "functions": 20,
+      "lines": 243,
+      "branches": 224,
+      "functions": 17,
       "totals": {
         "lines": 4134,
-        "branches": 1248,
+        "branches": 1266,
         "functions": 234
       },
       "sha": "cd54677d5864e1009dce197edb6a4e61bfc0df2ddaffec3073e905f999ff47c0",
@@ -4204,11 +4084,11 @@
     "src/data/cctvCellCounts.js": {
       "loaded": true,
       "lines": 0,
-      "branches": 3,
+      "branches": 2,
       "functions": 0,
       "totals": {
         "lines": 238,
-        "branches": 86,
+        "branches": 87,
         "functions": 16
       },
       "sha": "1b9b5e3c109b7a8a5ca6bf4c1a5b8bef8f1b117e05ceb4c31937cefc3316cd93",
@@ -4253,7 +4133,7 @@
       "functions": 0,
       "totals": {
         "lines": 531,
-        "branches": 153,
+        "branches": 155,
         "functions": 23
       },
       "sha": "4e2eb1de478e00706b08636618f453a8b02ed695993f6c8282300e58d2c97a54",
@@ -4456,21 +4336,6 @@
       "origin": "pre-spec",
       "since": "2026-09-15"
     },
-    "src/data/displayDelay.js": {
-      "loaded": true,
-      "lines": 0,
-      "branches": 1,
-      "functions": 0,
-      "totals": {
-        "lines": 178,
-        "branches": 31,
-        "functions": 13
-      },
-      "sha": "c1a2a36e9a25dac23d0318bc9759a8bb8e4c8bcaf71c3f3bff847bd09bfcf137",
-      "untrue": false,
-      "origin": "upstream-sync-11",
-      "since": "2026-11-21"
-    },
     "src/data/entityContext.js": {
       "loaded": true,
       "lines": 68,
@@ -4638,13 +4503,13 @@
     },
     "src/data/focusDeemphasis.js": {
       "loaded": true,
-      "lines": 40,
+      "lines": 37,
       "branches": 20,
-      "functions": 5,
+      "functions": 4,
       "totals": {
         "lines": 554,
-        "branches": 98,
-        "functions": 23
+        "branches": 101,
+        "functions": 24
       },
       "sha": "24e93c95277c2363eb3cfc691e9cebc68921939d954bb8b37c96fe7ec07ddf0b",
       "untrue": false,
@@ -4654,11 +4519,11 @@
     "src/data/followed.js": {
       "loaded": true,
       "lines": 3,
-      "branches": 4,
+      "branches": 3,
       "functions": 3,
       "totals": {
         "lines": 172,
-        "branches": 55,
+        "branches": 54,
         "functions": 18
       },
       "sha": "12b03899fe14c106156f69542d40d4ea3068a336a330bc123c8dc61d0b780768",
@@ -5116,21 +4981,6 @@
       "origin": "upstream-sync-11",
       "since": "2026-11-21"
     },
-    "src/data/manager.js": {
-      "loaded": true,
-      "lines": 4,
-      "branches": 0,
-      "functions": 2,
-      "totals": {
-        "lines": 30,
-        "branches": 6,
-        "functions": 7
-      },
-      "sha": "28a3dcd6416547cace9f3a626dc6ac9fbae5530bdf5dbd28645548670a37a233",
-      "untrue": false,
-      "origin": "pre-spec",
-      "since": "2026-09-15"
-    },
     "src/data/militaryAwarenessEngine.js": {
       "loaded": true,
       "lines": 0,
@@ -5228,7 +5078,7 @@
       "functions": 0,
       "totals": {
         "lines": 659,
-        "branches": 156,
+        "branches": 157,
         "functions": 20
       },
       "sha": "a89ecd4f9b518bab87f9c3d9a256e56d774aae13b307f76132fa5914931225dc",
@@ -5283,12 +5133,12 @@
     },
     "src/data/osmOverlays.js": {
       "loaded": true,
-      "lines": 1,
+      "lines": 0,
       "branches": 4,
-      "functions": 1,
+      "functions": 0,
       "totals": {
         "lines": 170,
-        "branches": 46,
+        "branches": 48,
         "functions": 16
       },
       "sha": "a9e4cfc6dafed0ae96ef2ecebbca16eb83b590619230e6781dbd2c1e1d8f9734",
@@ -5318,7 +5168,7 @@
       "functions": 0,
       "totals": {
         "lines": 235,
-        "branches": 90,
+        "branches": 91,
         "functions": 12
       },
       "sha": "399f09f1a153c73dec12d6225a4418e05475b04c84c848277af80f4a02c8fd08",
@@ -6631,21 +6481,6 @@
       "origin": "upstream-sync-14",
       "since": "2026-12-01"
     },
-    "src/layers/airQuality/source.js": {
-      "loaded": true,
-      "lines": 0,
-      "branches": 1,
-      "functions": 1,
-      "totals": {
-        "lines": 110,
-        "branches": 29,
-        "functions": 8
-      },
-      "sha": "cc8234585d466c9b8bd0ef2cd8be68c3f93ca830e15f6449a9dd380d80cce02d",
-      "untrue": false,
-      "origin": "upstream-sync-6",
-      "since": "2026-10-17"
-    },
     "src/layers/airQuality/units.js": {
       "loaded": true,
       "lines": 0,
@@ -6679,11 +6514,11 @@
     "src/layers/aircraft/classification.js": {
       "loaded": true,
       "lines": 0,
-      "branches": 8,
+      "branches": 7,
       "functions": 0,
       "totals": {
         "lines": 167,
-        "branches": 56,
+        "branches": 57,
         "functions": 13
       },
       "sha": "63c25df38dec4b014448368257912eb1e58f2cd6e1b0315d90527a01d7a18900",
@@ -6773,7 +6608,7 @@
       "functions": 1,
       "totals": {
         "lines": 426,
-        "branches": 134,
+        "branches": 136,
         "functions": 30
       },
       "sha": "e79da2dd94487259afbf26f00c925531be5cb7411d26d864c6e2990be85832e3",
@@ -6844,11 +6679,11 @@
     "src/layers/awareness/controls.js": {
       "loaded": true,
       "lines": 13,
-      "branches": 18,
+      "branches": 15,
       "functions": 0,
       "totals": {
         "lines": 248,
-        "branches": 66,
+        "branches": 63,
         "functions": 13
       },
       "sha": "a08e9660443851ca708bd24f9035d9755e379ccd027c99ddfc541843437e8034",
@@ -6863,7 +6698,7 @@
       "functions": 2,
       "totals": {
         "lines": 154,
-        "branches": 57,
+        "branches": 58,
         "functions": 14
       },
       "sha": "e16cfa461f5072231d5293d55c0776a340aa68e0d877924edb4078efda48a987",
@@ -7009,11 +6844,11 @@
     "src/layers/awareness/subject.js": {
       "loaded": true,
       "lines": 24,
-      "branches": 20,
+      "branches": 19,
       "functions": 0,
       "totals": {
         "lines": 606,
-        "branches": 144,
+        "branches": 147,
         "functions": 27
       },
       "sha": "8c0474d2dba4ef138f372f2ae973959e84ae8c81b63d5298d7c54c14f501dce5",
@@ -7054,11 +6889,11 @@
     "src/layers/bikeshare/ingestion.js": {
       "loaded": true,
       "lines": 4,
-      "branches": 7,
+      "branches": 6,
       "functions": 1,
       "totals": {
         "lines": 219,
-        "branches": 47,
+        "branches": 46,
         "functions": 16
       },
       "sha": "5e62f886d88dfbcd86e7fe4b75bd39ba0d4243a7a6258e7e1618b109c0fe1ae6",
@@ -7203,13 +7038,13 @@
     },
     "src/layers/cctv/cards.js": {
       "loaded": true,
-      "lines": 139,
-      "branches": 16,
-      "functions": 8,
+      "lines": 56,
+      "branches": 15,
+      "functions": 4,
       "totals": {
         "lines": 409,
-        "branches": 33,
-        "functions": 16
+        "branches": 53,
+        "functions": 19
       },
       "sha": "3ca0fcd06f2b4112af91a085a678b732a5f5817d067d5a76b1e4b16824dbf8a9",
       "untrue": false,
@@ -7218,12 +7053,12 @@
     },
     "src/layers/cctv/catalog.js": {
       "loaded": true,
-      "lines": 16,
-      "branches": 41,
+      "lines": 12,
+      "branches": 37,
       "functions": 1,
       "totals": {
         "lines": 283,
-        "branches": 116,
+        "branches": 121,
         "functions": 8
       },
       "sha": "29ef288e1bf9dd3fb35c9b1d3d5e3b49fe3c70444b4920dba19c232c5220a18a",
@@ -7253,7 +7088,7 @@
       "functions": 0,
       "totals": {
         "lines": 430,
-        "branches": 136,
+        "branches": 139,
         "functions": 22
       },
       "sha": "9d3f0177852282ccf22e227dfc02510adba89d86b6cf8ed8450099441cb71b95",
@@ -7264,7 +7099,7 @@
     "src/layers/cctv/drawSets.js": {
       "loaded": true,
       "lines": 2,
-      "branches": 6,
+      "branches": 5,
       "functions": 0,
       "totals": {
         "lines": 195,
@@ -7278,13 +7113,13 @@
     },
     "src/layers/cctv/frames.js": {
       "loaded": true,
-      "lines": 106,
-      "branches": 23,
-      "functions": 3,
+      "lines": 33,
+      "branches": 24,
+      "functions": 0,
       "totals": {
         "lines": 432,
-        "branches": 66,
-        "functions": 13
+        "branches": 81,
+        "functions": 14
       },
       "sha": "d2d64803c239c92b9792213d6f07812d2a67a54b8e3e95481570715bfb53efd7",
       "untrue": false,
@@ -7293,8 +7128,8 @@
     },
     "src/layers/cctv/geometry.js": {
       "loaded": true,
-      "lines": 64,
-      "branches": 34,
+      "lines": 60,
+      "branches": 32,
       "functions": 2,
       "totals": {
         "lines": 746,
@@ -7308,13 +7143,13 @@
     },
     "src/layers/cctv/geometryQueue.js": {
       "loaded": true,
-      "lines": 71,
-      "branches": 23,
+      "lines": 34,
+      "branches": 24,
       "functions": 4,
       "totals": {
         "lines": 469,
-        "branches": 77,
-        "functions": 24
+        "branches": 82,
+        "functions": 28
       },
       "sha": "a082bdd732f0738ca25e16f5e1edcd52429d3d3f5bd24a9aaa68f72d075381cd",
       "untrue": false,
@@ -7323,13 +7158,13 @@
     },
     "src/layers/cctv/ground.js": {
       "loaded": true,
-      "lines": 98,
-      "branches": 22,
-      "functions": 3,
+      "lines": 86,
+      "branches": 24,
+      "functions": 2,
       "totals": {
         "lines": 434,
-        "branches": 48,
-        "functions": 17
+        "branches": 52,
+        "functions": 18
       },
       "sha": "17d57c6627cbb06226ed5cb19593e2969a38bb9ff18c0a2381484dfc17587494",
       "untrue": false,
@@ -7338,12 +7173,12 @@
     },
     "src/layers/cctv/health.js": {
       "loaded": true,
-      "lines": 29,
-      "branches": 0,
-      "functions": 1,
+      "lines": 13,
+      "branches": 5,
+      "functions": 0,
       "totals": {
         "lines": 41,
-        "branches": 2,
+        "branches": 11,
         "functions": 2
       },
       "sha": "34e9cc82aaae2219076e6ce879fba5013b4b15fd1f2ed94589e78865a2ac5a0c",
@@ -7383,13 +7218,13 @@
     },
     "src/layers/cctv/ingestion.js": {
       "loaded": true,
-      "lines": 31,
-      "branches": 0,
+      "lines": 19,
+      "branches": 3,
       "functions": 1,
       "totals": {
         "lines": 57,
-        "branches": 2,
-        "functions": 2
+        "branches": 6,
+        "functions": 3
       },
       "sha": "672b9941f74c9fff7ab2b3a771ade4b167f242fdb5cdc0c142461066babe153d",
       "untrue": false,
@@ -7413,13 +7248,13 @@
     },
     "src/layers/cctv/model.js": {
       "loaded": true,
-      "lines": 129,
-      "branches": 19,
-      "functions": 6,
+      "lines": 11,
+      "branches": 24,
+      "functions": 2,
       "totals": {
         "lines": 563,
-        "branches": 83,
-        "functions": 27
+        "branches": 103,
+        "functions": 28
       },
       "sha": "2a9ac596cfa0c2415fb678a9f8c647db70a997c6d83dd96df80a79b77e0a31c6",
       "untrue": false,
@@ -7473,12 +7308,12 @@
     },
     "src/layers/cctv/projection.js": {
       "loaded": true,
-      "lines": 130,
-      "branches": 18,
-      "functions": 10,
+      "lines": 75,
+      "branches": 20,
+      "functions": 7,
       "totals": {
         "lines": 468,
-        "branches": 49,
+        "branches": 57,
         "functions": 25
       },
       "sha": "e18c45ff8534b12a996624f0d6ac9dc6c005f6c6a87c55e7d53eca13b1238e8a",
@@ -7488,12 +7323,12 @@
     },
     "src/layers/cctv/rendering.js": {
       "loaded": true,
-      "lines": 70,
-      "branches": 49,
-      "functions": 6,
+      "lines": 65,
+      "branches": 47,
+      "functions": 5,
       "totals": {
         "lines": 1300,
-        "branches": 423,
+        "branches": 437,
         "functions": 61
       },
       "sha": "599a1740b3194731aec518aff8396005ce0f40e08710b75b01037d39daf9696d",
@@ -7520,10 +7355,10 @@
       "loaded": true,
       "lines": 0,
       "branches": 5,
-      "functions": 1,
+      "functions": 0,
       "totals": {
         "lines": 82,
-        "branches": 24,
+        "branches": 25,
         "functions": 9
       },
       "sha": "b6a3ab33174e974096a133515673d5cae1efe4b13183e77072d3ea5f9ac09890",
@@ -7643,7 +7478,7 @@
       "functions": 0,
       "totals": {
         "lines": 383,
-        "branches": 92,
+        "branches": 93,
         "functions": 26
       },
       "sha": "cb846eb3a673644dddb10b5ea98d3d9ed7e7b03ac19aae7267d5eb004ca0e388",
@@ -7666,21 +7501,6 @@
       "origin": "upstream-sync-11",
       "since": "2026-11-21"
     },
-    "src/layers/droneAirspace/source.js": {
-      "loaded": true,
-      "lines": 0,
-      "branches": 2,
-      "functions": 1,
-      "totals": {
-        "lines": 38,
-        "branches": 13,
-        "functions": 4
-      },
-      "sha": "948009050b86c856d95edc3f9ba4ea99a08f8fa3bd35f21bbf26c1fd89eada77",
-      "untrue": false,
-      "origin": "upstream-sync-11",
-      "since": "2026-11-21"
-    },
     "src/layers/earthquakes/index.js": {
       "loaded": true,
       "lines": 6,
@@ -7688,7 +7508,7 @@
       "functions": 1,
       "totals": {
         "lines": 641,
-        "branches": 170,
+        "branches": 177,
         "functions": 31
       },
       "sha": "b2d8ad8a2dd1d8469970158e1e081a60a4514fa3ab93673e6081ae0a26063609",
@@ -7968,12 +7788,12 @@
     },
     "src/layers/flights/icons.js": {
       "loaded": true,
-      "lines": 9,
+      "lines": 5,
       "branches": 12,
       "functions": 1,
       "totals": {
         "lines": 163,
-        "branches": 31,
+        "branches": 38,
         "functions": 9
       },
       "sha": "003624182c2adaa63145c16bbc03a8da51e2468c57008ccaec53eb93256f1f1f",
@@ -8048,7 +7868,7 @@
       "functions": 0,
       "totals": {
         "lines": 132,
-        "branches": 44,
+        "branches": 46,
         "functions": 4
       },
       "sha": "532347a30e04587304ee4755035a8e70cb1170f0daf2531234697a01512e405f",
@@ -8225,10 +8045,10 @@
       "loaded": true,
       "lines": 0,
       "branches": 1,
-      "functions": 1,
+      "functions": 0,
       "totals": {
         "lines": 81,
-        "branches": 34,
+        "branches": 35,
         "functions": 6
       },
       "sha": "b6d21a9e1ce4a828e213e5949642b8ea7fd33e1975768102ac1c8fac5721f0d5",
@@ -8288,7 +8108,7 @@
       "functions": 2,
       "totals": {
         "lines": 320,
-        "branches": 97,
+        "branches": 99,
         "functions": 24
       },
       "sha": "01e849d038782a4327daed41f12002a5f87748936f312d60b237cbc7e67bd4d5",
@@ -8296,25 +8116,10 @@
       "origin": "pre-spec",
       "since": "2026-09-15"
     },
-    "src/layers/installations/lifecycle.js": {
-      "loaded": true,
-      "lines": 0,
-      "branches": 0,
-      "functions": 1,
-      "totals": {
-        "lines": 98,
-        "branches": 16,
-        "functions": 11
-      },
-      "sha": "69741ccd108835313edbe26742cb33ca9740f97a39bb74b502500bbdedf5f035",
-      "untrue": false,
-      "origin": "pre-spec",
-      "since": "2026-09-15"
-    },
     "src/layers/installations/model.js": {
       "loaded": true,
       "lines": 0,
-      "branches": 4,
+      "branches": 3,
       "functions": 0,
       "totals": {
         "lines": 153,
@@ -8333,7 +8138,7 @@
       "functions": 0,
       "totals": {
         "lines": 329,
-        "branches": 93,
+        "branches": 96,
         "functions": 23
       },
       "sha": "d3fb432db51a27c8201a9a283d608a4c5798134c529c59947c6ac0354a4a349a",
@@ -8374,11 +8179,11 @@
     "src/layers/installations/source.js": {
       "loaded": true,
       "lines": 13,
-      "branches": 11,
+      "branches": 10,
       "functions": 0,
       "totals": {
         "lines": 277,
-        "branches": 103,
+        "branches": 105,
         "functions": 23
       },
       "sha": "4d40904cb738ea0c279f591530a05adab8c52dcbb17b078c6dd1cc6cef3f36ea",
@@ -8448,12 +8253,12 @@
     },
     "src/layers/launches/ingestion.js": {
       "loaded": true,
-      "lines": 17,
-      "branches": 16,
+      "lines": 14,
+      "branches": 14,
       "functions": 2,
       "totals": {
         "lines": 342,
-        "branches": 82,
+        "branches": 81,
         "functions": 20
       },
       "sha": "c17f2b651f5a7395e0bc9d5d9fc9c040d44b0194bb77d50bde928ec0e872f1cf",
@@ -8528,7 +8333,7 @@
       "functions": 0,
       "totals": {
         "lines": 629,
-        "branches": 121,
+        "branches": 137,
         "functions": 26
       },
       "sha": "9a00afacecf7e0aefb04880c40fd9ecacec806bf86dde17cb1faebf0e0b07f89",
@@ -8543,7 +8348,7 @@
       "functions": 3,
       "totals": {
         "lines": 496,
-        "branches": 155,
+        "branches": 156,
         "functions": 51
       },
       "sha": "1190ab005067d93d7a637c896dad6865344c7b470c2e2379c760118a812093a1",
@@ -8705,10 +8510,10 @@
       "loaded": true,
       "lines": 2,
       "branches": 8,
-      "functions": 3,
+      "functions": 1,
       "totals": {
         "lines": 253,
-        "branches": 65,
+        "branches": 67,
         "functions": 29
       },
       "sha": "52ea13492e5617183b68f8357b52803b7aa8e03410d1cddca0a8569897bbbd82",
@@ -8825,10 +8630,10 @@
       "loaded": true,
       "lines": 4,
       "branches": 4,
-      "functions": 5,
+      "functions": 4,
       "totals": {
         "lines": 91,
-        "branches": 10,
+        "branches": 11,
         "functions": 10
       },
       "sha": "8894d9cb9b25427acca47b4c91bbb799564516776c8dbc8f78de222581be90cb",
@@ -8843,7 +8648,7 @@
       "functions": 0,
       "totals": {
         "lines": 161,
-        "branches": 57,
+        "branches": 58,
         "functions": 9
       },
       "sha": "7e58b71fd85b43ca3203bdf09568c4aacc464d01fd91367dc22fe828d8a8d2c1",
@@ -8853,13 +8658,13 @@
     },
     "src/layers/military/lifecycle.js": {
       "loaded": true,
-      "lines": 154,
-      "branches": 9,
-      "functions": 5,
+      "lines": 23,
+      "branches": 7,
+      "functions": 8,
       "totals": {
         "lines": 258,
-        "branches": 13,
-        "functions": 8
+        "branches": 14,
+        "functions": 14
       },
       "sha": "7e910f4617ae525ade7c76828256aa40f753a067937734c0a8af3f23b7e29143",
       "untrue": false,
@@ -9008,7 +8813,7 @@
       "functions": 2,
       "totals": {
         "lines": 826,
-        "branches": 266,
+        "branches": 267,
         "functions": 73
       },
       "sha": "88a7c3225dac410f5c9ee0a829fd272cdbacb1e3b3165588390af45e209466b9",
@@ -9023,7 +8828,7 @@
       "functions": 1,
       "totals": {
         "lines": 366,
-        "branches": 200,
+        "branches": 201,
         "functions": 26
       },
       "sha": "e0811be22ede2cdc1569f4e78ad467031224da2f4fa31a32f6e872936ded61e6",
@@ -9063,9 +8868,9 @@
     },
     "src/layers/osmPlaces/index.js": {
       "loaded": true,
-      "lines": 1,
-      "branches": 5,
-      "functions": 2,
+      "lines": 0,
+      "branches": 4,
+      "functions": 1,
       "totals": {
         "lines": 190,
         "branches": 37,
@@ -9158,7 +8963,7 @@
       "functions": 0,
       "totals": {
         "lines": 266,
-        "branches": 86,
+        "branches": 87,
         "functions": 25
       },
       "sha": "fe275fe77b115b98b78c0138332bb8de91d299802e5211fde7edd29654aa3f91",
@@ -9168,12 +8973,12 @@
     },
     "src/layers/radio/controls.js": {
       "loaded": true,
-      "lines": 15,
-      "branches": 1,
-      "functions": 1,
+      "lines": 0,
+      "branches": 2,
+      "functions": 0,
       "totals": {
         "lines": 119,
-        "branches": 8,
+        "branches": 10,
         "functions": 5
       },
       "sha": "0a50fb06df71b760a20f5f3c685450e8daa907802b524702c218ac5d2b86a05f",
@@ -9188,7 +8993,7 @@
       "functions": 0,
       "totals": {
         "lines": 204,
-        "branches": 81,
+        "branches": 88,
         "functions": 2
       },
       "sha": "df55a06ae7bef5ec5ffdac6a004f772379a9ec9cd27abe5c910c978464a207a6",
@@ -9338,7 +9143,7 @@
       "functions": 2,
       "totals": {
         "lines": 631,
-        "branches": 168,
+        "branches": 169,
         "functions": 45
       },
       "sha": "af535f498364e6a5f1af39cced7fa5550116c3eeaa388567e5b7b994d5cd5721",
@@ -9443,7 +9248,7 @@
       "functions": 0,
       "totals": {
         "lines": 403,
-        "branches": 147,
+        "branches": 148,
         "functions": 40
       },
       "sha": "92f5daf9318a77d012c527cd1c70fe6244fb1d3302e6732ea377d5a23d13b27d",
@@ -9465,21 +9270,6 @@
       "untrue": false,
       "origin": "upstream-sync-14",
       "since": "2026-12-01"
-    },
-    "src/layers/rail/follow.js": {
-      "loaded": true,
-      "lines": 0,
-      "branches": 12,
-      "functions": 0,
-      "totals": {
-        "lines": 230,
-        "branches": 55,
-        "functions": 13
-      },
-      "sha": "efbf465b1300b0f31902c7fca808811d0dc14472d41ffcf2c737c184a5d6acc6",
-      "untrue": false,
-      "origin": "upstream-sync-11",
-      "since": "2026-11-21"
     },
     "src/layers/rail/index.js": {
       "loaded": true,
@@ -9627,21 +9417,6 @@
         "functions": 15
       },
       "sha": "e422d645e08d7141007a1e059e66a14f2bfe9004644a6341f56a15eabfdc4384",
-      "untrue": false,
-      "origin": "upstream-sync-11",
-      "since": "2026-11-21"
-    },
-    "src/layers/rail/source.js": {
-      "loaded": true,
-      "lines": 0,
-      "branches": 1,
-      "functions": 1,
-      "totals": {
-        "lines": 68,
-        "branches": 24,
-        "functions": 10
-      },
-      "sha": "300f1d41517bc3947c7097531df19fa9f0823435384c678f8d9639086e031115",
       "untrue": false,
       "origin": "upstream-sync-11",
       "since": "2026-11-21"
@@ -9903,12 +9678,12 @@
     },
     "src/layers/satellites/issArticulation.js": {
       "loaded": true,
-      "lines": 42,
+      "lines": 31,
       "branches": 10,
-      "functions": 4,
+      "functions": 3,
       "totals": {
         "lines": 834,
-        "branches": 148,
+        "branches": 149,
         "functions": 53
       },
       "sha": "23256a098a3f1ef0ea33ddaf354104991bc8d01e514fff09c9287530f7af7d9c",
@@ -10158,12 +9933,12 @@
     },
     "src/layers/satellites/tiangongArticulation.js": {
       "loaded": true,
-      "lines": 11,
+      "lines": 2,
       "branches": 9,
-      "functions": 4,
+      "functions": 3,
       "totals": {
         "lines": 484,
-        "branches": 100,
+        "branches": 101,
         "functions": 47
       },
       "sha": "0368614aaeb02f646e5a201b841189a1d447269032a78eadc4e87e52ceb84b69",
@@ -10279,11 +10054,11 @@
     "src/layers/shipwrecks/source.js": {
       "loaded": true,
       "lines": 0,
-      "branches": 7,
-      "functions": 1,
+      "branches": 4,
+      "functions": 0,
       "totals": {
         "lines": 45,
-        "branches": 16,
+        "branches": 14,
         "functions": 4
       },
       "sha": "74d7b5c0ffd649dda60ad934287068356b0d75fffd48acd7bf22950fe503d2f4",
@@ -10323,12 +10098,12 @@
     },
     "src/layers/streetLevel/index.js": {
       "loaded": true,
-      "lines": 8,
+      "lines": 7,
       "branches": 22,
-      "functions": 10,
+      "functions": 9,
       "totals": {
         "lines": 934,
-        "branches": 369,
+        "branches": 370,
         "functions": 103
       },
       "sha": "fe480c1df8a648ed4c196763ee7e92b2c02568874717c4b8bbf552c3fd75654d",
@@ -10339,11 +10114,11 @@
     "src/layers/streetLevel/lineCoverage.js": {
       "loaded": true,
       "lines": 0,
-      "branches": 25,
+      "branches": 24,
       "functions": 2,
       "totals": {
         "lines": 612,
-        "branches": 207,
+        "branches": 209,
         "functions": 46
       },
       "sha": "b97ca0f5ca37dc9379dc9f97135330db01d6bddc69eba41943664499518840e2",
@@ -10354,7 +10129,7 @@
     "src/layers/streetLevel/marker.js": {
       "loaded": true,
       "lines": 0,
-      "branches": 5,
+      "branches": 4,
       "functions": 0,
       "totals": {
         "lines": 125,
@@ -10578,12 +10353,12 @@
     },
     "src/layers/streetLevel/providers/mapillary/source.js": {
       "loaded": true,
-      "lines": 11,
+      "lines": 6,
       "branches": 10,
-      "functions": 3,
+      "functions": 1,
       "totals": {
         "lines": 215,
-        "branches": 66,
+        "branches": 68,
         "functions": 18
       },
       "sha": "561be88bcefb6c1ff336c1995af5debd9adbb4970617f2d55fe841f7d4dd94a9",
@@ -10623,12 +10398,12 @@
     },
     "src/layers/streetLevel/providers/panoramax/index.js": {
       "loaded": true,
-      "lines": 3,
+      "lines": 2,
       "branches": 7,
-      "functions": 2,
+      "functions": 1,
       "totals": {
         "lines": 579,
-        "branches": 161,
+        "branches": 162,
         "functions": 61
       },
       "sha": "50a2d9a387cc6f7bc819a60aeb8d788f3f353a3bc66ac5d354448b0fd7211d38",
@@ -10703,7 +10478,7 @@
       "functions": 0,
       "totals": {
         "lines": 101,
-        "branches": 40,
+        "branches": 41,
         "functions": 10
       },
       "sha": "b7c756addb7c15b2480a823b5b8b7d2c534d07e544740c502be446c4ef62ed02",
@@ -10714,11 +10489,11 @@
     "src/layers/streetLevel/sequenceCones.js": {
       "loaded": true,
       "lines": 0,
-      "branches": 5,
+      "branches": 4,
       "functions": 0,
       "totals": {
         "lines": 249,
-        "branches": 52,
+        "branches": 51,
         "functions": 18
       },
       "sha": "cf55eda2ae38dfa40aea4794f427ca0b553de7b579e86d9753972bf3283e8fb2",
@@ -10818,8 +10593,8 @@
     },
     "src/layers/submarineCables/ingestion.js": {
       "loaded": true,
-      "lines": 11,
-      "branches": 3,
+      "lines": 0,
+      "branches": 1,
       "functions": 0,
       "totals": {
         "lines": 89,
@@ -11363,7 +11138,7 @@
       "functions": 1,
       "totals": {
         "lines": 330,
-        "branches": 92,
+        "branches": 94,
         "functions": 17
       },
       "sha": "c4b02ddb293e719bc74e69c2e5ce5dd53e19b8c015a1b98e919590b000ed5d53",
@@ -11738,7 +11513,7 @@
       "functions": 1,
       "totals": {
         "lines": 361,
-        "branches": 134,
+        "branches": 135,
         "functions": 44
       },
       "sha": "b16f2f72a1171b365084a6542dab7083b83e118065f7004dcc378b0d90dda5e9",
@@ -11798,7 +11573,7 @@
       "functions": 5,
       "totals": {
         "lines": 865,
-        "branches": 368,
+        "branches": 370,
         "functions": 76
       },
       "sha": "8b30cec67541d4db1f390f5921fb8b59fef62b7a87be2b32e6a486a309e6947d",
@@ -11840,10 +11615,10 @@
       "loaded": true,
       "lines": 0,
       "branches": 7,
-      "functions": 2,
+      "functions": 1,
       "totals": {
         "lines": 233,
-        "branches": 96,
+        "branches": 97,
         "functions": 19
       },
       "sha": "566a4776d66137a69068b6911ac811cf834885be247d367a49c36d66ef5c37c5",
@@ -11978,7 +11753,7 @@
       "functions": 0,
       "totals": {
         "lines": 208,
-        "branches": 98,
+        "branches": 99,
         "functions": 11
       },
       "sha": "9287f2b9a0c660d9481c9c5d4c3ebd623725ff62a9f76c236617239ff68741ac",
@@ -12068,7 +11843,7 @@
       "functions": 2,
       "totals": {
         "lines": 616,
-        "branches": 228,
+        "branches": 229,
         "functions": 49
       },
       "sha": "f9f0adc68fe594f86794e2c34c5ddfab9d0a99ff88d0350f3f7cd8d02ad08e51",
@@ -12079,7 +11854,7 @@
     "src/layers/wildlifeSightings/selection.js": {
       "loaded": true,
       "lines": 10,
-      "branches": 32,
+      "branches": 30,
       "functions": 2,
       "totals": {
         "lines": 566,
@@ -12095,10 +11870,10 @@
       "loaded": true,
       "lines": 1,
       "branches": 11,
-      "functions": 1,
+      "functions": 0,
       "totals": {
         "lines": 663,
-        "branches": 326,
+        "branches": 329,
         "functions": 67
       },
       "sha": "98141002404f12bbfadeabd7ad3f95d473434ab8c648296895783b078fcbb757",
@@ -12108,12 +11883,12 @@
     },
     "src/layers/wildlifeSightings/sprites.js": {
       "loaded": true,
-      "lines": 3,
-      "branches": 2,
+      "lines": 0,
+      "branches": 1,
       "functions": 1,
       "totals": {
         "lines": 136,
-        "branches": 29,
+        "branches": 28,
         "functions": 13
       },
       "sha": "7167df38cfb1c46126df4a4d833964e860da2b63f70465aff06f692488660323",
@@ -12244,11 +12019,11 @@
     "src/layers/wind/rendering.js": {
       "loaded": true,
       "lines": 16,
-      "branches": 42,
+      "branches": 41,
       "functions": 0,
       "totals": {
         "lines": 820,
-        "branches": 332,
+        "branches": 331,
         "functions": 55
       },
       "sha": "eef2f9badb280ae6a4cb6170873519663ae6e9619a88e21bbd7ba443254da4b4",
@@ -13204,11 +12979,11 @@
     "src/render/cesium/follow.js": {
       "loaded": true,
       "lines": 27,
-      "branches": 12,
+      "branches": 10,
       "functions": 3,
       "totals": {
         "lines": 452,
-        "branches": 107,
+        "branches": 109,
         "functions": 33
       },
       "sha": "76698995a109f13fd36d578b613fad17b8274e4c6339de433e0a0c86b4ff1268",
@@ -13681,21 +13456,6 @@
       "origin": "upstream-sync-11",
       "since": "2026-11-21"
     },
-    "src/render/cesium/vectorBase.js": {
-      "loaded": true,
-      "lines": 0,
-      "branches": 1,
-      "functions": 2,
-      "totals": {
-        "lines": 73,
-        "branches": 8,
-        "functions": 8
-      },
-      "sha": "993f69090b1003ee2698a5ca0cf604da3df112c7cbb2903b85798a5b75533cfe",
-      "untrue": false,
-      "origin": "upstream-sync-11",
-      "since": "2026-11-21"
-    },
     "src/render/cesium/zoomOutGuard.js": {
       "loaded": true,
       "lines": 0,
@@ -14093,7 +13853,7 @@
       "functions": 0,
       "totals": {
         "lines": 267,
-        "branches": 113,
+        "branches": 114,
         "functions": 24
       },
       "sha": "5d67ac4ebe1f2b660aa3bee6971a3de8a468c1e7a99a76b8d5ca22b61dd4d652",
@@ -14228,7 +13988,7 @@
       "functions": 7,
       "totals": {
         "lines": 858,
-        "branches": 189,
+        "branches": 190,
         "functions": 76
       },
       "sha": "7f4f6d28a5b78c53d0614c8e27014812fd23ab39354dd8844628392a466530ed",
@@ -14311,81 +14071,6 @@
       "origin": "upstream-sync-11",
       "since": "2026-11-21"
     },
-    "src/render/vectorBase/encode.js": {
-      "loaded": true,
-      "lines": 1,
-      "branches": 3,
-      "functions": 0,
-      "totals": {
-        "lines": 89,
-        "branches": 29,
-        "functions": 11
-      },
-      "sha": "b67181d5edb893a092c6d3fe840e76caa82476eb50d7a15305c22d05b142950d",
-      "untrue": false,
-      "origin": "upstream-sync-11",
-      "since": "2026-11-21"
-    },
-    "src/render/vectorBase/expressions.js": {
-      "loaded": true,
-      "lines": 87,
-      "branches": 63,
-      "functions": 39,
-      "totals": {
-        "lines": 693,
-        "branches": 286,
-        "functions": 111
-      },
-      "sha": "5a8a5f6baf842a0aefde82e18a8c909db66c7fef2b432118af39938388113f8d",
-      "untrue": false,
-      "origin": "upstream-sync-11",
-      "since": "2026-11-21"
-    },
-    "src/render/vectorBase/index.d.ts": {
-      "loaded": false,
-      "lines": 78,
-      "branches": null,
-      "functions": null,
-      "totals": {
-        "lines": 78,
-        "branches": null,
-        "functions": null
-      },
-      "sha": "011f6971068883d96fd1b8378d91c97ec052194b2148df282d77afce9633ef36",
-      "untrue": false,
-      "origin": "upstream-sync-11",
-      "since": "2026-11-21"
-    },
-    "src/render/vectorBase/paint.js": {
-      "loaded": true,
-      "lines": 69,
-      "branches": 53,
-      "functions": 6,
-      "totals": {
-        "lines": 501,
-        "branches": 144,
-        "functions": 31
-      },
-      "sha": "6384e9313081c65bb45e2dfc09c11067d6b030a81893dd6128c679d73d9c63e4",
-      "untrue": false,
-      "origin": "upstream-sync-11",
-      "since": "2026-11-21"
-    },
-    "src/render/vectorBase/style.js": {
-      "loaded": true,
-      "lines": 2,
-      "branches": 10,
-      "functions": 0,
-      "totals": {
-        "lines": 279,
-        "branches": 54,
-        "functions": 5
-      },
-      "sha": "cb87dcdef30b9b550f677446f1a9a4bb58de1465a78140f82221a982ec3cdc19",
-      "untrue": false,
-      "origin": "upstream-sync-11",
-      "since": "2026-11-21"
-    },
     "src/render/weather.d.ts": {
       "loaded": false,
       "lines": 14,
@@ -14438,7 +14123,7 @@
       "functions": 2,
       "totals": {
         "lines": 232,
-        "branches": 81,
+        "branches": 84,
         "functions": 18
       },
       "sha": "22918a8ea9f8781b026d8b42a979aba889ca90e255e67777a9a7f8c6eddca352",
@@ -14734,11 +14419,11 @@
     "src/sdr/controller.js": {
       "loaded": true,
       "lines": 129,
-      "branches": 86,
+      "branches": 84,
       "functions": 10,
       "totals": {
         "lines": 1982,
-        "branches": 531,
+        "branches": 538,
         "functions": 166
       },
       "sha": "4ca25c3e4282c9ad11db98b01214acadbcf2fac4ccf097dfff469c46f024fab7",
@@ -15083,7 +14768,7 @@
       "functions": 0,
       "totals": {
         "lines": 379,
-        "branches": 87,
+        "branches": 88,
         "functions": 13
       },
       "sha": "1c4c97944e5c91b99fb4ca1375ec13cda1e4218cd5139f5bbe6aa6469d132bb2",
@@ -15548,7 +15233,7 @@
       "functions": 0,
       "totals": {
         "lines": 43,
-        "branches": 13,
+        "branches": 16,
         "functions": 8
       },
       "sha": "12c5d18c2a3de111ca266f2d03640bc6bc8efe6601440b72bdcb120c62bbed69",
@@ -15623,7 +15308,7 @@
       "functions": 3,
       "totals": {
         "lines": 635,
-        "branches": 228,
+        "branches": 230,
         "functions": 70
       },
       "sha": "4aa10d420f8c8b77d9138e9eb8019f634430ad9b320eb6c2be71c77a27363e92",
@@ -15950,10 +15635,10 @@
       "loaded": true,
       "lines": 11,
       "branches": 10,
-      "functions": 18,
+      "functions": 17,
       "totals": {
         "lines": 500,
-        "branches": 91,
+        "branches": 92,
         "functions": 63
       },
       "sha": "a85ff3f8903a1615a09117c40a51057e1d31d9e4d050130f3e838dd1e5b7db1b",
@@ -16058,7 +15743,7 @@
       "functions": 3,
       "totals": {
         "lines": 124,
-        "branches": 44,
+        "branches": 45,
         "functions": 31
       },
       "sha": "a3bf54af7d86ac3deb36bd8c0227308237fc97f4696eeede4b6981449177ad80",
@@ -16433,7 +16118,7 @@
       "functions": 2,
       "totals": {
         "lines": 545,
-        "branches": 215,
+        "branches": 216,
         "functions": 55
       },
       "sha": "a1bb3b694a77981e3a5400318b724467a5e26b8b4da4fc81b321af7497c0c924",
@@ -17779,7 +17464,7 @@
     "src/ui/layerNames.js": {
       "loaded": true,
       "lines": 0,
-      "branches": 5,
+      "branches": 4,
       "functions": 0,
       "totals": {
         "lines": 184,
@@ -17813,7 +17498,7 @@
       "functions": 0,
       "totals": {
         "lines": 47,
-        "branches": 16,
+        "branches": 17,
         "functions": 4
       },
       "sha": "f0a87a18e21a393883ba7836cb3dbea922cd128ec25eaefe584f8a2ce5473213",
@@ -17853,12 +17538,12 @@
     },
     "src/ui/libraryBrowser.js": {
       "loaded": true,
-      "lines": 11,
-      "branches": 20,
+      "lines": 10,
+      "branches": 19,
       "functions": 7,
       "totals": {
         "lines": 402,
-        "branches": 105,
+        "branches": 104,
         "functions": 37
       },
       "sha": "2582daf45f3aec1480e73f65a989047c5e37948671115330d5f3a0238f2ca812",
@@ -18259,11 +17944,11 @@
     "src/ui/radioBindings.js": {
       "loaded": true,
       "lines": 42,
-      "branches": 51,
+      "branches": 50,
       "functions": 8,
       "totals": {
         "lines": 623,
-        "branches": 203,
+        "branches": 204,
         "functions": 44
       },
       "sha": "461fac776ca461269fd3ae6f7b9206e7ea6d846941b6e48c9fd64ce1cc7d2f4b",
@@ -18425,10 +18110,10 @@
       "loaded": true,
       "lines": 0,
       "branches": 3,
-      "functions": 2,
+      "functions": 1,
       "totals": {
         "lines": 39,
-        "branches": 11,
+        "branches": 12,
         "functions": 5
       },
       "sha": "7226322d62705bd413e3ccc130d73e2cabe610bd0520ba622fb5b2c68464c98f",
@@ -18608,7 +18293,7 @@
       "functions": 2,
       "totals": {
         "lines": 368,
-        "branches": 79,
+        "branches": 80,
         "functions": 27
       },
       "sha": "420855ccb7017c72c3a91e58a8c9062b9b7c2ae518235a69bf752a83ddede374",
@@ -18904,7 +18589,7 @@
     "src/ui/unitLabels.js": {
       "loaded": true,
       "lines": 0,
-      "branches": 4,
+      "branches": 3,
       "functions": 0,
       "totals": {
         "lines": 78,
@@ -18935,10 +18620,10 @@
       "loaded": true,
       "lines": 0,
       "branches": 11,
-      "functions": 1,
+      "functions": 0,
       "totals": {
         "lines": 285,
-        "branches": 85,
+        "branches": 87,
         "functions": 29
       },
       "sha": "d315258ec090dee76799a905de8612dd13a16c7fdbbb6c45a441d1c940d771ec",
@@ -20803,20 +20488,6 @@
       },
       "origin": "upstream-sync-8",
       "since": "2026-10-21"
-    },
-    "src/aircraftViewsPartialBake.test.mjs": {
-      "names": {
-        "partial bake: --only glider without --out keeps the shipped sheet whole": 1
-      },
-      "origin": "upstream-sync-13",
-      "since": "2026-11-26"
-    },
-    "src/aircraftViewsUnknownSubject.test.mjs": {
-      "names": {
-        "bake: an unknown --only name fails before writing anything": 1
-      },
-      "origin": "upstream-sync-13",
-      "since": "2026-11-26"
     },
     "src/annotations/adminOutline.test.mjs": {
       "names": {
@@ -27180,19 +26851,6 @@
       "origin": "pre-spec",
       "since": "2026-09-15"
     },
-    "src/data/sharedOsmDisplays.test.mjs": {
-      "names": {
-        "Directions introduces the shared OSM credit when the requested route draws": 1,
-        "Nepal locator introduces the shared OSM credit": 1,
-        "Warendorf webcam display introduces the shared OSM credit": 1,
-        "dams introduce the shared OSM credit when data displays": 1,
-        "datacenters introduce the shared OSM credit when data displays": 1,
-        "optional Overpass ALPR adapter uses the shared contributor wording": 1,
-        "voice route geometry introduces the shared OSM credit": 1
-      },
-      "origin": "upstream-sync-2",
-      "since": "2026-10-02"
-    },
     "src/data/shipWordsNotDevices.test.mjs": {
       "names": {
         "ship descriptions containing device words stay vessels": 1
@@ -32036,28 +31694,6 @@
       },
       "origin": "upstream-sync-14",
       "since": "2026-12-01"
-    },
-    "src/layers/rail/follow.test.mjs": {
-      "names": {
-        "a click on a train selects it; a click on the map lets it go": 1,
-        "a held feed the view wants again brings its other trains back at once": 1,
-        "a navigation that releases the follow camera keeps the train selected": 1,
-        "a parked train, or one known from a single report, is flown to once": 1,
-        "a train is followed while it moves, and not once it is parked or unheard": 1,
-        "another camera owner ends the follow: a tracked aircraft takes the selection too": 1,
-        "another layer's card over a train keeps the click": 1,
-        "deselecting or Escape lets go of the camera where it is": 1,
-        "far side of the globe: the selected train is hidden behind the Earth": 1,
-        "from orbit the selected train and its feed stay; the other trains go as before": 1,
-        "inside the Cockpit a moving train is not followed: the shared request refuses": 1,
-        "orbiting and zooming around the train keep the follow, as for an aircraft": 1,
-        "selecting a moving train hands the camera a follow target that rides on its marker": 1,
-        "selecting another train hands the camera over with a fresh frame": 1,
-        "the follow glides to the copy another feed now draws, without letting go": 1,
-        "the follow offset is the shared train framing seen along the heading": 1
-      },
-      "origin": "upstream-sync-11",
-      "since": "2026-11-21"
     },
     "src/layers/rail/groundHeight.test.mjs": {
       "names": {
@@ -37447,17 +37083,6 @@
       "origin": "upstream-sync-11",
       "since": "2026-11-21"
     },
-    "src/render/cesium/vectorBase.test.mjs": {
-      "names": {
-        "a Cesium globe claims vectorBase": 1,
-        "a source’s attribution is credited as plain text": 1,
-        "a tile whose Cesium request was cancelled is not painted": 1,
-        "removing a vector base layer cancels the Cesium requests it painted for, aborting the paint": 1,
-        "the vector base is Web Mercator imagery painted from its style": 1
-      },
-      "origin": "upstream-sync-11",
-      "since": "2026-11-21"
-    },
     "src/render/cesium/viewSheetSubscribers.test.mjs": {
       "names": {
         "a failed sheet request skips bitmap decoding": 1,
@@ -37765,29 +37390,6 @@
         "the unbound camera factory loads the unbound credits factory": 1,
         "the unbound camera factory loads the unbound query, frame and input factories and native clicks": 1,
         "the unbound export brings every unbound factory": 1
-      },
-      "origin": "upstream-sync-11",
-      "since": "2026-11-21"
-    },
-    "src/render/vectorBase/vectorBase.test.mjs": {
-      "names": {
-        "a background colour given as rgba numbers is the style’s background": 1,
-        "a colour is drawn as the colour it reads as, in any syntax and hue unit": 1,
-        "a colour or width that evaluates to nothing is the property’s default, never the last feature’s": 1,
-        "a colour, keyword or number of the wrong kind is the property’s default, never the last feature’s": 1,
-        "a label whose text evaluates to NaN is the default, not \"NaN\"": 1,
-        "a legacy function without a type steps on a property that cannot interpolate": 1,
-        "a step over a missing value, and a categorical miss with no default, are the property’s default": 1,
-        "a style loads its TileJSON source, compiles its layers, and lists what it skips": 1,
-        "a style’s background takes the defaults where its values cannot be used": 1,
-        "a style’s legacy string stops are stepped where the property does not interpolate": 1,
-        "a tile paints its background, fills, lines and labels in style order": 1,
-        "a value that cannot be evaluated is the property’s default; a filter that cannot leaves the feature out": 1,
-        "filters in both syntaxes": 1,
-        "labels of one layer are placed in their features’ order, the first winning": 1,
-        "past its maxzoom a source is drawn from its deepest tile, overzoomed": 1,
-        "step and has follow the specification on missing and inherited names": 1,
-        "values: legacy zoom functions, interpolate, step, case and colours": 1
       },
       "origin": "upstream-sync-11",
       "since": "2026-11-21"

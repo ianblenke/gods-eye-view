@@ -537,13 +537,13 @@
     "src/layers/beemapsBursts/layer.test.mjs › [beemaps-bursts-029] starts a new timer for the rest of the lock when the timer runs too early"
   ],
   "beemaps-bursts-030": [
-    "src/layers/beemapsBursts/layer.test.mjs › [beemaps-bursts-030] calls no listener after setRowControlsListener(null)",
     "src/layers/beemapsBursts/layer.test.mjs › [beemaps-bursts-030] calls the listener zero times for enable, disable and destroy",
     "src/layers/beemapsBursts/layer.test.mjs › [beemaps-bursts-030] tells the panel at the start and at the answer of a confirm, whatever the answer was",
     "src/layers/beemapsBursts/layer.test.mjs › [beemaps-bursts-030] tells the panel at the start and at the answer of a list, for a good and a failed answer",
     "src/layers/beemapsBursts/layer.test.mjs › [beemaps-bursts-030] tells the panel at the start and at the answer of a quote, and once for a view with no box",
     "src/layers/beemapsBursts/layer.test.mjs › [beemaps-bursts-030] tells the panel once for a cancel, for the end of a quote and for the end of the lock",
     "src/layers/beemapsBursts/layer.test.mjs › [beemaps-bursts-030] tells the panel once for a status answer, and not for a status that was aborted",
+    "src/layers/beemapsBursts/layer.test.mjs › [beemaps-bursts-030] tells the panel zero times after destroy",
     "src/layers/beemapsBursts/layer.test.mjs › [beemaps-bursts-030] tells the panel zero times for a cancel press without a quote",
     "src/layers/beemapsBursts/layer.test.mjs › [beemaps-bursts-030] tells the panel zero times for presses after disable",
     "src/layers/beemapsBursts/layer.test.mjs › [beemaps-bursts-030] tells the panel zero times for presses while another request is open"
@@ -1595,6 +1595,9 @@
   "coverage-gate-107": [
     "src/tooling/spec/gates.test.mjs › [coverage-gate-107] runs at most half of the processors of the machine at the same time, and at least two"
   ],
+  "coverage-gate-108": [
+    "src/tooling/spec/gates.test.mjs › [coverage-gate-108] loads the catalog loader after the Vue loader in each test run when the project has it"
+  ],
   "credential-boundary-001": [
     "src/tooling/bundleCredentials.test.mjs › [credential-boundary-001] a fixture build has only the four allowed sentinels",
     "src/tooling/bundleCredentials.test.mjs › [credential-boundary-001] every secret sentinel stays out of the built output, by name"
@@ -1713,6 +1716,9 @@
   ],
   "dev-server-files-002": [
     "src/tooling/devServerFiles.test.mjs › [dev-server-files-002] Vite refuses the files of the log and cache folders and loads the files of the app"
+  ],
+  "directions-source-001": [
+    "src/layers/directions/source.forkBackfill.test.mjs › [directions-source-001] sends the request of a source with no options through the global fetch"
   ],
   "director-001": [
     "src/director/document.forkBackfill.test.mjs › [director-001] The export keeps authored text and time",
