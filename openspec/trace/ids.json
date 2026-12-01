@@ -684,6 +684,21 @@
     "since": "2026-11-22",
     "change": "upstream-sync-11"
   },
+  "cctv-card-frames-001": {
+    "hash": "39d5892ccffb941d3e2c094a86764359092746c27fcb6e86defce7a586677a2e",
+    "since": "2026-12-01",
+    "change": "upstream-sync-14"
+  },
+  "cctv-card-frames-002": {
+    "hash": "945c1bc68e46d45ce45aa31e171467f4a2dee8b90335f8a56a73dd585bcacfdc",
+    "since": "2026-12-01",
+    "change": "upstream-sync-14"
+  },
+  "cctv-card-frames-003": {
+    "hash": "f355f99d136374e6e89df6f5435a6e11ba031699adecc04214a66009c7bd5fc0",
+    "since": "2026-12-01",
+    "change": "upstream-sync-14"
+  },
   "change-review-001": {
     "hash": "21c5b8e200f5c036a2697637ba12b6943b5e0217d7fe5c8a0e2ab9e31d62e28e",
     "since": "2026-09-14",

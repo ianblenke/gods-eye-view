@@ -4073,7 +4073,7 @@
       "functions": 0,
       "totals": {
         "lines": 429,
-        "branches": 73,
+        "branches": 74,
         "functions": 15
       },
       "sha": "e018f54639262bec0df825c074a6b5b0c14c26991f571ca3b6eda78a49185ed3",
@@ -6383,7 +6383,7 @@
       "functions": 4,
       "totals": {
         "lines": 3115,
-        "branches": 1348,
+        "branches": 1351,
         "functions": 247
       },
       "sha": "adb3f01a6b43b9beb9fdb92f135404c93228b37f8d871cf10f477338fdde4b39",
@@ -7038,12 +7038,12 @@
     },
     "src/layers/cctv/cards.js": {
       "loaded": true,
-      "lines": 56,
-      "branches": 15,
-      "functions": 4,
+      "lines": 22,
+      "branches": 14,
+      "functions": 1,
       "totals": {
         "lines": 409,
-        "branches": 53,
+        "branches": 61,
         "functions": 19
       },
       "sha": "3ca0fcd06f2b4112af91a085a678b732a5f5817d067d5a76b1e4b16824dbf8a9",
