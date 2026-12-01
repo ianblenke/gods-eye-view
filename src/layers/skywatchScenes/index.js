@@ -341,7 +341,6 @@ export function createSkywatchScenesLayer({
 
     destroy() {
       if (!_lines) return;
-      _panel = null;
       reset();
       _enabled = false;
       _viewer = null;

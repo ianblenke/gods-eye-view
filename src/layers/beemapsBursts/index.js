@@ -451,7 +451,6 @@ export function createBeemapsBurstsLayer({
     },
 
     destroy() {
-      _panel = null;
       reset();
       _enabled = false;
       _confirming = null;

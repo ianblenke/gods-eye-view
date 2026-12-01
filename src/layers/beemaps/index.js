@@ -200,7 +200,6 @@ export function createBeemapsLayer({ source, now = Date.now } = {}) {
     },
 
     destroy() {
-      _panel = null;
       reset();
       _enabled = false;
       _viewer = null;

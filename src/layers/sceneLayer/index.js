@@ -345,7 +345,6 @@ export function createSceneLayer(
 
     destroy() {
       if (!_lines) return;
-      _panel = null;
       reset();
       _enabled = false;
       _viewer = null;
