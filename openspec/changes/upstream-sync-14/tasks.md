@@ -71,7 +71,7 @@
 - [x] 2.1 Run each test file alone in the image.
 - [x] 2.2 Run `make precheck`.
 - [x] 2.3 Run `make lint`.
-- [ ] 2.4 Run `openspec validate --specs`.
+- [x] 2.4 Run `openspec validate --specs`.
 
 ## 3. Lead work in the image
 
