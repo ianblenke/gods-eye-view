@@ -3037,8 +3037,8 @@ for (const view of ['aqi', 'PM2.5', 'PM10', 'O3', 'NO2', 'SO2', 'CO']) {
   });
 }
 
-test('the plain token 4 opens the layer on the US AQI', () => {
-  const decoded = decodeLayerStateParams(new URLSearchParams('v=2&l=4'));
+test('the plain token 8 opens the layer on the US AQI', () => {
+  const decoded = decodeLayerStateParams(new URLSearchParams('v=2&l=8'));
   assert.deepEqual(decoded.enabledLayerIds, ['air-quality']);
   assert.deepEqual(decoded.options['air-quality'], { view: 'aqi' });
   // Retired selectors and unknown views fall back to the default view.

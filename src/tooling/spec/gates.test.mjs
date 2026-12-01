@@ -137,6 +137,22 @@ test('[coverage-gate-102] loads the Vue loader in each test run when the project
   assert.equal(plain[0].args.some((arg) => arg.startsWith('--import=')), false);
 });
 
+test('[coverage-gate-108] loads the catalog loader after the Vue loader in each test run when the project has it', () => {
+  const project = mkdtempSync(path.join(tmpdir(), 'gev-catalogs-'));
+  mkdirSync(path.join(project, 'src/testSupport'), { recursive: true });
+  writeFileSync(path.join(project, 'src/testSupport/loadCatalogs.mjs'), '');
+  assert.deepEqual(loaderImports(project), ['./src/testSupport/loadCatalogs.mjs']);
+  mkdirSync(path.join(project, 'build'));
+  writeFileSync(path.join(project, 'build/registerVue.js'), '');
+  const imports = loaderImports(project);
+  assert.deepEqual(imports, ['./build/registerVue.js', './src/testSupport/loadCatalogs.mjs']);
+  const runs = buildTestRuns({ testFiles: ['src/a.test.mjs', 'src/alloc.test.mjs'], allocationFiles: ['src/alloc.test.mjs'], outDir: '/out', imports });
+  const flags = ['--import=./build/registerVue.js', '--import=./src/testSupport/loadCatalogs.mjs'];
+  assert.deepEqual(runs[0].args.slice(0, 2), flags);
+  assert.deepEqual(runs[1].args.slice(0, 2), flags);
+  rmSync(project, { recursive: true, force: true });
+});
+
 test('[coverage-gate-107] runs at most half of the processors of the machine at the same time, and at least two', () => {
   const concurrency = (parallelism) => buildTestRuns({ testFiles: ['src/a.test.mjs'], allocationFiles: [], outDir: '/out', parallelism })[0].args.find((arg) => arg.startsWith('--test-concurrency='));
   assert.equal(concurrency(16), '--test-concurrency=8');

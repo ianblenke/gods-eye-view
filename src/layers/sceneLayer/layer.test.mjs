@@ -178,8 +178,8 @@ for (const S of SERVICES) {
       line,
       fill,
       cards,
-      async ready() {
-        layer.init(viewer);
+      async ready(options) {
+        layer.init(viewer, options);
         layer.enable(viewer);
         await layer.update();
       },
@@ -831,10 +831,12 @@ for (const S of SERVICES) {
     const where = { at: Cesium.Cartesian3.fromDegrees(10, 60) };
     const h = harness({ pick: () => where.at });
     let calls = 0;
-    h.layer.setRowControlsListener(() => {
-      calls += 1;
-    });
-    await h.ready();
+    const panel = {
+      invalidate: () => {
+        calls += 1;
+      },
+    };
+    await h.ready({ panel });
     assert.equal(calls, 1);
     await h.chip().onClick();
     assert.equal(calls, 3);
@@ -848,9 +850,11 @@ for (const S of SERVICES) {
     await tick();
     await tick();
     assert.equal(calls, 7);
-    h.layer.setRowControlsListener(null);
-    await h.chip().onClick();
-    assert.equal(h.layer.setParams({ scene: null }), true);
+    const press = h.chip().onClick;
+    h.layer.destroy();
+    await h.layer.update();
+    await press();
+    h.layer.setParams({ scene: null });
     assert.equal(calls, 7);
   });
 

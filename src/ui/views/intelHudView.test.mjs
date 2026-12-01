@@ -541,10 +541,9 @@ test('HUD visual styles normalize, persist and update #intel-hud[data-hud-style]
   assert.equal(root.dataset.hudStyle, DEFAULT_HUD_STYLE);
 });
 
-test('setIdentity overrides and restores classification, system and accent lines', async (t) => {
+test('setIdentity overrides and restores the system and accent lines', async (t) => {
   const { hud, root } = mount(t);
   await nextTick();
-  const initialClass = root.querySelector('.hud-classification').textContent;
   const initialSystem = root.querySelector('.hud-system').textContent;
   hud.setIdentity({
     classification: 'FRONTIER // RX',
@@ -552,19 +551,13 @@ test('setIdentity overrides and restores classification, system and accent lines
     accent: true,
   });
   await nextTick();
-  assert.equal(
-    root.querySelector('.hud-classification').textContent,
-    'FRONTIER // RX',
-  );
+  // The fork shows no classification line (spec hud-markings).
+  assert.equal(root.textContent.includes('FRONTIER // RX'), false);
   assert.equal(root.querySelector('.hud-system').textContent, '@OPERATOR');
   assert.equal(root.dataset.identityAccent, 'on');
 
   hud.setIdentity(null);
   await nextTick();
-  assert.equal(
-    root.querySelector('.hud-classification').textContent,
-    initialClass,
-  );
   assert.equal(root.querySelector('.hud-system').textContent, initialSystem);
   assert.equal(root.hasAttribute('data-identity-accent'), false);
 });

@@ -102,8 +102,8 @@ function harness({
     chip,
     info,
     dataSource: () => draw.set('beemaps:points'),
-    async ready() {
-      layer.init(viewer);
+    async ready(options) {
+      layer.init(viewer, options);
       layer.enable(viewer);
       await layer.update();
     },
@@ -746,11 +746,13 @@ test('[beemaps-frames-023] tells the panel when a request starts and ends and wh
   const h = harness({ frames: () => wait.promise });
   let count = 0;
   const seen = [];
-  h.layer.setRowControlsListener(() => {
-    count++;
-    seen.push(h.layer.getRowControls().chips[0]?.label);
-  });
-  h.layer.init(h.viewer);
+  const panel = {
+    invalidate: () => {
+      count++;
+      seen.push(h.layer.getRowControls().chips[0]?.label);
+    },
+  };
+  h.layer.init(h.viewer, { panel });
   h.layer.enable(h.viewer);
   await h.layer.update();
   assert.equal(count, 1);
@@ -765,17 +767,18 @@ test('[beemaps-frames-023] tells the panel when a request starts and ends and wh
     'Fetching…',
     'Fetch frames here',
   ]);
-  h.layer.setRowControlsListener(null);
+  const press = h.chip().onClick;
+  h.layer.destroy();
   await h.layer.update();
-  await h.chip().onClick();
+  await press();
   assert.equal(count, 3);
 });
 
 test('[beemaps-frames-023] tells the panel when a press has no box', async () => {
   const h = harness({ pick: () => undefined });
-  await h.ready();
   let count = 0;
-  h.layer.setRowControlsListener(() => count++);
+  await h.ready({ panel: { invalidate: () => count++ } });
+  count = 0;
   await h.chip().onClick();
   assert.equal(count, 1);
 });

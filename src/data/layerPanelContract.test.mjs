@@ -47,6 +47,9 @@ function offlineFetch(url) {
     return Response.json({ rows: [], records: [], fetchedAt: Date.now() });
   if (/usgs/.test(text))
     return Response.json({ type: 'FeatureCollection', features: [] });
+  // The fork layer OSH Systems with no key.
+  if (text.startsWith('/api/osh/'))
+    return Response.json({ error: 'no_key' }, { status: 503 });
   return Response.json([]);
 }
 
@@ -103,6 +106,12 @@ test(
     const lifetime = new AbortController();
     const sources = createStandaloneLayerSources();
     sources['air-quality'] = { getSnapshot: async () => [] };
+    // The fork layers fail their first update when no server answers.
+    const empty = { unavailable: false };
+    sources.reticulum = {
+      getSnapshot: async () => ({ interfaces: [], meta: empty }),
+    };
+    sources.gdacs = { getSnapshot: async () => ({ events: [], meta: empty }) };
     const catalog = createApplicationCatalog({
       sources,
       signal: lifetime.signal,

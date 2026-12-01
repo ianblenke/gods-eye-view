@@ -101,9 +101,10 @@ export function createSceneLayer(
   let _lastUpdate = null;
   let _lastError = null;
   let _statusError = null;
-  let _listener = null;
+  // The panel handle of init: it repaints the row of this layer.
+  let _panel = null;
 
-  const notify = () => _listener?.();
+  const notify = () => _panel?.invalidate();
 
   function showScenes() {
     const lines = [];
@@ -255,10 +256,11 @@ export function createSceneLayer(
     source: service.label,
     updateInterval: 0,
 
-    init(viewer) {
+    init(viewer, { panel = null } = {}) {
       if (_viewer)
         throw new Error(`${service.name} layer is already initialized`);
       _viewer = viewer;
+      _panel = panel;
       const draw = drawOf(viewer);
       _lines = draw.lines({ id: `${ID}:lines`, clampTo: 'both', show: false });
       _fills = draw.shapes({ id: `${ID}:fills`, clampTo: 'both', show: false });
@@ -341,12 +343,9 @@ export function createSceneLayer(
       };
     },
 
-    setRowControlsListener(listener) {
-      _listener = listener;
-    },
-
     destroy() {
       if (!_lines) return;
+      _panel = null;
       reset();
       _enabled = false;
       _viewer = null;

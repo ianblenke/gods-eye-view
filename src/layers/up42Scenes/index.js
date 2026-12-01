@@ -116,7 +116,8 @@ export function createUp42ScenesLayer({
   let _lastUpdate = null;
   let _lastError = null;
   let _statusError = null;
-  let _listener = null;
+  // The panel handle of init: it repaints the row of this layer.
+  let _panel = null;
   let _quoteStep = 'idle';
   let _products = [];
   let _product = null;
@@ -124,7 +125,7 @@ export function createUp42ScenesLayer({
   let _quoteMessage = null;
 
   let _imagesOn = false;
-  const notify = () => _listener?.();
+  const notify = () => _panel?.invalidate();
   const sceneImages = createSceneImages({
     source,
     decodeImage,
@@ -457,9 +458,10 @@ export function createUp42ScenesLayer({
     source: 'UP42',
     updateInterval: 0,
 
-    init(viewer) {
+    init(viewer, { panel = null } = {}) {
       if (_viewer) throw new Error('UP42 Scenes layer is already initialized');
       _viewer = viewer;
+      _panel = panel;
       const draw = drawOf(viewer);
       const spec = { clampTo: 'both', show: false };
       _lines = draw.lines({ id: `${ID}:lines`, ...spec });
@@ -565,12 +567,9 @@ export function createUp42ScenesLayer({
       };
     },
 
-    setRowControlsListener(listener) {
-      _listener = listener;
-    },
-
     destroy() {
       if (!_lines) return;
+      _panel = null;
       reset();
       _enabled = false;
       _viewer = null;

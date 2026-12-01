@@ -87,9 +87,10 @@ export function createBeemapsBurstsLayer({
   let _lastUpdate = null;
   let _lastError = null;
   let _statusError = null;
-  let _listener = null;
+  // The panel handle of init: it repaints the row of this layer.
+  let _panel = null;
 
-  const notify = () => _listener?.();
+  const notify = () => _panel?.invalidate();
 
   function boxItem(id, bbox, style) {
     const [west, south, east, north] = bbox;
@@ -337,9 +338,10 @@ export function createBeemapsBurstsLayer({
     source: 'Bee Maps',
     updateInterval: 0,
 
-    init(viewer) {
+    init(viewer, { panel = null } = {}) {
       if (_viewer) throw new Error('Bee Maps Bursts is already initialized');
       _viewer = viewer;
+      _panel = panel;
       _boxes = drawOf(viewer).shapes({
         id: 'beemaps-bursts:boxes',
         show: false,
@@ -448,11 +450,8 @@ export function createBeemapsBurstsLayer({
       };
     },
 
-    setRowControlsListener(listener) {
-      _listener = listener;
-    },
-
     destroy() {
+      _panel = null;
       reset();
       _enabled = false;
       _confirming = null;

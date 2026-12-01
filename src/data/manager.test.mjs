@@ -2886,10 +2886,11 @@ test('[layer-lifecycle-002] send the event after an activity listener error', as
   const originalWarn = console.warn;
   console.warn = (...args) => warnings.push(args);
   try {
-    lifecycle.refreshLayerStats();
+    lifecycle.register({ id: 'old', name: 'Old', getStats: () => ({}) });
+    lifecycle.layers.get('old').panel.invalidate();
     assert.equal(events.length, 1);
     assert.equal(events[0], first);
-    assert.deepEqual(events[0], { type: 'status' });
+    assert.deepEqual(events[0], { type: 'panel', layerId: 'old' });
     assert.deepEqual(warnings, [['[Data] activity listener error:', failure]]);
   } finally {
     console.warn = originalWarn;
