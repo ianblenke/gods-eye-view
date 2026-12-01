@@ -49,4 +49,5 @@ The change adds no route and no QA script of the fork.
 - Known limit `catalog-coverage`: The catalog loader runs in each test process. So some lines of the i18n modules have coverage with no test of their results.
 - Known limit `mutation-record`: Decision D6 names no code change that makes the test of `qa-scripts-023` or of `layer-lifecycle-002` fail.
 - Known limit `ci-timer`: The two live timers of `airQuality/card.test.mjs` showed only in CI. No run on the development machine showed them, so the cause of these timers has no proof. The wait of 500 milliseconds also lets each shorter timer end. So this file cannot show a layer that does not clear such a timer.
+- Known limit `gesture-time`: The test of `cctv-card-frames-002` does not show that a time can start at a request with a user gesture.
 - Known limit `later-upstream`: Upstream has more commits after `2f735607f`. Later syncs merge them.
