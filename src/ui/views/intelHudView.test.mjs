@@ -541,23 +541,27 @@ test('HUD visual styles normalize, persist and update #intel-hud[data-hud-style]
   assert.equal(root.dataset.hudStyle, DEFAULT_HUD_STYLE);
 });
 
+// A promise of this test: the trace gate counts an assertion by the promise
+// that the code waited for, and the promise of Vue belongs to no test.
+const painted = () => new Promise((resolve) => nextTick(resolve));
+
 test('[hud-markings-005] shows no classification text of a host, and sets and restores the system line and the accent attribute', async (t) => {
   const { hud, root } = mount(t);
-  await nextTick();
+  await painted();
   const initialSystem = root.querySelector('.hud-system').textContent;
   hud.setIdentity({
     classification: 'FRONTIER // RX',
     system: '@OPERATOR',
     accent: true,
   });
-  await nextTick();
+  await painted();
   // The fork shows no classification line (spec hud-markings).
   assert.equal(root.textContent.includes('FRONTIER // RX'), false);
   assert.equal(root.querySelector('.hud-system').textContent, '@OPERATOR');
   assert.equal(root.dataset.identityAccent, 'on');
 
   hud.setIdentity(null);
-  await nextTick();
+  await painted();
   assert.equal(root.querySelector('.hud-system').textContent, initialSystem);
   assert.equal(root.hasAttribute('data-identity-accent'), false);
 });
