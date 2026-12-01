@@ -26,13 +26,13 @@ The fork gives `_defaultClassification` an empty value. The HUD view of the fork
 
 ### D5: One backfill test keeps the coverage
 
-Upstream removed the test that made a route source with no `fetchImpl` option. The file `source.js` did not change. The change adds one test of the fork for it.
+Upstream removed the test that made a route source with no `fetchImpl` option. The file `source.js` did not change. The change adds one fork test for the default transport.
 
 Purpose at archive time of `directions-source`: Get a route from the route proxy. Use the transport that the caller gives. With none, use the global fetch function.
 
 ### D6: Evidence of the tests
 
-For the panel handle, the upstream catalog tests failed before the fix. The fork tests were written after the code. Each change below makes a test fail:
+For the panel handle, the upstream catalog tests failed before the fix. This change wrote its fork tests after the code. Each change below makes a test fail:
 
 - A layer does not keep the panel handle: the test of the panel notice of that layer fails.
 - A layer calls the handle in `destroy`: the test of the panel notice of that layer fails.
@@ -44,4 +44,4 @@ For the panel handle, the upstream catalog tests failed before the fix. The fork
 
 ## Risks
 
-An upstream change to a shape that a fork layer reads can break the layer while the tests pass. A search agent that only reads then searched the tree at commit `91562e943` for such breaks. It found the row listener fault and the HUD banner fault.
+An upstream change to a shape that a fork layer reads can break the layer while the tests pass. After the merge, a read-only search agent searched the tree at commit `91562e943` for such faults. It found the fault of the row controls listener and the fault of the default HUD marking.

@@ -44,4 +44,5 @@ The change adds no route and no QA script of the fork.
 - Known limit `dead-style`: The upstream file `hud-styles.css` has rules for the removed HUD element. They have no effect.
 - Known limit `leak-record`: The record `openspec/trace/upstream-test-findings.json` gets 2 more upstream test files with a live timer. The record has no end date.
 - Known limit `catalog-coverage`: The catalog loader runs in each test process. So some lines of the i18n modules have coverage with no test of their results.
+- Known limit `mutation-record`: Decision D6 names no code change that makes the test of `qa-scripts-023` or of `layer-lifecycle-002` fail.
 - Known limit `later-upstream`: Upstream has more commits after `2f735607f`. Later syncs merge them.
