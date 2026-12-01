@@ -17,6 +17,7 @@
 - [x] 1.15 Keep the tests of these scenarios of `skywatch-scenes-layer`: skywatch-scenes-layer-024, skywatch-scenes-layer-025, skywatch-scenes-layer-026, skywatch-scenes-layer-027.
 - [x] 1.16 Write the test of qa-scripts-023.
 - [x] 1.17 Write the test of coverage-gate-108.
+- [x] 1.18 Write the test of directions-source-001.
 
 ## 2. Host evidence
 

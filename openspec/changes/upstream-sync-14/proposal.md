@@ -12,13 +12,14 @@ Upstream has more commits after that point. A large cleanup and a large feature 
 - Load the translation catalogs in each test run of the gate, as the upstream test runner does.
 - Show no government marking in the HUD. Upstream gives the HUD a default marking again.
 - Change the fork tests and some upstream tests to agree with the merged code.
+- Add the backfill scenario `directions-source-001`, because upstream removed the test that ran the default transport.
 - Run the adopt command for each upstream file that the merge brings and that has a coverage gap.
 
 ## Capabilities
 
 ### New Capabilities
 
-None.
+- `directions-source`: the default transport of the route source. It is a backfill.
 
 ### Modified Capabilities
 
@@ -28,7 +29,7 @@ None.
 
 ## Impact
 
-Rule 23: this change adds no code file that the fork writes.
+Rule 23: the change adds one test file that the fork writes: `src/layers/directions/source.forkBackfill.test.mjs`. The change adds it to `openspec/ownership.json`.
 
 Rule 25: upstream removed the row controls listener. The change writes again the scenarios `beemaps-frames-023`, `beemaps-bursts-030`, `scene-layers-026`, `up42-scenes-layer-028` and `skywatch-scenes-layer-028`. It retires no scenario.
 

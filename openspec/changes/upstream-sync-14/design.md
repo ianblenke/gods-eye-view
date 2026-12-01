@@ -23,6 +23,12 @@ The fork gives `_defaultClassification` an empty value. The HUD view of the fork
 - `layerState.test.mjs` uses the token `8` for the air quality layer, which the fork gave that layer before.
 - `qaRegister.test.mjs` counts 116 scripts.
 
+### D5: One backfill test keeps the coverage
+
+Upstream removed the test that made a route source with no `fetchImpl` option. The file `source.js` did not change. The change adds one test of the fork for it.
+
+Purpose at archive time of `directions-source`: Get a route from the route proxy. Use the transport that the caller gives. With none, use the global fetch function.
+
 ## Risks
 
 An upstream change to a shape that a fork layer reads can break the layer while the tests pass. The tasks check this after the merge.
