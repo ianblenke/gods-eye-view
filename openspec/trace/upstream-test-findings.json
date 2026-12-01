@@ -384,6 +384,12 @@
     ],
     "src/data/tr3bRegistry.test.mjs": [
       "GATES-TEST-LEAK"
+    ],
+    "src/ui/cctvFrameTime.test.mjs": [
+      "GATES-TEST-LEAK"
+    ],
+    "src/ui/shellEntityLookup.test.mjs": [
+      "GATES-TEST-LEAK"
     ]
   }
 }

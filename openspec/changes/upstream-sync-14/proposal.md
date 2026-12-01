@@ -38,4 +38,5 @@ The change adds no route and no QA script of the fork.
 
 - Known limit `host-identity`: Upstream lets a host program set a HUD classification text. The fork keeps the value and shows it nowhere.
 - Known limit `dead-style`: The upstream file `hud-styles.css` has rules for the removed HUD element. They have no effect.
+- Known limit `leak-record`: The record `openspec/trace/upstream-test-findings.json` gets 2 more upstream test files with a live timer. The record has no end date.
 - Known limit `later-upstream`: Upstream has more commits after `2f735607f`. Later syncs merge them.

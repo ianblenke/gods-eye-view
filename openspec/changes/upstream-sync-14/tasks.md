@@ -7,64 +7,16 @@
 - [x] 1.5 Load the catalog loader in each test run of the gate.
 - [x] 1.6 Change the fork tests and the upstream tests to agree with the merged code.
 - [x] 1.7 Write the test of beemaps-frames-023.
-- [x] 1.8 Keep the tests of these scenarios of `beemaps-frames`: 
-- **WHEN** the layer is enabled and a press gets an answer with 3 frames
-- **THEN** the data source has 3 entities, and the id of each entity is "beemaps:" followed by the , 
-- **WHEN** a press fails after a good answer
-- **THEN** the data source keeps its entities, and the info text starts with the message of the failure
-- **AND** the stats have , 
-- **WHEN** a test disables the layer while a request runs
-- **THEN** the request is aborted, an answer that arrives afterwards changes nothing, and the data source is hidden and has no entity
-- **AND** the stats have , 
-- **WHEN** a test calls , 
-- **WHEN** a test gives .
+- [x] 1.8 Keep the tests of these scenarios of `beemaps-frames`: beemaps-frames-019, beemaps-frames-020, beemaps-frames-021, beemaps-frames-022.
 - [x] 1.9 Write the test of beemaps-bursts-030.
-- [x] 1.10 Keep the tests of these scenarios of `beemaps-bursts`: 
-- **WHEN** a test gives .
-- [x] 1.11 Write the test of scene-layers-026.
-- [x] 1.12 Keep the tests of these scenarios of `scene-layers`: 
-- **WHEN** the layer is enabled and a press gets an answer with 3 scenes
-- **THEN** the data source has 3 entities for 3 scenes with one ring each
-- **AND** the id of each entity is "<layer>:" followed by the , 
-- **WHEN** a press fails after a good answer
-- **THEN** the data source keeps its entities, the list stays, and the info text starts with the message of the failure
-- **AND** the stats have , 
-- **WHEN** a test disables the layer while a search, a status request and a thumbnail request run
-- **THEN** the layer aborts each request, and an answer that arrives afterwards changes nothing
-- **AND** the data source is hidden and has no entity, and the stats have , 
-- **WHEN** a test calls , 
-- **WHEN** a test gives .
-- [x] 1.13 Write the test of up42-scenes-layer-028.
-- [x] 1.14 Keep the tests of these scenarios of `up42-scenes-layer`: 
-- **WHEN** the layer is enabled and a press gets an answer with 3 scenes
-- **THEN** the data source has 3 entities, and the id of each entity is "up42-scenes:" followed by the , 
-- **WHEN** a press fails after a good answer
-- **THEN** the data source keeps its entities, the list stays, and the info text starts with the message of the failure
-- **AND** the stats have , 
-- **WHEN** a test disables the layer while a search, a status request and a thumbnail request run
-- **THEN** the layer aborts each request, and an answer that arrives afterwards changes nothing
-- **AND** the data source is hidden and has no entity, and the stats have , 
-- **WHEN** a test calls , 
-- **WHEN** a test gives .
-- [x] 1.15 Write the test of skywatch-scenes-layer-028.
-- [x] 1.16 Keep the tests of these scenarios of `skywatch-scenes-layer`: 
-- **WHEN** the layer is enabled and a press gets an answer with 3 scenes
-- **THEN** the data source has 3 entities, and the id of each entity is "skywatch-scenes:" followed by the , 
-- **WHEN** a press fails after a good answer
-- **THEN** the data source keeps its entities, the list stays, and the info text starts with the message of the failure
-- **AND** the stats have , 
-- **WHEN** a test disables the layer while a search, a status request and a thumbnail request run
-- **THEN** the layer aborts each request, and an answer that arrives afterwards changes nothing
-- **AND** the data source is hidden and has no entity, and the stats have , 
-- **WHEN** a test calls , 
-- **WHEN** a test gives .
-- [x] 1.17 Write the test of qa-scripts-023.
-- [x] 1.18 Keep the tests of these scenarios of `qa-scripts`: 
-- **WHEN** the register checks the tracked QA scripts of this repository
-- **THEN** it checks all 116 tracked QA scripts
-- **AND** the register reports no QA error
-- **AND** the script qa-browserEvidence names .
-- [x] 1.19 Write the test of coverage-gate-108.
+- [x] 1.10 Write the test of scene-layers-026.
+- [x] 1.11 Keep the tests of these scenarios of `scene-layers`: scene-layers-022, scene-layers-023, scene-layers-024, scene-layers-025.
+- [x] 1.12 Write the test of up42-scenes-layer-028.
+- [x] 1.13 Keep the tests of these scenarios of `up42-scenes-layer`: up42-scenes-layer-024, up42-scenes-layer-025, up42-scenes-layer-026, up42-scenes-layer-027.
+- [x] 1.14 Write the test of skywatch-scenes-layer-028.
+- [x] 1.15 Keep the tests of these scenarios of `skywatch-scenes-layer`: skywatch-scenes-layer-024, skywatch-scenes-layer-025, skywatch-scenes-layer-026, skywatch-scenes-layer-027.
+- [x] 1.16 Write the test of qa-scripts-023.
+- [x] 1.17 Write the test of coverage-gate-108.
 
 ## 2. Host evidence
 
