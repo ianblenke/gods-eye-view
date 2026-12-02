@@ -1,0 +1,36 @@
+## Context
+
+The shared ancestor with the fork is `2f735607f`, the last commit of the fourteenth sync. The merged commit is the first-parent commit `6d4230ff0` of upstream main.
+
+## Decisions
+
+### D1: Stop before the large upstream feature
+
+The merge stops at `6d4230ff0`. The next upstream commit, `1d54d84a6`, is a follow-up of this cleanup. It is later in the first-parent list, so a later sync merges it with the large feature.
+
+### D2: Take the upstream form of a moved file
+
+When upstream moved a file, the fork takes the new name. The fork edits stay in the moved file. The fork test of the fire perimeter proxy had the same name as the new upstream test. So it moves to `firePerimeters.forkBackfill.test.mjs`.
+
+### D3: Keep the fork Dockerfile
+
+The fork image has its own base, its own environment and the entry `npm run dev`. The upstream Dockerfile has a different entry point. So the two upstream tests about that entry point stay out of the fork.
+
+### D4: Tests that used removed code
+
+- `ghostMaps/kml.test.mjs` reads each coordinate case through the public reader.
+- `perimeters/cards.forkBackfill.test.mjs` checks the card accent only.
+- `perimeters/inciweb.test.mjs` takes the first link of `findInciwebLinks`.
+- `radio/interaction.test.mjs` starts the interaction through `syncRadioLifecyclePresentation`.
+- `cctv/cards.forkBackfill.test.mjs` stops the loop through `teardownAmbientCards`.
+- `recentImagery/model.test.mjs` converts a rectangle of degrees and passes the words of `display.js` to the readout.
+- `recentImagery/thumbnails.test.mjs` gives each loader a thumbnail request, as upstream now requires.
+- `wind/model.test.mjs` has no test of a color, because the code has no color function.
+
+### D5: Specs that name removed code
+
+The scenario `wind-019` no longer says that the model gives a color. The scenario `recent-imagery-009` no longer says radians.
+
+## Risks
+
+An upstream change to a shape that a fork layer reads can break the layer while the tests pass. After the merge, a read-only search agent searches the tree for such faults.
