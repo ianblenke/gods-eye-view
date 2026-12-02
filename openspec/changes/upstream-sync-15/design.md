@@ -49,9 +49,11 @@ The first review round asked for exact values in two tests. Each code change bel
 
 ### D8: One correction after the first CI run
 
-CI of the pull request failed with two cases of the upstream test `localAdsb/proxyRetry.test.mjs`. The runs on the development machine passed, also under a heavy load. The test waited six turns of the event loop after each request. The proxy reads and writes a cache file, so a slow machine can need more turns.
+CI of the pull request failed with two cases of the upstream test `localAdsb/proxyRetry.test.mjs`. The runs on the development machine passed, also when the machine had a heavy load. The test waited six turns of the event loop after each request. The proxy reads and writes a cache file, so a slow machine can need more turns.
 
-The test now waits until the call count or the result shows the step, with a limit of two seconds. No code change makes this test fail, so D8 has no evidence of the fault.
+The test now waits for the answer of the first request and then for six turns, so the queue has recorded the failure before the clock moves. It then waits until the result has the expected value, with a limit of two seconds.
+
+This code change makes the test fail: the queue does not remove the key from `seen` after a temporary failure. The test then finds one call, not two. This proves that the test finds the fault. It does not prove the cause of the CI failure.
 
 ## Risks
 

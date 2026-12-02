@@ -8,6 +8,11 @@ import { createLocalAdsbEnrichment } from './enrichment.js';
 import { adsbdbProxy } from '../../../server/providers/aircraft/enrichment.js';
 import { createFlightSource } from '../../sources/live/standalone.js';
 
+const turns = async () => {
+  for (let i = 0; i < 6; i += 1)
+    await new Promise((resolve) => setImmediate(resolve));
+};
+
 // A slow machine needs more than a fixed count of turns: the proxy reads and
 // writes its cache file, so each step waits for real input and output.
 const settle = async (done) => {
@@ -54,11 +59,12 @@ for (const failure of ['503', '429', 'timeout']) {
     adsbdbProxy().configureServer({
       middlewares: { use: (_path, fn) => (handler = fn) },
     });
+    let answered = 0;
     const proxyFetch = async (input) => {
       const url = String(input);
       assert.ok(url.startsWith('/api/adsbdb/'));
       const req = { url: url.slice('/api/adsbdb'.length) };
-      return new Promise((resolve) => {
+      const response = await new Promise((resolve) => {
         let status = 200;
         const res = {
           writeHead(s) {
@@ -75,6 +81,8 @@ for (const failure of ['503', '429', 'timeout']) {
         };
         handler(req, res);
       });
+      answered += 1;
+      return response;
     };
     const clock = { now: 100_000 };
     const enrichment = createLocalAdsbEnrichment({
@@ -84,7 +92,9 @@ for (const failure of ['503', '429', 'timeout']) {
     t.after(() => enrichment.destroy());
 
     enrichment.request({ icao: 'abc9f1' });
-    await settle(() => upstreamCalls === 1);
+    // The queue records the failure after the answer, so wait for the answer and then for the turns of the queue.
+    await settle(() => answered === 1);
+    await turns();
     assert.equal(upstreamCalls, 1);
 
     healthy = true;
