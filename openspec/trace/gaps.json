@@ -10713,8 +10713,8 @@
     },
     "src/layers/traffic/animation.js": {
       "loaded": true,
-      "lines": 27,
-      "branches": 31,
+      "lines": 24,
+      "branches": 29,
       "functions": 0,
       "totals": {
         "lines": 365,
@@ -14674,11 +14674,11 @@
     "src/search/placeSuggestions.js": {
       "loaded": true,
       "lines": 2,
-      "branches": 19,
+      "branches": 18,
       "functions": 0,
       "totals": {
         "lines": 266,
-        "branches": 106,
+        "branches": 107,
         "functions": 15
       },
       "sha": "02b1dbab1852c8b9049f1e88edeafd21b0b3c988018348a7fef3f8ca6e56acc3",
