@@ -1204,7 +1204,7 @@ test('destroy releases every shared registration this layer took', async (t) => 
   );
   assert.equal(app.holds().includes('transit'), false);
   assert.equal(app.state()._viewer, null);
-  assert.equal(app.state()._dataManager, null);
+  assert.equal(app.state()._panel, null);
 });
 
 test('two layers built from the factory share no state', async (t) => {
@@ -5148,4 +5148,23 @@ test('holding a vehicle out of view tells its view at once the floor it stands o
   assert.equal(app.layer.setCockpitSubject(entry.key), true);
   const floorM = app.layer.getCockpitSubject().position.groundHeightM;
   assert.ok(Math.abs(floorM - 100) < 1.5, `up the hill, got ${floorM} m`);
+});
+
+test('a model hands over at the icon’s drawn size, its preset’s scale and halo included', async (t) => {
+  const models = await fleetModelFakes();
+  const app = harness(t, { fleet: models.fleet, altitude: 1_000 });
+  models.watch(app.draw);
+  const key = await busRunningNorth(app);
+  const [entry] = app.vehicles();
+  const rendering = app.layer._transitPartsForTest().rendering;
+  for (const style of ['normal', 'thermal']) {
+    app.style(style);
+    app.advance(250);
+    app.settle();
+    const item = rendering._modelItemForTest(key);
+    assert.ok(item, `${style}: a model item`);
+    // Under a mono preset the glyph draws larger and haloed (about 31 px).
+    assert.equal(item.symPx, entry.marker.width, style);
+    if (style === 'thermal') assert.ok(item.symPx > 25, `${item.symPx}`);
+  }
 });

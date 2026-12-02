@@ -1,0 +1,19 @@
+Verdict: FAIL
+
+Commit read: 3c9869c2c, as the caller named it, in the tree `/home/ianblenke/docker/gev-work/upstream-sync-14`. Round 3, Scope: diff 867e9c8e9. Paths are relative to that tree. `<change>` is `openspec/changes/archive/2026-12-01-upstream-sync-14`.
+
+- [ ] FINDING major S20 <change>/specs/cctv-card-frames/spec.md:5 (also openspec/specs/cctv-card-frames/spec.md:10) "MUST keep the smallest time between two requests" Agreement with the code. `src/layers/cctv/cards.js:292` records no time for a request that a user gesture starts, so a shorter time before such a request is not kept. Write: "MUST keep the smallest time before a request that no user gesture starts."
+- [ ] FINDING major S21 <change>/design.md:50 "left two live timers" and <change>/proposal.md:51 "The live timer of `airQuality/card.test.mjs`", "that timer" Agreement in the prose. The design gives two timers, and the known limit `ci-timer` gives one. Write in the proposal: "The two live timers of `airQuality/card.test.mjs` showed only in CI. No run on the development machine showed them, so the cause of these timers has no proof."
+- [ ] FINDING major S22 <change>/design.md:49 "the ledger allows 64" Agreement with the ledger. `openspec/trace/gaps.json:7041` now records 22 lines for `cards.js`, and the largest tolerance is 8. The number 64 agrees with the earlier entry of 56 lines in `history.jsonl`. Write: "At that time, the ledger allowed 64."
+- [ ] FINDING major S23 <change>/tasks.md:45 "- [ ] 3.7 Open the pull request." Agreement in the prose. The new text at design.md:47 says "CI of the pull request failed", so the pull request is open, but the task shows that this work is not complete. Check the box of task 3.7.
+- [ ] FINDING minor S24 <change>/specs/cctv-card-frames/spec.md:22,27,28 (also openspec/specs/cctv-card-frames/spec.md:27,32,33), <change>/design.md:57,59 and `src/layers/cctv/cards.forkBackfill.test.mjs:365` "The stop of the loop", "after the stop", "the stop detaches" Verbs. The text uses the verb "stop" as a noun. Write in the requirement: "When the code stops the loop, it MUST detach each open request." Write in the scenario: "no step runs after the code stops the loop". Write in the title: "starts one loop, and detaches each open request when it stops the loop".
+- [ ] FINDING minor S25 `src/layers/cctv/cards.forkBackfill.test.mjs:327` "draws a frame that arrives into the slot of the camera" Test names. "into the slot" can go with "draws" or with "arrives". Write: "draws a frame that arrives and puts it into the slot of the camera".
+- [ ] FINDING minor S26 <change>/proposal.md:17 "Close each layer" One word, one meaning. Task 1.26 and the design use "destroy" for the same action. Write: "Destroy each layer at the end of the upstream test `airQuality/card.test.mjs`."
+- [ ] FINDING minor S27 <change>/proposal.md:16 "Only a real timer ran that code in other tests" Articles and nouns. No earlier code gives "that code" a clear reference. Write: "In other tests, only a real timer ran the code of the frame requests, so its coverage was not the same on each machine."
+
+Notes for the lead:
+- S20 changes requirement text, so the ratchet must run again. Change the delta spec and the main spec together.
+- The round 2 corrections S12 and S15 to S17 are in the design. S18 (the task line) and S19 are in text that this round did not change, and `review.md` must keep their disposition.
+- The four code changes in D7 agree with the assertions of the three new tests, by reading only.
+
+Not checked: I ran no code and no git, did not check the CI log (74 lines, two timers), and did not review the new code comments, because the agent rules exclude code. The gate log shows one error, `REVIEW-MISSING`, which is expected until `review.md` exists. Risk: this is the last round, and S20 to S23 are major, so they stop the build until they are corrected.

@@ -130,8 +130,9 @@ function harness(
     line: view.item('lines', id),
     fill: view.item('fills', id),
   });
-  layer.setRowControlsListener(() => notices.push(controls().info));
-  layer.init(viewer);
+  layer.init(viewer, {
+    panel: { invalidate: () => notices.push(controls().info) },
+  });
   layer.enable();
   t.after(() => layer.destroy());
   return {

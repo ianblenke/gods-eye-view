@@ -144,15 +144,18 @@ function harness({
     },
     clearTimer: (id) => cleared.push(id),
   });
-  layer.setRowControlsListener(() => {
-    notices += 1;
-  });
+  const panel = {
+    invalidate: () => {
+      notices += 1;
+    },
+  };
   const chips = () => layer.getRowControls().chips;
   const chip = (id) => chips().find((entry) => entry.id === id);
   const confirmChip = () =>
     chips().find((entry) => entry.id.startsWith('confirm:'));
   return {
     layer,
+    panel,
     viewer,
     calls,
     picks,
@@ -174,7 +177,7 @@ function harness({
       ...(draw.set('beemaps-bursts:boxes')?.items.keys() ?? []),
     ],
     async ready() {
-      layer.init(viewer);
+      layer.init(viewer, { panel });
       layer.enable(viewer);
       await layer.update();
     },
@@ -295,7 +298,7 @@ test('[beemaps-bursts-002] sends no confirm and no second request while a quote 
 
 test('[beemaps-bursts-004] has two chips with onClick functions and no params after enable, and none before and after', async () => {
   const h = harness();
-  h.layer.init(h.viewer);
+  h.layer.init(h.viewer, { panel: h.panel });
   assert.deepEqual(h.chips(), []);
   h.layer.enable(h.viewer);
   const chips = h.chips();
@@ -372,7 +375,7 @@ test('[beemaps-bursts-005] shows a failed status, leaves both chips enabled and 
     },
   ]) {
     const h = harness({ status });
-    h.layer.init(h.viewer);
+    h.layer.init(h.viewer, { panel: h.panel });
     h.layer.enable(h.viewer);
     assert.equal(await h.layer.update(), true);
     assert.equal(h.info(), 'The server did not give the status of the bursts.');
@@ -390,7 +393,7 @@ test('[beemaps-bursts-005] shows a failed status, leaves both chips enabled and 
 test('[beemaps-bursts-005] shows the hint for a good status and clears an older failure', async () => {
   let answer = { ok: false };
   const h = harness({ status: async () => answer });
-  h.layer.init(h.viewer);
+  h.layer.init(h.viewer, { panel: h.panel });
   h.layer.enable(h.viewer);
   await h.layer.update();
   assert.notEqual(h.info(), HINT);
@@ -408,7 +411,7 @@ test('[beemaps-bursts-005] aborts the first status request when a second update 
   const waits = [deferred(), deferred(), deferred()];
   let n = 0;
   const h = harness({ status: () => waits[n++].promise });
-  h.layer.init(h.viewer);
+  h.layer.init(h.viewer, { panel: h.panel });
   h.layer.enable(h.viewer);
   const first = h.layer.update();
   const second = h.layer.update();
@@ -1458,7 +1461,7 @@ test('[beemaps-bursts-019] ignores the answer of a list that the layer was disab
 
 test('[beemaps-bursts-020] hides the boxes with the draw set and disposes the draw set on destroy', async () => {
   const h = harness();
-  h.layer.init(h.viewer);
+  h.layer.init(h.viewer, { panel: h.panel });
   assert.equal(h.boxes().show, false);
   h.layer.enable(h.viewer);
   assert.equal(h.boxes().show, true);
@@ -1600,14 +1603,14 @@ test('[beemaps-bursts-006] sends no second quote request from an old quote chip 
 
 test('[beemaps-bursts-030] tells the panel once for a status answer, and not for a status that was aborted', async () => {
   const h = harness();
-  h.layer.init(h.viewer);
+  h.layer.init(h.viewer, { panel: h.panel });
   h.layer.enable(h.viewer);
   const before = h.notices();
   await h.layer.update();
   assert.equal(h.notices(), before + 1);
   const wait = deferred();
   const h2 = harness({ status: () => wait.promise });
-  h2.layer.init(h2.viewer);
+  h2.layer.init(h2.viewer, { panel: h2.panel });
   h2.layer.enable(h2.viewer);
   const pending = h2.layer.update();
   h2.layer.disable(h2.viewer);
@@ -1728,17 +1731,24 @@ test('[beemaps-bursts-030] tells the panel zero times for presses after disable'
   assert.equal(h.notices(), n);
 });
 
-test('[beemaps-bursts-030] calls no listener after setRowControlsListener(null)', async () => {
+test('[beemaps-bursts-030] tells the panel zero times after destroy', async () => {
   const h = harness();
   await h.ready();
-  const n = h.notices();
-  h.layer.setRowControlsListener(null);
-  await h.chip('quote').onClick();
+  const quote = h.chip('quote').onClick;
+  const list = h.chip('list').onClick;
+  await quote();
   h.unlock();
-  await h.confirmChip().onClick();
-  await h.chip('list').onClick();
+  const presses = [
+    quote,
+    list,
+    h.chip('cancel').onClick,
+    h.confirmChip().onClick,
+  ];
+  const before = h.notices();
+  h.layer.destroy();
+  for (const press of presses) await press();
   await h.layer.update();
-  assert.equal(h.notices(), n);
+  assert.equal(h.notices(), before);
 });
 
 test('[beemaps-bursts-002] sends no confirm request when enable is called again while a quote is shown', async () => {
@@ -1763,7 +1773,7 @@ test('[beemaps-bursts-002] removes the data source on destroy and gives a layer 
   assert.equal(h.info(), HINT);
   assert.equal(await h.layer.update(), false);
   assert.equal(first.disposed, true);
-  h.layer.init(h.viewer);
+  h.layer.init(h.viewer, { panel: h.panel });
   assert.notEqual(h.boxes(), first);
   h.layer.enable(h.viewer);
   await h.layer.update();
@@ -1880,7 +1890,7 @@ test('[beemaps-bursts-005] shows the text for off first when the status is off a
 
 test('[beemaps-bursts-005] does not abort a status request that has ended, and gives the press error before the status error', async () => {
   const h = harness();
-  h.layer.init(h.viewer);
+  h.layer.init(h.viewer, { panel: h.panel });
   h.layer.enable(h.viewer);
   await h.layer.update();
   await h.layer.update();
@@ -1915,7 +1925,7 @@ test('[beemaps-bursts-008] picks the point at the middle of the canvas on the el
 
 test('[beemaps-bursts-008] gives the sky text for a viewer with no scene, and quotes a viewer with no globe', async () => {
   const noScene = harness();
-  noScene.layer.init(noScene.viewer);
+  noScene.layer.init(noScene.viewer, { panel: noScene.panel });
   noScene.layer.enable(noScene.viewer);
   delete noScene.viewer.scene;
   await noScene.chip('quote').onClick();
@@ -2256,7 +2266,7 @@ test('[beemaps-bursts-016] gives an enabled quote chip after destroy, init and e
   await h.confirmChip().onClick();
   assert.equal(h.chip('quote').disabled, true);
   h.layer.destroy(h.viewer);
-  h.layer.init(h.viewer);
+  h.layer.init(h.viewer, { panel: h.panel });
   h.layer.enable(h.viewer);
   await h.layer.update();
   assert.equal(h.chip('quote').disabled, false);
@@ -2290,7 +2300,7 @@ test('[beemaps-bursts-005] keeps the message for off after the answer of a quote
     status: () => status[n++].promise,
     quote: () => quote.promise,
   });
-  h.layer.init(h.viewer);
+  h.layer.init(h.viewer, { panel: h.panel });
   h.layer.enable(h.viewer);
   const first = h.layer.update();
   status[0].resolve({ ok: true, enabled: true, configured: true });
@@ -2319,9 +2329,9 @@ test('[beemaps-bursts-002] sends no confirm request when the layer is destroyed 
   assert.equal(h.calls.confirm.length, 0);
 });
 
-test('[beemaps-bursts-030] calls the listener zero times for enable, disable and destroy', async () => {
+test('[beemaps-bursts-030] tells the panel zero times for enable, disable and destroy', async () => {
   const h = harness();
-  h.layer.init(h.viewer);
+  h.layer.init(h.viewer, { panel: h.panel });
   const n = h.notices();
   h.layer.enable(h.viewer);
   h.layer.disable(h.viewer);

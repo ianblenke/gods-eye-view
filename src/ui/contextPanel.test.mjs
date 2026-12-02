@@ -127,6 +127,8 @@ function fixture(
   );
   const followed = [];
   const flown = [];
+  const picked = [];
+  const letGone = [];
   const asked = [];
   // The data manager's change listeners: a test announces a layer change.
   const layerListeners = new Set();
@@ -193,6 +195,11 @@ function fixture(
         ['flights', 'military', 'satellites'].includes(card?.layerId),
       follow: (card) => followed.push(card.key),
       flyTo: (card) => flown.push(card.key),
+      // As the app answers it: a layer that selects by id takes the pick.
+      pick: (card) =>
+        typeof manager.layers.get(card.layerId)?.module?.pickById ===
+          'function' && Boolean(picked.push(card.key)),
+      letGo: (card) => letGone.push(card.key),
       ask: (card, title) => asked.push({ key: card.key, title }),
     });
     cards.publishInspectorRows(manager.getAll());
@@ -208,6 +215,8 @@ function fixture(
     pinia,
     followed,
     flown,
+    picked,
+    letGone,
     asked,
     close,
     notifyLayers,
@@ -393,9 +402,15 @@ test('with Context closed, the collapsible sections are already in the page for 
 
 const NEAREST = '.nearby-lists__row--nearest button';
 
-test('nothing picked: one list per layer that is on, nearest first; its first row selects and follows', async (t) => {
-  const { $, cards, followed } = fixture(t, [
-    flightsOn([flight('far01', 30.9, -97.74), flight('near01', 30.31, -97.74)]),
+test('nothing picked: one list per layer that is on, nearest first; its first row is picked as a click picks it', async (t) => {
+  const { $, cards, followed, flown, picked, letGone } = fixture(t, [
+    {
+      ...flightsOn([
+        flight('far01', 30.9, -97.74),
+        flight('near01', 30.31, -97.74),
+      ]),
+      module: { pickById: () => true },
+    },
     // A closer vessel on a layer that is off never counts.
     {
       id: 'ais-live-vessels',
@@ -435,7 +450,17 @@ test('nothing picked: one list per layer that is on, nearest first; its first ro
   nearest.click();
   await nextTick();
   assert.equal(cards.card?.identity.id, 'near01');
-  assert.deepEqual(followed, [cards.card.key], 'one tap selects and follows');
+  assert.deepEqual(followed, [], 'a tap does not follow');
+  assert.deepEqual(
+    picked,
+    [cards.card.key],
+    'its layer selects and centres it, as a click on it does',
+  );
+  assert.deepEqual(flown, [], 'no framing flight besides');
+  // Closing the card lets the selection go, though nothing follows it.
+  const key = cards.card.key;
+  cards.clear();
+  assert.deepEqual(letGone, [key]);
 });
 
 test('selected flight route rounds a 999.6 metre leg to one kilometre', async (t) => {
@@ -970,6 +995,68 @@ test('the globe satellite class bar identifies the subset it represents', async 
   assert.equal(block.querySelector('strong').textContent, '5');
   assert.equal(block.querySelectorAll('.view-context__bar span').length, 2);
   assert.match(block.textContent, /Breakdown covers 2 of 5 loaded/);
+});
+
+test('each bar part has its own tone; only a folded tail is the grey Other', async (t) => {
+  // One ship of each of the seven vessel categories by its AIS type code.
+  const codes = ['80', '70', '60', '30', '52', '37', '90'];
+  const ships = codes.map((code, i) => ({
+    id: `ship-${i}`,
+    shipType: code,
+    mmsi: `36699910${i}`,
+    ...HERE,
+  }));
+  // Six satellite classes: four kept, the last two folded into an Other
+  // that is the largest part.
+  const satellites = ['Station', 'Weather', 'Navigation', 'Science']
+    .flatMap((name) => [name, name, name])
+    .concat(['Comms', 'Comms', 'Military', 'Military'])
+    .map((name, i) => ({ id: `sat-${i}`, satelliteClass: name, ...HERE }));
+  const { $, cards } = fixture(t, [
+    {
+      id: 'ais-live-vessels',
+      name: 'Vessels',
+      enabled: true,
+      records: ships,
+      stats: { count: ships.length },
+    },
+    {
+      id: 'satellites',
+      name: 'Satellites',
+      enabled: true,
+      records: satellites,
+      stats: { count: satellites.length },
+    },
+  ]);
+  cards.setView({ center: HERE, heightM: 20_000_000 });
+  await nextTick();
+  const tones = (layer, part) =>
+    [
+      ...$(`.view-context__block[data-layer="${layer}"]`).querySelectorAll(
+        part,
+      ),
+    ].map((node) => node.dataset.tone);
+  const seven = ['0', '1', '2', '3', '4', '5', '6'];
+  assert.deepEqual(
+    tones('ais-live-vessels', '.view-context__bar span').sort(),
+    seven,
+  );
+  assert.deepEqual(
+    tones('ais-live-vessels', '.view-context__bar-key span').sort(),
+    seven,
+  );
+  const keyed = $(
+    '.view-context__block[data-layer="satellites"] .view-context__bar-key span',
+  );
+  assert.match(keyed.textContent, /Other 4/);
+  assert.equal(keyed.dataset.tone, 'other');
+  assert.deepEqual(tones('satellites', '.view-context__bar span'), [
+    'other',
+    '0',
+    '1',
+    '2',
+    '3',
+  ]);
 });
 
 test('the incident locator shows its state alongside its place rows at globe height', async (t) => {
@@ -3329,4 +3416,58 @@ test('globe search names a layer whose feed is unavailable with no records', asy
   contextSearchText.value = 'est dam';
   await nextTick();
   assert.match(status() ?? '', /Unavailable layers: .*Satellites/);
+});
+
+test('a selected flight whose position is in doubt says so where it is', async (t) => {
+  const { $, cards } = fixture(t, [
+    flightsOn([
+      { ...flight('doubt1', HERE.lat, HERE.lon), positionUnconfirmed: true },
+    ]),
+  ]);
+  cards.setView({ center: HERE, heightM: 40_000 });
+  await nextTick();
+  $(NEAREST).click();
+  await nextTick();
+  assert.match(
+    $('.entity-card__where').textContent,
+    /\d°[NS].*\(position unconfirmed\)/,
+  );
+});
+
+test('a selected flight with a confirmed position does not', async (t) => {
+  const { $, cards } = fixture(t, [
+    flightsOn([flight('fine01', HERE.lat, HERE.lon)]),
+  ]);
+  cards.setView({ center: HERE, heightM: 40_000 });
+  await nextTick();
+  $(NEAREST).click();
+  await nextTick();
+  assert.doesNotMatch($('.entity-card__where').textContent, /unconfirmed/);
+});
+
+test('a selected military aircraft whose position is in doubt says so where it is', async (t) => {
+  const { $, cards } = fixture(t, [
+    {
+      id: 'military',
+      name: 'Military Flights',
+      enabled: true,
+      records: [
+        {
+          ...flight('mil001', HERE.lat, HERE.lon),
+          military: true,
+          positionUnconfirmed: true,
+        },
+      ],
+      stats: { count: 1, lastUpdate: Date.now() },
+    },
+  ]);
+  cards.setView({ center: HERE, heightM: 40_000 });
+  await nextTick();
+  $(NEAREST).click();
+  await nextTick();
+  assert.equal(cards.card?.layerId, 'military');
+  assert.match(
+    $('.entity-card__where').textContent,
+    /\(position unconfirmed\)/,
+  );
 });
