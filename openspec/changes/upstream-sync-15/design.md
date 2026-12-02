@@ -25,6 +25,7 @@ The fork image has its own base, its own environment and the entry `npm run dev`
 - `cctv/cards.forkBackfill.test.mjs` stops the loop through `teardownAmbientCards`.
 - `recentImagery/model.test.mjs` converts a rectangle of degrees and passes the words of `display.js` to the readout.
 - `recentImagery/thumbnails.test.mjs` gives each loader a thumbnail request, as upstream now needs.
+- `tooling/blenderCameraCli.test.mjs` gives the size-limited exporter child no coverage file, as the removed fork test did.
 - `wind/model.test.mjs` has no test of a color, because the code has no color function.
 
 ### D5: Specs that name removed code
