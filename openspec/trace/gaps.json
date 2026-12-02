@@ -9233,7 +9233,7 @@
       "functions": 2,
       "totals": {
         "lines": 240,
-        "branches": 86,
+        "branches": 81,
         "functions": 22
       },
       "sha": "91e5c06be40349225caf423ae522ab6600302c8f9f4338201a4db4a273f05504",
