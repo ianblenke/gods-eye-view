@@ -2,7 +2,9 @@
 
 The owner asked on 2026-12-01 to run the fifteenth upstream sync.
 The fourteenth sync merged upstream up to `2f735607f`. This change merges the next upstream pull request, number 1974, with the commit `6d4230ff0`.
-That pull request is a cleanup of 1433 files. It moves modules, removes unused exports and replaces some application wrappers with the layers themselves.
+That pull request is a cleanup of 1433 files.
+
+It moves modules, removes unused exports and replaces some application wrappers with the layers themselves.
 Upstream has more commits after that point. A large feature starts there, so a later sync merges it.
 
 ## What Changes

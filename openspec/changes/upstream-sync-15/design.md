@@ -24,7 +24,7 @@ The fork image has its own base, its own environment and the entry `npm run dev`
 - `radio/interaction.test.mjs` starts the interaction through `syncRadioLifecyclePresentation`.
 - `cctv/cards.forkBackfill.test.mjs` stops the loop through `teardownAmbientCards`.
 - `recentImagery/model.test.mjs` converts a rectangle of degrees and passes the words of `display.js` to the readout.
-- `recentImagery/thumbnails.test.mjs` gives each loader a thumbnail request, as upstream now requires.
+- `recentImagery/thumbnails.test.mjs` gives each loader a thumbnail request, as upstream now needs.
 - `wind/model.test.mjs` has no test of a color, because the code has no color function.
 
 ### D5: Specs that name removed code
