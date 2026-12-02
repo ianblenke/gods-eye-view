@@ -21,5 +21,6 @@ docs/media
 **/ENVIRONMENT
 qa-artifacts
 .gstack
+*.log
 .DS_Store
 ._*

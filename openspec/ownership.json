@@ -15,7 +15,7 @@
     "docs/roadmap/",
     "openspec/",
     "scripts/spec/",
-    "server/providers/firePerimeters.test.mjs",
+    "server/providers/firePerimeters.forkBackfill.test.mjs",
     "server/providers/beemaps.js",
     "server/providers/beemaps/",
     "server/providers/beemaps-burst.js",

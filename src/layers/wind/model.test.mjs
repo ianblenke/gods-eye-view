@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { advectParticle, sampleWind, windColor } from './model.js';
+import { advectParticle, sampleWind } from './model.js';
 
 const field = {
   u: Float32Array.from([1, 2, 3, 4]),
