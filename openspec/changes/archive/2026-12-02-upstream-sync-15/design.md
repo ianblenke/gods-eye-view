@@ -40,7 +40,7 @@ This code change makes the test fail: the default settle function returns false.
 
 Purpose at archive time of `fake-globe-port`: Give tests a fake globe port. With no settle function, it reports each kind as settled.
 
-### D7: Two tests are stronger after the first review round
+### D7: Two tests check exact values after the first review round
 
 The first review round asked for exact values in two tests. Each code change below makes a test fail:
 
@@ -49,4 +49,4 @@ The first review round asked for exact values in two tests. Each code change bel
 
 ## Risks
 
-An upstream change to a shape that a fork layer reads can break the layer while the tests pass. After the merge, a search agent that reads only searches the tree for such faults.
+An upstream change to a shape that a fork layer reads can break the layer while the tests pass. After the merge, a search agent that can only read searches the tree for such faults.

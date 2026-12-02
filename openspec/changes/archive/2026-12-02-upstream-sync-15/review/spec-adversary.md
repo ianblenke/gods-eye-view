@@ -1,24 +1,37 @@
 Verdict: PASS
 
-Tree read: `/home/ianblenke/docker/gev-work/upstream-sync-15`, commit `bdca6580b` (branch `upstream-sync-15`). I did not run code. I read the change documents, the three spec deltas, the tests named in the brief, `conflict-resolutions.diff`, `after-merge.diff` and the ownership diff.
+Commit read: `3bc15657c`, tree `/home/ianblenke/docker/gev-work/upstream-sync-15`, round 2, scope diff since `bdca6580b`. I ran no code. I read `round2.diff`, the two round-1 reports and the two source functions the new test assertions depend on. I read only the ERROR lines of `gates-docs.round2.log`.
 
-Gate output: `gates-docs.log` has one error, `REVIEW-MISSING`, which is expected. I read only the gate log's ERROR lines and spot-checked the trace. The `upstream-sync-15` lines in `gaps.json` are adopt records, as rule 21 expects.
+Gate output: the one error is `REVIEW-MISSING` at `openspec/changes/archive/2026-12-02-upstream-sync-15/review.md`, which is expected.
 
-Facts checked:
-- **Scenarios written again.** `wind-019` and `recent-imagery-009` are rewritten in the delta specs and in `openspec/specs/`. Each test tag matches its new text.
-- **Backfill.** `fake-globe-port-001` is new, and its test file is in `ownership.json`. The test asserts the default answer for two kinds. It also asserts that a settle function from the test gives the answer, so it covers the WHEN and both THEN and AND lines.
-- **No retired scenarios.** The proposal says the change retires none. Both rewritten IDs still have tests.
-- **Public-function claim.** It holds for each case I checked.
-  - `ghostmaps-025`: the test reads placemarks through `readGhostMapsKml` and asserts the positions.
-  - `perimeters-006`: the card test keeps the `card.accent === '#8bc34a'` assertion, so dropping the direct `containmentAccent(100)` call lost nothing.
-  - `perimeters-007`: the local `resolveInciwebNodeLink` helper wraps `findInciwebLinks(...)[0]`.
-  - `recent-imagery-006`: the test now uses `sizeRefusal('View', undefined)` and keeps the exact message.
-- **Reticulum change.** `reticulum.js` now builds `${address.origin}/interfaces.json`. `tapAddress.js` gives `origin` as `http://host:port`. `reticulumProxy.test.mjs` asserts the exact URLs, so the change has real tests.
+Round-1 findings against the files:
+- **F1 (wind-019 longitude):** closed.
+  - `src/layers/wind/model.test.mjs` now asserts `Math.abs(particle.lon - -171.7336) < 1e-3`.
+  - By hand, `metersPerDegreeLon(88)` is about 3885 m, so the longitude moves 36000/3885 ≈ 9.266° and `179 + 9.266` wraps to -171.734. The value is right.
+  - Design D7 names a mutation that fails it: using the equator length for a degree of longitude gives about 179.3, which fails `lon < 0`.
+  - The `windSpeed` test is now in the proposal as the known limit `wind-speed`.
+- **F2 (recent-imagery-009 box):** closed.
+  - The test now uses `assert.deepEqual(box, { west: -90, south: 0, east: -45, north: 30 })`.
+  - `boxFromDegrees` calls `mapBox` with the identity function, so a south or east fault now fails the test.
+  - Design D7 names the north-for-south mutation.
+- **F3 (vue-timer):** closed. The proposal now has the known limit `vue-timer`.
+- **S1 (requirement text, major):** closed.
+  - The requirement now says "report each kind as settled" in both the delta spec and `openspec/specs/fake-globe-port/spec.md`.
+  - The two texts agree with each other, with the scenario and with the purpose line.
+- **S2 (entry point):** closed.
+  - `proposal.md:16` and `design.md:17` both say "entry point".
+  - A grep for "entry" and "real" in the proposal, design and tasks finds no other use.
+- **S3 (tasks 1.11 wording):** closed. The new text is "faults in the behavior of the fork".
+- **S4 (design "code change below"):** closed. The text now reads "This code change makes the test fail".
+- **S5 (search agent):** closed. The text now reads "a search agent that reads only".
+- **S6 (proposal "real layers"):** closed. The text now reads "the layers of upstream".
 
-Findings (all minor):
+Faults that a correction adds: none found.
+- Design D7 follows the pattern of D6. Each mutation names one function and one test that fails.
+- The two new known limits are one sentence each and use the same pattern as the existing ones.
+- No scenario text changed, so no test tag needs a rename.
+- The only code edits are two test assertions that got stronger, so no ledger entry or coverage figure moves.
 
-- [ ] FINDING minor F1 src/layers/wind/model.test.mjs:24 The `wind-019` test checks the latitude clamp exactly (`lat === 89`). For longitude it checks only `lon < 0` and `lon >= -180`. The scenario says the model "moves it within bounds". A wrong wrap amount, such as 179 plus 18 degrees giving -163, passes. Assert the exact longitude (about -171.73 for u=10, dt=3600 at latitude 88). Also, the second `wind-019` test (`windSpeed(3, 4) === 5`) has no matching line in the scenario text. The author can accept this as a known limit, or tie the test to a scenario line.
-- [ ] FINDING minor F2 src/layers/recentImagery/model.test.mjs:200 The `recent-imagery-009` test checks only `box.west` and `box.north` of the converted box (`box.west === -90 && box.north === 30`). `south` and `east` are not checked. The THEN line says "makes a box of degrees". A mutation that breaks `south` or `east` in `mapBox` passes. Use `assert.deepEqual` on the whole box.
-- [ ] FINDING minor F3 src/testSupport/vueDom.mjs:13 The Vue timer fix in `installVueDom` (user agent plus `jsdom`) has no scenario and no direct test. The file is in the upstream class (not in `openspec/ownership.json`). Its only proof is the absence of the leaked timer in other tests. The proposal does not name this as a known limit. Add it to "Known limits and later changes".
+Findings: none.
 
-I did not read `design.md` and did not do a full ledger-entry-to-test comparison for the many adopt records.
+Not checked: I did not repeat the whole-change checks of round 1, because the diff does not touch those files. I did not compare ledger entries with tests again.

@@ -1,32 +1,22 @@
-Verdict: FAIL
+Verdict: PASS
 
-Commit read: `bdca6580b` (branch `upstream-sync-15`), tree `/home/ianblenke/docker/gev-work/upstream-sync-15`. Round 1, scope full. I read the change prose, the three delta specs, the new or changed traced tests, and `after-merge.diff`. I did not read `conflict-resolutions.diff`, `gates-docs.log` or the trace files. I ran no code.
+I read the tree `/home/ianblenke/docker/gev-work/upstream-sync-15` at commit `3bc15657c`. I read the file `round2.diff` for scope diff `bdca6580b`, and I ran no code.
 
-The lint warnings in `ste-warnings.txt` are in archived files of other changes. They are not new prose, so I do not report them again.
+Round 1 findings:
+- [x] FINDING minor S1 (was major) Closed. Both fake-globe-port specs now say "each kind". This agrees with the code, the test, the scenario and the purpose. The word "kind" has no noun after it, but the purpose sentence uses the same form.
+- [x] FINDING minor S2 Closed. `design.md:17` now says "the entry point `npm run dev`". `proposal.md` already said "entry point".
+- [x] FINDING minor S3 Closed. `tasks.md` 1.11 now says "faults in the behavior of the fork that no test finds".
+- [x] FINDING minor S4 Closed. `design.md` now says "This code change makes the test fail".
+- [x] FINDING minor S5 Closed in part. `design.md` now says "a search agent that reads only searches the tree". The new wording has a fault (S7).
+- [x] FINDING minor S6 Closed. `proposal.md` now says "Use the layers of upstream".
+- [x] FINDING minor F1 Closed. The `wind-019` test now asserts `lon` equals -171.7336 within 1e-3. I checked this value: 36000 m divided by 111320 m per degree and cos(88°) gives about 9.27 degrees. Then 179 plus 9.27 wraps to about -171.73. The second `wind-019` test is now the known limit `wind-speed` in `proposal.md`.
+- [x] FINDING minor F2 Closed. The `recent-imagery-009` test now uses `assert.deepEqual` on the whole box.
+- [x] FINDING minor F3 Closed. The known limit `vue-timer` is in `proposal.md`.
 
-The brief asks me to check each claim against the specs and the tests:
-- **`wind-019` and `recent-imagery-009`:** both claims hold.
-  - The delta specs match the changed lines in `openspec/specs/`.
-  - The test titles match the new scenario text.
-  - No scenario is retired.
-- **`ghostmaps-025`, `perimeters-006`, `perimeters-007`, `recent-imagery-006`:** these claims hold.
-  - The scenario texts are unchanged.
-  - The tests call `readGhostMapsKml`, `buildIncidentCard`, `findInciwebLinks` and `sizeRefusal`.
-- **Test names:** the changed test names have no STE fault beyond S2.
-- **`fake-globe-port-001`:** the backfill test exists, but its requirement text is wrong (S1).
+New faults from the corrections:
+- [ ] FINDING minor S7 `openspec/changes/archive/2026-12-02-upstream-sync-15/design.md:45` "a search agent that reads only searches the tree". The words "reads only searches" have two readings: the agent only reads, or "only searches" is one phrase. Write: "a search agent that can only read searches the tree".
+- [ ] FINDING minor S8 `openspec/changes/archive/2026-12-02-upstream-sync-15/design.md:23` D7 title "Two tests are stronger after the first review round". The word "stronger" is vague. Write: "Two tests check exact values after the first review round".
 
-- [ ] FINDING major S1 `openspec/changes/archive/2026-12-02-upstream-sync-15/specs/fake-globe-port/spec.md:4` (also `openspec/specs/fake-globe-port/spec.md:8`) "each kind of imagery". Disagreement with the code and the test. `fakeGlobePort.mjs` takes `settled(kind: string)`. The test asks `isSettled('terrain')`. The callers ask for `'terrain'`, `'surface'`, `'tiles'`, `'imagery'` and `'base'`. Only one of these is imagery, so the requirement covers a smaller set than the code and the test do. The scenario line 9 and the purpose say "each kind" and are correct. Write: "The fake globe port MUST report each kind as settled, when the test gives it no settle function." Make the same change in `openspec/specs/fake-globe-port/spec.md`.
+The D7 mutations are true and give the test failures that the text names. In `wind-019`, a longitude step with no cos(lat) gives a `lon` of about 179.3, so `lon < 0` fails. In `recent-imagery-009`, a south edge that reads the north edge gives 30, so the `deepEqual` fails.
 
-- [ ] FINDING minor S2 `openspec/changes/archive/2026-12-02-upstream-sync-15/design.md:17`, `proposal.md:16` "the entry `npm run dev`" and "its own entry point". Two words for one thing: "entry" and "entry point". Write "entry point" in both places.
-
-- [ ] FINDING minor S3 `openspec/changes/archive/2026-12-02-upstream-sync-15/tasks.md:11` "breaks of fork behaviour". Check 2 and check 3. The spellings differ: "behaviour" here and "behavior" in the wind spec. "breaks" is a verb used as a noun. Write: "Search the merged tree for faults in the behavior of the fork that no test finds."
-
-- [ ] FINDING minor S4 `openspec/changes/archive/2026-12-02-upstream-sync-15/design.md:39` "The code change below makes the test fail". Nothing that is a code change follows. The next line is the purpose sentence. Write: "This code change makes the test fail: the default settle function returns false. Then the test of `fake-globe-port-001` fails."
-
-- [ ] FINDING minor S5 `openspec/changes/archive/2026-12-02-upstream-sync-15/design.md:45` "a read-only search agent". Check 2. The rest of the change calls a reviewer a "review agent". Write "a search agent that reads only", or use one name for the agent.
-
-- [ ] FINDING minor S6 `openspec/changes/archive/2026-12-02-upstream-sync-15/proposal.md:14` "Use the real layers". "real" is vague and not an approved STE use. Write: "Use the layers of upstream for cyclones, GNSS integrity, news and OSM places in the application catalog."
-
-Not checked: whether the count "24 conflicts" matches the conflict list. The brief lists fewer than 24 paths, and the three deleted tests may account for the rest. I did not check the claim in `proposal.md:19` that no other test ran the default settle function.
-
-Risk: S1 is the only major finding. It fails the verdict because it is normative text that disagrees with the code and the test.
+I did not re-read the trace files. I did not check `proposal.md` or `design.md` text that the diff leaves unchanged.
