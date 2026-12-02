@@ -1,22 +1,18 @@
-Verdict: PASS
+Verdict: FAIL
 
-I read the tree `/home/ianblenke/docker/gev-work/upstream-sync-15` at commit `3bc15657c`. I read the file `round2.diff` for scope diff `bdca6580b`, and I ran no code.
+Commit read: `50f738549`, tree `/home/ianblenke/docker/gev-work/upstream-sync-15`, round 3, scope diff since `3bc15657c`. I ran no code. I read `round3.diff`, the test `src/layers/localAdsb/proxyRetry.test.mjs` and `src/layers/flights/enrichmentQueue.js`. I did not read the gate log. Test names are unchanged, so they have no new fault.
 
-Round 1 findings:
-- [x] FINDING minor S1 (was major) Closed. Both fake-globe-port specs now say "each kind". This agrees with the code, the test, the scenario and the purpose. The word "kind" has no noun after it, but the purpose sentence uses the same form.
-- [x] FINDING minor S2 Closed. `design.md:17` now says "the entry point `npm run dev`". `proposal.md` already said "entry point".
-- [x] FINDING minor S3 Closed. `tasks.md` 1.11 now says "faults in the behavior of the fork that no test finds".
-- [x] FINDING minor S4 Closed. `design.md` now says "This code change makes the test fail".
-- [x] FINDING minor S5 Closed in part. `design.md` now says "a search agent that reads only searches the tree". The new wording has a fault (S7).
-- [x] FINDING minor S6 Closed. `proposal.md` now says "Use the layers of upstream".
-- [x] FINDING minor F1 Closed. The `wind-019` test now asserts `lon` equals -171.7336 within 1e-3. I checked this value: 36000 m divided by 111320 m per degree and cos(88°) gives about 9.27 degrees. Then 179 plus 9.27 wraps to about -171.73. The second `wind-019` test is now the known limit `wind-speed` in `proposal.md`.
-- [x] FINDING minor F2 Closed. The `recent-imagery-009` test now uses `assert.deepEqual` on the whole box.
-- [x] FINDING minor F3 Closed. The known limit `vue-timer` is in `proposal.md`.
+Check that the wait cannot hide the fault. The wait cannot hide it. The second `settle` waits for `typeCode === 'B407'`. If the queue never asks again, `upstreamCalls` stays 1 and the wait runs out after 400 polls of 5 ms. Then `assert.equal(upstreamCalls, 2)` fails. A wait that ends by timeout does not pass the test.
 
-New faults from the corrections:
-- [ ] FINDING minor S7 `openspec/changes/archive/2026-12-02-upstream-sync-15/design.md:45` "a search agent that reads only searches the tree". The words "reads only searches" have two readings: the agent only reads, or "only searches" is one phrase. Write: "a search agent that can only read searches the tree".
-- [ ] FINDING minor S8 `openspec/changes/archive/2026-12-02-upstream-sync-15/design.md:23` D7 title "Two tests are stronger after the first review round". The word "stronger" is vague. Write: "Two tests check exact values after the first review round".
+- [ ] FINDING major S1 `openspec/changes/archive/2026-12-02-upstream-sync-15/design.md:54` (the D8 text) "No code change makes this test fail, so D8 has no evidence of the fault." This disagrees with the code. A mutation exists. In `src/layers/flights/enrichmentQueue.js:94`, remove the line `seen.delete(job.key);`. After a temporary failure the key stays in `seen`, so `held(key)` returns true after the cool-down. The second request does nothing, `upstreamCalls` stays 1, and the assertion 'the queue should ask again after the cool-down' fails. A second mutation also fails the test: change `retryAfter.set(job.key, now() + ENRICH_RETRY_COOLDOWN_MS)` to a value that is never reached. Write: "This code change makes the test fail: the queue does not remove the key from `seen` after a temporary failure. The test then finds one call, not two. This change proves that the test finds the fault. It does not prove the cause of the CI failure." Correct the known limit `ci-timing` in `proposal.md` if it implies that the test has no proof.
+- [ ] FINDING minor S2 `src/layers/localAdsb/proxyRetry.test.mjs:87` `await settle(() => upstreamCalls === 1);`. The first wait ends when `fetch` is called. It does not end when the queue has recorded the failure. In the lines after the call, the proxy answers, the queue runs the error handler, `seen.delete` runs and `retryAfter.set` runs. If the second `enrichment.request` runs before these steps end, `held(key)` is true and the test fails with one call. This is the same kind of flake that D8 tries to remove. The risk is small, because the poll waits at least 5 ms before it looks. Wait for the end of the first answer. Count the responses in `proxyFetch`, and wait until the count is 1. This is a test fault and not a prose fault, so it is minor. The reviewer cannot run it.
+- [ ] FINDING minor S3 `openspec/changes/archive/2026-12-02-upstream-sync-15/design.md:52-54` (D8). Check 1 and check 2. "also under a heavy load" is a loose phrase. "shows the step" has two readings, and the word "step" has no definition. "so D8 has no evidence of the fault" does not say which fault. Write: "The runs on the development machine passed, also when the machine had a heavy load." and "The test now waits until the call count or the result has the expected value, with a limit of two seconds."
+- [ ] FINDING minor S4 `openspec/changes/archive/2026-12-02-upstream-sync-15/proposal.md:51` (known limit `ci-timing`) "and no run on the development machine showed it". Articles and nouns. "it" can refer to the test or to the failure. Write: "and no run on the development machine showed the failure."
+- [ ] FINDING minor S5 `openspec/changes/archive/2026-12-02-upstream-sync-15/proposal.md:20` "because it failed in CI". "it" can refer to the test or to the change. Write: "because the test failed in CI."
 
-The D7 mutations are true and give the test failures that the text names. In `wind-019`, a longitude step with no cos(lat) gives a `lon` of about 179.3, so `lon < 0` fails. In `recent-imagery-009`, a south edge that reads the north edge gives 30, so the `deepEqual` fails.
+Other checks:
+- Task 1.11 starts with a verb in the imperative and gives one instruction.
+- The renumbering of the search task to 1.12 has no other reference in the live change text. A search for "1.11" and "1.12" outside `review/` finds only `tasks.md`.
+- The D7 title and the "can only read" correction from round 2 are right.
 
-I did not re-read the trace files. I did not check `proposal.md` or `design.md` text that the diff leaves unchanged.
+Not checked: the claim that the CI cause is the cache file. I did not read `server/providers/aircraft/enrichment.js`.
