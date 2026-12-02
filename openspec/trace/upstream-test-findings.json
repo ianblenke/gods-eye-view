@@ -1,6 +1,18 @@
 {
   "version": 1,
   "files": {
+    "src/ui/bhoteKoshiPanelView.test.mjs": [
+      "GATES-TEST-LEAK"
+    ],
+    "src/ui/views/panels/DrawSwatches.test.mjs": [
+      "GATES-TEST-LEAK"
+    ],
+    "server/providers/common/textChatServer.test.mjs": [
+      "GATES-TEST-LEAK"
+    ],
+    "src/sdr/controller.test.mjs": [
+      "GATES-TEST-LEAK"
+    ],
     "src/app/openingIntro.test.mjs": [
       "GATES-TEST-LEAK"
     ],
