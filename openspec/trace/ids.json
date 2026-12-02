@@ -2169,6 +2169,11 @@
     "since": "2026-11-25",
     "change": "upstream-sync-12"
   },
+  "fake-globe-port-001": {
+    "hash": "03f88cace51b0fca7eee692c316088febe1990ab492d7d86b8d52abf9e7e0466",
+    "since": "2026-12-02",
+    "change": "upstream-sync-15"
+  },
   "gap-ledger-001": {
     "hash": "d926236986707c5770e366ba46ec70d9e7431ee9daf231b24b1d4d14e242705c",
     "since": "2026-09-14",
@@ -4785,7 +4790,7 @@
     "change": "backfill-recent-imagery"
   },
   "recent-imagery-009": {
-    "hash": "ebc3d5d57c651006158cceea06bf9d405fa88733341c52922f35d555380540e9",
+    "hash": "f713a4c4a9ca6dbaf6a223de8c4e10787c223128b5718947b1b328fb6cb0c181",
     "since": "2026-09-30",
     "change": "backfill-recent-imagery"
   },
@@ -7735,7 +7740,7 @@
     "change": "backfill-wind"
   },
   "wind-019": {
-    "hash": "763f2be97764076384cca91bbdd076a7bad021c978b56c6487d02522ff09f836",
+    "hash": "04620b0376e2998d9d5b410f1f29408d4c822e67b9875b214423ba45a3cd39a2",
     "since": "2026-09-29",
     "change": "backfill-wind"
   },

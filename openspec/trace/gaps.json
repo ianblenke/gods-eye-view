@@ -857,14 +857,14 @@
       "since": "2026-11-21"
     },
     "scripts/voice-bench/adapters/geminiLive.mjs": {
-      "loaded": false,
-      "lines": 179,
-      "branches": null,
-      "functions": null,
+      "loaded": true,
+      "lines": 151,
+      "branches": 0,
+      "functions": 1,
       "totals": {
         "lines": 179,
-        "branches": null,
-        "functions": null
+        "branches": 1,
+        "functions": 1
       },
       "sha": "98531259400c5377d9f230db67710a34067be7392131fee61005f32dabebbee5",
       "untrue": false,
@@ -872,14 +872,14 @@
       "since": "2026-10-08"
     },
     "scripts/voice-bench/adapters/localChat.mjs": {
-      "loaded": false,
-      "lines": 263,
-      "branches": null,
-      "functions": null,
+      "loaded": true,
+      "lines": 226,
+      "branches": 0,
+      "functions": 6,
       "totals": {
         "lines": 263,
-        "branches": null,
-        "functions": null
+        "branches": 1,
+        "functions": 6
       },
       "sha": "86093cdf27bc7619c070ea75ba3e90058dfd78dd776a0904ea98f7d8f5030c3b",
       "untrue": false,
@@ -887,14 +887,14 @@
       "since": "2026-10-08"
     },
     "scripts/voice-bench/adapters/openaiRealtime.mjs": {
-      "loaded": false,
-      "lines": 167,
-      "branches": null,
-      "functions": null,
+      "loaded": true,
+      "lines": 147,
+      "branches": 0,
+      "functions": 2,
       "totals": {
         "lines": 167,
-        "branches": null,
-        "functions": null
+        "branches": 1,
+        "functions": 2
       },
       "sha": "135523617f3384ba1ec5a7f7c7004f707a9d2485de82d8afe934ce332ce26a28",
       "untrue": false,
@@ -904,11 +904,11 @@
     "scripts/voice-bench/grade.mjs": {
       "loaded": true,
       "lines": 7,
-      "branches": 14,
+      "branches": 15,
       "functions": 3,
       "totals": {
         "lines": 289,
-        "branches": 154,
+        "branches": 159,
         "functions": 43
       },
       "sha": "a9c14461cf844f3b97ad7a14869cb84b347c4f9eccb55fa00f6e9797308cb243",
@@ -917,14 +917,14 @@
       "since": "2026-10-08"
     },
     "scripts/voice-bench/keys.mjs": {
-      "loaded": false,
-      "lines": 35,
-      "branches": null,
-      "functions": null,
+      "loaded": true,
+      "lines": 19,
+      "branches": 0,
+      "functions": 1,
       "totals": {
         "lines": 35,
-        "branches": null,
-        "functions": null
+        "branches": 1,
+        "functions": 1
       },
       "sha": "27b90911ba5d7739f7b022ee885a194203f78b790018d39e9ae269a4a9b6d089",
       "untrue": false,
@@ -962,14 +962,14 @@
       "since": "2026-10-08"
     },
     "scripts/voice-bench/productionConfig.mjs": {
-      "loaded": false,
-      "lines": 36,
-      "branches": null,
-      "functions": null,
+      "loaded": true,
+      "lines": 19,
+      "branches": 0,
+      "functions": 1,
       "totals": {
         "lines": 36,
-        "branches": null,
-        "functions": null
+        "branches": 1,
+        "functions": 1
       },
       "sha": "951e951efad6dddd32b6ba458f2ec2803b47ea6baaf5127207523d3cb9df64cb",
       "untrue": false,
@@ -1470,21 +1470,6 @@
       "untrue": false,
       "origin": "upstream-sync-3",
       "since": "2026-10-08"
-    },
-    "server/providers/common/snapshotCache.js": {
-      "loaded": false,
-      "lines": 50,
-      "branches": null,
-      "functions": null,
-      "totals": {
-        "lines": 50,
-        "branches": null,
-        "functions": null
-      },
-      "sha": "a780b7edf12e49c11f709afefdc0b96c5797d19f8c04b228d85be43e6970e084",
-      "untrue": false,
-      "origin": "upstream-sync-14",
-      "since": "2026-12-01"
     },
     "server/providers/common/textChat.js": {
       "loaded": true,
@@ -2108,7 +2093,7 @@
       "functions": 0,
       "totals": {
         "lines": 101,
-        "branches": 27,
+        "branches": 30,
         "functions": 3
       },
       "sha": "44ebf4669870921c0ff5dccf060572aaf41db87ab7487eaeeb4f1c779cd6f10e",
@@ -3121,51 +3106,6 @@
       "origin": "upstream-sync-11",
       "since": "2026-11-21"
     },
-    "src/app/layers/fleetModels.js": {
-      "loaded": true,
-      "lines": 0,
-      "branches": 1,
-      "functions": 0,
-      "totals": {
-        "lines": 28,
-        "branches": 6,
-        "functions": 2
-      },
-      "sha": "82af6277c2d4ba22dac76daeccfdfedf04b043be7aed95bcc4da3b8d8815db43",
-      "untrue": false,
-      "origin": "upstream-sync-11",
-      "since": "2026-11-21"
-    },
-    "src/app/layers/flights.js": {
-      "loaded": true,
-      "lines": 0,
-      "branches": 1,
-      "functions": 0,
-      "totals": {
-        "lines": 49,
-        "branches": 4,
-        "functions": 2
-      },
-      "sha": "8a4b54aa010e5acd5f812d88cd6399286f2b21b43541e504160745718cbae531",
-      "untrue": false,
-      "origin": "upstream-sync",
-      "since": "2026-09-25"
-    },
-    "src/app/layers/ghostMaps.js": {
-      "loaded": true,
-      "lines": 0,
-      "branches": 0,
-      "functions": 1,
-      "totals": {
-        "lines": 18,
-        "branches": 2,
-        "functions": 2
-      },
-      "sha": "2fa60ca1154739cff4c7fbe4654d1e8a19c6bc0c637dd51d38d81fe66194b83f",
-      "untrue": false,
-      "origin": "upstream-sync-11",
-      "since": "2026-11-21"
-    },
     "src/app/layers/localAdsb.js": {
       "loaded": true,
       "lines": 0,
@@ -3177,21 +3117,6 @@
         "functions": 1
       },
       "sha": "5580f3ddfa5fba3c11bc0d8bea2e77c389959d46c81659f03eff3b0451b9d260",
-      "untrue": false,
-      "origin": "upstream-sync",
-      "since": "2026-09-25"
-    },
-    "src/app/layers/militaryFlights.js": {
-      "loaded": true,
-      "lines": 0,
-      "branches": 1,
-      "functions": 0,
-      "totals": {
-        "lines": 49,
-        "branches": 4,
-        "functions": 2
-      },
-      "sha": "b36886122c47107b816c239732f95c5592bf1c4761c6eb08d81ccb276da4f461",
       "untrue": false,
       "origin": "upstream-sync",
       "since": "2026-09-25"
@@ -3210,21 +3135,6 @@
       "untrue": false,
       "origin": "upstream-sync-15",
       "since": "2026-12-02"
-    },
-    "src/app/layers/perimeters.js": {
-      "loaded": true,
-      "lines": 0,
-      "branches": 0,
-      "functions": 1,
-      "totals": {
-        "lines": 34,
-        "branches": 4,
-        "functions": 2
-      },
-      "sha": "ddc2ee41bdc114bfe741b0641686e64ab3765fabb07bfedca0b9c91dfa5b980f",
-      "untrue": false,
-      "origin": "upstream-sync",
-      "since": "2026-09-25"
     },
     "src/app/layers/rail.js": {
       "loaded": true,
@@ -3255,36 +3165,6 @@
       "untrue": false,
       "origin": "upstream-sync-5",
       "since": "2026-10-10"
-    },
-    "src/app/layers/satellites.js": {
-      "loaded": true,
-      "lines": 0,
-      "branches": 1,
-      "functions": 0,
-      "totals": {
-        "lines": 29,
-        "branches": 4,
-        "functions": 2
-      },
-      "sha": "1bcc2174d251551e3b4ade26398f3f959cb9721a5c43a0d3bbf7bf8ad8f253d2",
-      "untrue": false,
-      "origin": "upstream-sync-12",
-      "since": "2026-11-25"
-    },
-    "src/app/layers/shipwrecks.js": {
-      "loaded": true,
-      "lines": 0,
-      "branches": 0,
-      "functions": 1,
-      "totals": {
-        "lines": 20,
-        "branches": 2,
-        "functions": 2
-      },
-      "sha": "1fe26f833805939a1d53c8cceff66a8d515ddd22acaf28b5058d17bd0766c42e",
-      "untrue": false,
-      "origin": "upstream-sync-11",
-      "since": "2026-11-21"
     },
     "src/app/layers/transit.js": {
       "loaded": true,
@@ -3392,14 +3272,14 @@
       "since": "2026-09-25"
     },
     "src/app/startupChrome.js": {
-      "loaded": false,
-      "lines": 128,
-      "branches": null,
-      "functions": null,
+      "loaded": true,
+      "lines": 4,
+      "branches": 3,
+      "functions": 3,
       "totals": {
         "lines": 128,
-        "branches": null,
-        "functions": null
+        "branches": 50,
+        "functions": 13
       },
       "sha": "b0bbf2480ae77a43e3116fd6d49c85a1108c4abdc2440d42becf30bd919a1338",
       "untrue": false,
@@ -3946,36 +3826,6 @@
       "origin": "pre-spec",
       "since": "2026-09-15"
     },
-    "src/data/aisStreamAdapter.js": {
-      "loaded": true,
-      "lines": 26,
-      "branches": 18,
-      "functions": 1,
-      "totals": {
-        "lines": 580,
-        "branches": 155,
-        "functions": 36
-      },
-      "sha": "73bbb8b88eb556ce7465f4f2246885f8eb0458c4617d3b41bf772c2e50b90997",
-      "untrue": false,
-      "origin": "pre-spec",
-      "since": "2026-09-15"
-    },
-    "src/data/aisWatchdog.js": {
-      "loaded": true,
-      "lines": 6,
-      "branches": 5,
-      "functions": 2,
-      "totals": {
-        "lines": 495,
-        "branches": 117,
-        "functions": 23
-      },
-      "sha": "61f46338d2804fd7deac69ef5d1aba04bdd827b6c6b9241a6d3c9efb156776e4",
-      "untrue": false,
-      "origin": "pre-spec",
-      "since": "2026-09-15"
-    },
     "src/data/alprCameras.js": {
       "loaded": true,
       "lines": 0,
@@ -4471,21 +4321,6 @@
       "origin": "upstream-sync",
       "since": "2026-09-25"
     },
-    "src/data/firmsAdapt.js": {
-      "loaded": true,
-      "lines": 6,
-      "branches": 4,
-      "functions": 0,
-      "totals": {
-        "lines": 151,
-        "branches": 69,
-        "functions": 7
-      },
-      "sha": "91027f43a9a9578df27f35c100734cab96bf091e869f85aa4b2b8fa5a5b9a38e",
-      "untrue": false,
-      "origin": "pre-spec",
-      "since": "2026-09-15"
-    },
     "src/data/firmsCsv.js": {
       "loaded": true,
       "lines": 0,
@@ -4493,7 +4328,7 @@
       "functions": 0,
       "totals": {
         "lines": 235,
-        "branches": 68,
+        "branches": 69,
         "functions": 12
       },
       "sha": "f1a9ac5b6685990729e392ce377a108cc536521edb4ef437e35c4217a8c18b6f",
@@ -4639,11 +4474,11 @@
     "src/data/gbfsSource.js": {
       "loaded": true,
       "lines": 0,
-      "branches": 5,
+      "branches": 6,
       "functions": 0,
       "totals": {
         "lines": 107,
-        "branches": 19,
+        "branches": 20,
         "functions": 4
       },
       "sha": "71eb4b0122e4c4802234285762e67e1d5e16169b6857462c018e4767f6bdb233",
@@ -4898,7 +4733,7 @@
       "functions": 0,
       "totals": {
         "lines": 66,
-        "branches": 37,
+        "branches": 38,
         "functions": 2
       },
       "sha": "0987b513a595d6f90dfaa51aaa51be9533bd2465f834359ca4c6bf85078998c9",
@@ -7186,21 +7021,6 @@
       "origin": "pre-spec",
       "since": "2026-09-15"
     },
-    "src/layers/bikeshare/testing.js": {
-      "loaded": true,
-      "lines": 0,
-      "branches": 1,
-      "functions": 0,
-      "totals": {
-        "lines": 34,
-        "branches": 6,
-        "functions": 4
-      },
-      "sha": "9442a852d1dfc9dc2c8e53398be63d327e5d59e2853bf88beb422712fccd9984",
-      "untrue": false,
-      "origin": "pre-spec",
-      "since": "2026-09-15"
-    },
     "src/layers/bikeshare/viewport.js": {
       "loaded": true,
       "lines": 21,
@@ -7935,21 +7755,6 @@
       "untrue": false,
       "origin": "upstream-sync-11",
       "since": "2026-11-21"
-    },
-    "src/layers/flights/controller.js": {
-      "loaded": true,
-      "lines": 0,
-      "branches": 1,
-      "functions": 0,
-      "totals": {
-        "lines": 25,
-        "branches": 12,
-        "functions": 3
-      },
-      "sha": "e47cc2bd4b3799da32dc493f901ed0913323f87799f42ef6b53e261bc0f2f253",
-      "untrue": false,
-      "origin": "pre-spec",
-      "since": "2026-09-15"
     },
     "src/layers/flights/enrichment.js": {
       "loaded": true,
@@ -8821,36 +8626,6 @@
       "origin": "upstream-sync-11",
       "since": "2026-11-21"
     },
-    "src/layers/military/controller.js": {
-      "loaded": true,
-      "lines": 0,
-      "branches": 1,
-      "functions": 0,
-      "totals": {
-        "lines": 14,
-        "branches": 4,
-        "functions": 2
-      },
-      "sha": "91177c75071a7f4d2bd56758fd507a66ddde7949345324ed666aecf0a17bded9",
-      "untrue": false,
-      "origin": "pre-spec",
-      "since": "2026-09-15"
-    },
-    "src/layers/military/icons.js": {
-      "loaded": true,
-      "lines": 8,
-      "branches": 1,
-      "functions": 1,
-      "totals": {
-        "lines": 36,
-        "branches": 4,
-        "functions": 3
-      },
-      "sha": "8e2e2102abcd9eb334b6f34577bf25d3c1f581be7ae867cd4daeb1fbec7a45f2",
-      "untrue": false,
-      "origin": "upstream-sync-11",
-      "since": "2026-11-21"
-    },
     "src/layers/military/index.js": {
       "loaded": true,
       "lines": 4,
@@ -9694,11 +9469,11 @@
     "src/layers/recentImagery/display.js": {
       "loaded": true,
       "lines": 0,
-      "branches": 2,
+      "branches": 1,
       "functions": 0,
       "totals": {
         "lines": 54,
-        "branches": 16,
+        "branches": 18,
         "functions": 7
       },
       "sha": "0e1f6a12ee1922e58e4934009c4f7591b768293d83240bc68823da94af0daf27",
@@ -11168,7 +10943,7 @@
       "functions": 3,
       "totals": {
         "lines": 431,
-        "branches": 185,
+        "branches": 188,
         "functions": 45
       },
       "sha": "85f6d49f3b74f785acbe8a629eb36b97da2c620d1a256d0d02933f89b37ab940",
@@ -11307,21 +11082,6 @@
         "functions": 15
       },
       "sha": "6570dd15061457c4ffb3ca8f06c1d96189824f4c073c5b34c31aeefa8e9fce7a",
-      "untrue": false,
-      "origin": "upstream-sync",
-      "since": "2026-09-25"
-    },
-    "src/layers/transit/movement.js": {
-      "loaded": true,
-      "lines": 0,
-      "branches": 7,
-      "functions": 1,
-      "totals": {
-        "lines": 345,
-        "branches": 90,
-        "functions": 19
-      },
-      "sha": "d96a0760e735ebdf991f3a26f91846a5dc1daacd94d4b86ee5fc6ddc25c4d1f5",
       "untrue": false,
       "origin": "upstream-sync",
       "since": "2026-09-25"
@@ -12248,7 +12008,7 @@
       "functions": 0,
       "totals": {
         "lines": 815,
-        "branches": 331,
+        "branches": 330,
         "functions": 55
       },
       "sha": "ae825f3fd37fa7617feeb79368c20cd116b48994f68d2878d1d2d84f1c977474",
@@ -13583,7 +13343,7 @@
       "functions": 1,
       "totals": {
         "lines": 195,
-        "branches": 63,
+        "branches": 64,
         "functions": 22
       },
       "sha": "6571359988e988313b03cd5f1a5127ee1d98602640721fa84c27ab041956c101",
@@ -14573,7 +14333,7 @@
       "functions": 0,
       "totals": {
         "lines": 1104,
-        "branches": 42,
+        "branches": 44,
         "functions": 14
       },
       "sha": "f4a5a2064fd52767d354b322c3aca943703f5ccfe049ab3804e654ac61e00fb6",
@@ -15203,7 +14963,7 @@
       "functions": 3,
       "totals": {
         "lines": 129,
-        "branches": 87,
+        "branches": 88,
         "functions": 13
       },
       "sha": "e486290915f80a6429419a3189ebbfff02f3d12b9e3406358060c04afa11c48d",
@@ -15259,7 +15019,7 @@
     "src/sources/live/standalone.js": {
       "loaded": true,
       "lines": 3,
-      "branches": 18,
+      "branches": 17,
       "functions": 0,
       "totals": {
         "lines": 292,
@@ -15511,21 +15271,6 @@
       "origin": "upstream-sync-14",
       "since": "2026-12-01"
     },
-    "src/sources/requestDeadline.js": {
-      "loaded": true,
-      "lines": 0,
-      "branches": 1,
-      "functions": 0,
-      "totals": {
-        "lines": 43,
-        "branches": 16,
-        "functions": 8
-      },
-      "sha": "12c5d18c2a3de111ca266f2d03640bc6bc8efe6601440b72bdcb120c62bbed69",
-      "untrue": false,
-      "origin": "upstream-sync-2",
-      "since": "2026-10-02"
-    },
     "src/sources/tle.js": {
       "loaded": true,
       "lines": 0,
@@ -15687,21 +15432,6 @@
         "functions": null
       },
       "sha": "b88350a669267b96bccf5cc907b6c26113a4801381636109ab5d37009f868f9f",
-      "untrue": false,
-      "origin": "pre-spec",
-      "since": "2026-09-15"
-    },
-    "src/standalone/errors.js": {
-      "loaded": false,
-      "lines": 1,
-      "branches": null,
-      "functions": null,
-      "totals": {
-        "lines": 1,
-        "branches": null,
-        "functions": null
-      },
-      "sha": "4311e051b690983906d01322458938f198c491e071c438305a7b725171ebb0a0",
       "untrue": false,
       "origin": "pre-spec",
       "since": "2026-09-15"
@@ -15983,7 +15713,7 @@
       "functions": 2,
       "totals": {
         "lines": 309,
-        "branches": 139,
+        "branches": 140,
         "functions": 41
       },
       "sha": "be80b62640496298d039f1000c23d991dbf537170850b0ad1dc9c1df3a5902d4",
@@ -17813,7 +17543,7 @@
       "functions": 0,
       "totals": {
         "lines": 184,
-        "branches": 47,
+        "branches": 48,
         "functions": 8
       },
       "sha": "bf783c422171128ccadb670772e15cbd0971c22e804a52af6f81a48aa27ff6e1",
@@ -18435,36 +18165,6 @@
       "untrue": false,
       "origin": "upstream-sync-11",
       "since": "2026-11-21"
-    },
-    "src/ui/railCardBlocks.js": {
-      "loaded": false,
-      "lines": 22,
-      "branches": null,
-      "functions": null,
-      "totals": {
-        "lines": 22,
-        "branches": null,
-        "functions": null
-      },
-      "sha": "1339ea7986c0756969ffab1a5e7b923f90aae47445a59c66da52d6f1b630921b",
-      "untrue": false,
-      "origin": "upstream-sync",
-      "since": "2026-09-25"
-    },
-    "src/ui/railCards.js": {
-      "loaded": true,
-      "lines": 0,
-      "branches": 3,
-      "functions": 1,
-      "totals": {
-        "lines": 39,
-        "branches": 12,
-        "functions": 5
-      },
-      "sha": "7226322d62705bd413e3ccc130d73e2cabe610bd0520ba622fb5b2c68464c98f",
-      "untrue": false,
-      "origin": "upstream-sync",
-      "since": "2026-09-25"
     },
     "src/ui/railEdgeScroll.js": {
       "loaded": true,
@@ -19966,21 +19666,6 @@
       "origin": "upstream-sync-11",
       "since": "2026-11-21"
     },
-    "src/voice/voiceWorkflowHarness.mjs": {
-      "loaded": true,
-      "lines": 1,
-      "branches": 4,
-      "functions": 5,
-      "totals": {
-        "lines": 227,
-        "branches": 49,
-        "functions": 40
-      },
-      "sha": "53473f71756c91764a8383ea1f310de0571fc1fd0238ddd8f191635dc92acd2d",
-      "untrue": false,
-      "origin": "upstream-sync-3",
-      "since": "2026-10-08"
-    },
     "src/weatherEffectsMath.d.ts": {
       "loaded": false,
       "lines": 40,
@@ -20133,134 +19818,6 @@
     }
   },
   "untracedTests": {
-    "airQualityRouteOrigin.test.mjs": {
-      "names": {
-        "cross-site request to OpenAQ is refused before key lookup": 1
-      },
-      "origin": "upstream-sync-14",
-      "since": "2026-12-01"
-    },
-    "analyst_comparable_value.test.mjs": {
-      "names": {
-        "a flagged hourly value is not exported as a comparable analyst value": 1,
-        "a value without units is not exported as a comparable analyst value": 1
-      },
-      "origin": "upstream-sync-14",
-      "since": "2026-12-01"
-    },
-    "aqiAnalystAvailability.test.mjs": {
-      "names": {
-        "analyst provider availability": 1
-      },
-      "origin": "upstream-sync-14",
-      "since": "2026-12-01"
-    },
-    "aqiContextDisplay.test.mjs": {
-      "names": {
-        "Context AQI display": 1
-      },
-      "origin": "upstream-sync-14",
-      "since": "2026-12-01"
-    },
-    "aqiHostMigrationNotes.test.mjs": {
-      "names": {
-        "host migration": 1
-      },
-      "origin": "upstream-sync-14",
-      "since": "2026-12-01"
-    },
-    "aqiPortugueseModerate.test.mjs": {
-      "names": {
-        "Portuguese moderate quality": 1
-      },
-      "origin": "upstream-sync-14",
-      "since": "2026-12-01"
-    },
-    "field_credit_length.test.mjs": {
-      "names": {
-        "a credit longer than 500 characters is kept whole or refused": 1
-      },
-      "origin": "upstream-sync-14",
-      "since": "2026-12-01"
-    },
-    "field_half_cell.test.mjs": {
-      "names": {
-        "painted outer half-cell of a regional grid is sampleable": 1
-      },
-      "origin": "upstream-sync-14",
-      "since": "2026-12-01"
-    },
-    "field_lon_bounds.test.mjs": {
-      "names": {
-        "a full-turn row requires an explicit wrapping grid": 1,
-        "regional grid from 179 E has valid drawing bounds": 1,
-        "regional grid from 235 E has valid drawing bounds": 1
-      },
-      "origin": "upstream-sync-14",
-      "since": "2026-12-01"
-    },
-    "field_paint_cost.perf.test.mjs": {
-      "names": {
-        "CAMS-sized paint (900x451 wrapped + 701x421 inset) takes at most 25 ms": 1,
-        "a cache hit paints nothing and encodes nothing": 1,
-        "a cached CAMS-sized field switch takes at most 2 ms": 1
-      },
-      "origin": "upstream-sync-14",
-      "since": "2026-12-01"
-    },
-    "field_run_timezone.test.mjs": {
-      "names": {
-        "a zone-less run that is not ISO is refused in every time zone": 1,
-        "a zone-less run time is one instant in every time zone": 1,
-        "a zone-less run with a space before the time is one instant in every time zone": 1,
-        "control: explicit Z and offset agree across time zones": 1
-      },
-      "origin": "upstream-sync-14",
-      "since": "2026-12-01"
-    },
-    "hourly_coverage_threshold.test.mjs": {
-      "names": {
-        "an hour with 75 % or more coverage is rated; below stays unrated": 1
-      },
-      "origin": "upstream-sync-14",
-      "since": "2026-12-01"
-    },
-    "merge_one_to_one.test.mjs": {
-      "names": {
-        "a direct station suppresses only its own aggregator copy, not a second monitor 120 m away": 1
-      },
-      "origin": "upstream-sync-14",
-      "since": "2026-12-01"
-    },
-    "openaq_null_hour.test.mjs": {
-      "names": {
-        "a null newest hour does not hide the valid hour before it": 1
-      },
-      "origin": "upstream-sync-14",
-      "since": "2026-12-01"
-    },
-    "pm10_dust_storm.test.mjs": {
-      "names": {
-        "a dust-storm PM10 hour (8000 µg/m³) rates Hazardous, not implausible": 1
-      },
-      "origin": "upstream-sync-14",
-      "since": "2026-12-01"
-    },
-    "pm_spread_order.test.mjs": {
-      "names": {
-        "a 4-hour-old PM10 does not knock out fresh PM2.5 before the spread check": 1,
-        "a PM2.5 left out as above PM10 does not set the three-hour cutoff": 1
-      },
-      "origin": "upstream-sync-14",
-      "since": "2026-12-01"
-    },
-    "reference_unqualified.test.mjs": {
-      "names": {
-        "the public reference air-quality source answers an unqualified getSnapshot with the available network": 1
-      },
-      "origin": "upstream-sync-14",
-      "since": "2026-12-01"
-    },
     "server/providers/acartia.test.mjs": {
       "names": {
         "a valid empty or fully filtered snapshot is a fresh success that clears old rows": 1,
@@ -23456,20 +23013,6 @@
       "origin": "pre-spec",
       "since": "2026-09-15"
     },
-    "src/codexOauthRealtime.test.mjs": {
-      "names": {
-        "Codex OAuth reader accepts a current ChatGPT token and rejects unusable credentials": 1,
-        "Codex OAuth reader enforces expiry margin and bounds tokens without exp by file age": 1,
-        "Codex auth path follows explicit auth file, CODEX_HOME, then home directory": 1,
-        "Codex login hides spawn errors and can cancel only its owned child": 1,
-        "Codex login refuses a read/write storage mismatch before spawning": 1,
-        "Codex login resolves an installed executable before PATH and starts browser auth detached": 1,
-        "Codex login resolves relative CODEX_HOME before changing the child directory": 1,
-        "optional Codex OAuth pin fails closed on ambiguous values": 1
-      },
-      "origin": "upstream-sync-4",
-      "since": "2026-10-09"
-    },
     "src/contactsDetectionPolicy.test.mjs": {
       "names": {
         "a density-only difference is still a restore worth making": 1,
@@ -23570,23 +23113,6 @@
       },
       "origin": "pre-spec",
       "since": "2026-09-15"
-    },
-    "src/costEndpointThrottle.test.mjs": {
-      "names": {
-        "a configured value wins, and a fractional one floors": 1,
-        "a positive fraction keeps the guard rather than flooring to unlimited": 1,
-        "an explicit 0 is the documented way to run unthrottled": 1,
-        "an unreadable value keeps the guard instead of removing it": 1,
-        "an unset throttle resolves to the documented default, not to unlimited": 1,
-        "the Google places route throttles by default and keeps its places[] contract": 1,
-        "the HUD summary route throttles the paid path, never the free one": 1,
-        "the code defaults match the caps the Pinokio build ships": 1,
-        "the default cap clears the app’s own demand with room to spare": 1,
-        "the realtime token route throttles by default, and says so in a 429": 1,
-        "typed chat follows each provider throttle by default, before upstream": 1
-      },
-      "origin": "upstream-sync-3",
-      "since": "2026-10-08"
     },
     "src/creditAttribution.test.mjs": {
       "names": {
@@ -23851,17 +23377,6 @@
       "origin": "upstream-sync-13",
       "since": "2026-11-26"
     },
-    "src/data/aisLiveVessels.analyst.test.mjs": {
-      "names": {
-        "ais analyst record: empty strings and NaN become null, never undefined": 1,
-        "ais analyst record: full record maps every contract field": 1,
-        "ais analyst record: nameless vessel falls back to mmsi id": 1,
-        "ais analyst record: output is JSON-safe (no Cesium types leak from the record)": 1,
-        "ais analyst record: the key is the source id; the MMSI rides along when known": 1
-      },
-      "origin": "pre-spec",
-      "since": "2026-09-15"
-    },
     "src/data/aisLiveVessels.i18n.test.mjs": {
       "names": {
         "AIS degraded-feed reasons are localized in es": 1
@@ -23969,136 +23484,6 @@
       "origin": "pre-spec",
       "since": "2026-09-15"
     },
-    "src/data/aisStreamAdapter.test.mjs": {
-      "names": {
-        "P0: a pre-disposal close event cannot erase the post-disposal socket": 1,
-        "P0: at most one connection is ever open across a full failure cycle": 1,
-        "P0: the generation namespace never repeats across many disposals": 1,
-        "P0: the same interleaving without an explicit re-arm is equally safe": 1,
-        "Retry-After accepts delta-seconds and HTTP-dates": 1,
-        "a Blob frame still works through the async fallback": 1,
-        "a frame whose decode throws is treated as malformed, not fatal": 1,
-        "a genuine transport error still uses the fast first rung": 1,
-        "a keyless environment opens nothing and terminates anything held": 1,
-        "a malformed frame is not liveness and is never ingested": 1,
-        "a server-initiated close reconnects on the ladder without leaking sockets": 1,
-        "a socket factory failure is classified rather than thrown": 1,
-        "a socket without ws emitter semantics is rejected, not silently mis-read": 1,
-        "a valid JSON frame carrying no AIS record is not liveness": 1,
-        "an HTTP 401 upgrade failure is classified as auth, not a transport fault": 1,
-        "an HTTP 403 upgrade failure is also terminal": 1,
-        "an HTTP 429 honours Retry-After": 1,
-        "an HTTP 429 without Retry-After falls back to the slowest rung": 1,
-        "an MMSI-bearing envelope with no recognised message is NOT liveness": 1,
-        "an auth envelope followed by a same-tick close is still classified as auth": 1,
-        "an auth error envelope goes terminal instead of into the fast ladder": 1,
-        "an error envelope is never liveness and never resets the ladder": 1,
-        "an error on an abandoned socket hangs it up instead of leaking the slot": 1,
-        "an ingester that throws does not take the process down": 1,
-        "an orphan frame is dropped entirely — no ingestion, no liveness": 1,
-        "an orphan open never subscribes on a socket the adapter gave up on": 1,
-        "an oversized frame is dropped before it is ever decoded": 1,
-        "an owned open subscribes exactly once": 1,
-        "envelope parsing separates malformed, error and data frames": 1,
-        "every message type in AISStream's own enum counts as liveness": 1,
-        "failure classification separates auth, rate limits and transport faults": 1,
-        "frame decoding covers the string, Buffer, ArrayBuffer and fragment shapes": 1,
-        "frame sizing covers every shape without decoding": 1,
-        "liveness is granted only once the frame decodes into a real AIS record": 1,
-        "repeated auth envelopes never accelerate — the 5s-forever loop is closed": 1,
-        "the previously-omitted types are live end to end, not just in the predicate": 1,
-        "the shared recognition predicate is what production actually ships": 1,
-        "the sync decode path covers every shape ws delivers": 1
-      },
-      "origin": "pre-spec",
-      "since": "2026-09-15"
-    },
-    "src/data/aisStreamSentinels.test.mjs": {
-      "names": {
-        "ShipStaticData replaces static fields without inventing a position fix": 1,
-        "StaticDataReport replaces static fields without inventing a position fix": 1,
-        "a Class B report carries its dimensions in part B": 1,
-        "a SAR aircraft keeps a whole-knot speed above 102.2 knots; 1023 is unknown": 1,
-        "a capped row request keeps every vessel ahead of aids to navigation": 1,
-        "a static data report keeps the motion and fix time of a tracked vessel": 1,
-        "a static report gives a vessel its hull length and beam": 1,
-        "a stopped vessel keeps its zero speed and zero course": 1,
-        "a virtual aid to navigation is marked virtual; a real one carries no flag": 1,
-        "an aid's name runs on into its name extension": 1,
-        "an aid-to-navigation report is a row named by its kind of aid, not a ship type": 1,
-        "course over ground reported as unavailable is unknown, not 360 degrees": 1,
-        "genuine speed and course readings survive the unavailable check": 1,
-        "partial static data keeps newer live metadata ahead of the old static cache": 1,
-        "speed over ground reported as unavailable is unknown, not 102.3 knots": 1,
-        "the fastest encodable reading below the unavailable code is kept": 1
-      },
-      "origin": "upstream-sync",
-      "since": "2026-09-25"
-    },
-    "src/data/aisWatchdog.test.mjs": {
-      "names": {
-        "DOWN clears only when data actually flows again": 1,
-        "a changed API key clears the terminal auth state immediately": 1,
-        "a custom subscription disarms the silence watch instead of recycling forever": 1,
-        "a handshake does not clear a stale verdict or reset the ladder": 1,
-        "a key added mid-session clears the terminal state and connects at once": 1,
-        "a key removed mid-session terminates the live socket": 1,
-        "a late handshake does NOT reset the silence clock": 1,
-        "a late-opening orphan is told to hang itself up": 1,
-        "a probe CLOSE keeps auth-failed at the hourly cadence": 1,
-        "a probe RATE LIMIT keeps auth-failed at the hourly cadence": 1,
-        "a probe TRANSPORT ERROR keeps auth-failed at the hourly cadence": 1,
-        "a probe outcome AFTER the stale window still keeps the hourly cadence": 1,
-        "a rate limit honours Retry-After": 1,
-        "a rate limit without Retry-After enters at the SLOWEST rung": 1,
-        "a replacement machine can be seeded past the old generation namespace": 1,
-        "a silent probe is recycled on the auth cadence, never the silence budget": 1,
-        "a silent probe socket cannot launder an auth rejection into the fast ladder": 1,
-        "a silent socket is terminated once, then reconnected after backoff": 1,
-        "a silent-socket recycle loop also stays in single digits per hour": 1,
-        "a stale generation closing does not disturb the socket that replaced it": 1,
-        "a transport error terminates immediately and walks the ladder": 1,
-        "a wall-clock rollback cannot suppress stale detection": 1,
-        "an auth failure is terminal — no ladder, only a very slow probe": 1,
-        "an empty or unparseable silence override never silently disables the watchdog": 1,
-        "an old key's late rejection cannot push the new key into auth-failed": 1,
-        "an open socket is not live until data actually arrives": 1,
-        "an open socket that never delivers does not reset the backoff ladder": 1,
-        "an unchanged key does not clear the terminal auth state": 1,
-        "backoff exhaustion enters DOWN with a slow retry, not silent infinite retry": 1,
-        "backoff is exponential, not a fixed thrash cycle": 1,
-        "dispose on an idle watchdog is a no-op": 1,
-        "dispose terminates the live socket and resets the ladder": 1,
-        "every probe outcome costs at most one attempt per hour": 1,
-        "generations are never reused across dispose": 1,
-        "keyless install reports the feature as off and never opens a socket": 1,
-        "liveness is data, not socket state: silence past staleMs reports stale": 1,
-        "only a literal zero is the documented kill switch": 1,
-        "recycleAfterMs can never be tuned below staleMs": 1,
-        "repeated auth rejections never accelerate into the ladder": 1,
-        "reporting is fast but recycling is slow — no reconnect at the stale threshold": 1,
-        "rotating the key also replaces a healthy socket built on the old credential": 1,
-        "rotating the key mid-probe terminates the old key socket first": 1,
-        "single-socket invariant: a reconnect always terminates the old socket first": 1,
-        "snapshot exposes the honest fields the browser chip needs": 1,
-        "the AUTH-FAILED chip does not flicker hopeful while probing": 1,
-        "the DOWN chip does not flicker hopeful while the slow retry runs behind it": 1,
-        "the machine never emits a graceful close — only terminate": 1,
-        "ticking past staleMs must not relabel an auth-failed probe": 1,
-        "worst-case attempt rate is single digits per hour in every failure class": 1
-      },
-      "origin": "pre-spec",
-      "since": "2026-09-15"
-    },
-    "src/data/aisWatchdogTransport.test.mjs": {
-      "names": {
-        "a terminated socket hands the single connection slot straight to its replacement": 1,
-        "the built-in WebSocket close() never completes on a black-holed socket": 1,
-        "ws.terminate() hard-aborts a black-holed socket and frees the connection slot": 1
-      },
-      "origin": "pre-spec",
-      "since": "2026-09-15"
-    },
     "src/data/alprCameras.test.mjs": {
       "names": {
         "ALPR adds nothing to the map credit line; its source is credited in Data attribution while on": 1,
@@ -24145,14 +23530,6 @@
       },
       "origin": "upstream-sync",
       "since": "2026-09-25"
-    },
-    "src/data/ambiguous-camera-direction.test.mjs": {
-      "names": {
-        "conflicting facing directions cannot manufacture one heading": 1,
-        "travel tokens retain precedence over quadrant streets and bare words": 1
-      },
-      "origin": "upstream-sync-6",
-      "since": "2026-10-17"
     },
     "src/data/analystEngine.perf.test.mjs": {
       "names": {
@@ -24426,15 +23803,6 @@
       "origin": "upstream-sync",
       "since": "2026-09-25"
     },
-    "src/data/bhoteKoshiPanelView.test.mjs": {
-      "names": {
-        "a later presentation updates the controls in place": 1,
-        "buttons, sliders and reports call the connected controls": 1,
-        "the panel renders last in the context rail and marks the rail while on": 1
-      },
-      "origin": "upstream-sync-11",
-      "since": "2026-11-21"
-    },
     "src/data/bhoteKoshiRecords.test.mjs": {
       "names": {
         "a Syabru Besi card credits its own media and the geolocation map": 1,
@@ -24456,24 +23824,6 @@
       },
       "origin": "upstream-sync",
       "since": "2026-09-25"
-    },
-    "src/data/bikeshare.test.mjs": {
-      "names": {
-        "real station select/clear path publishes one card and draws no native label": 1,
-        "selected bikeshare entry preserves source copy and protected-lane policy": 1
-      },
-      "origin": "pre-spec",
-      "since": "2026-09-15"
-    },
-    "src/data/boundaryLabels.test.mjs": {
-      "names": {
-        "boundary data modules never import Cesium": 1,
-        "drawing bundled place and neighborhood outlines creates no Cesium label": 1,
-        "outline modules and renderers construct no Cesium labels": 1,
-        "the static check catches a Cesium label however it is written": 1
-      },
-      "origin": "upstream-sync-11",
-      "since": "2026-11-21"
     },
     "src/data/bundledJson.test.mjs": {
       "names": {
@@ -24561,39 +23911,6 @@
       "origin": "pre-spec",
       "since": "2026-09-15"
     },
-    "src/data/cctvA22.test.mjs": {
-      "names": {
-        "A22 ambient cards refresh on the highway cadence, not the default": 1,
-        "CCTV_A22_ENABLED=0 keeps the lane from being loaded": 1,
-        "a redirect on the A22 frame host stays inside WebCamImg/": 1,
-        "an A22 webcam maps to a source on the pinned operator frame": 1,
-        "ground elevation follows the motorway from the Brenner Pass to the Po": 1,
-        "inactive cameras, off-host frames and bad geometry are dropped": 1,
-        "the A22 lane is wired into the catalog": 1,
-        "the loader dedupes, orders north to south, and degrades to empty": 1
-      },
-      "origin": "upstream-sync-11",
-      "since": "2026-11-21"
-    },
-    "src/data/cctvCalgary.test.mjs": {
-      "names": {
-        "CCTV_CALGARY_ENABLED=0 keeps the lane from being loaded at all": 1,
-        "a Calgary row maps to a source on the pinned HTTPS frame host": 1,
-        "a nameless row still gets a label": 1,
-        "a reduced catalog cap thins every pack instead of dropping Calgary": 1,
-        "an upstream failure yields an empty pack and releases the response": 1,
-        "frame URLs upgrade to HTTPS and ids stay stable": 1,
-        "no heading is derived from the quadrant or the address suffix": 1,
-        "rows outside Calgary, off-host frames and unusable geometry are dropped": 1,
-        "the Calgary lane is wired into the catalog and its loader runs": 1,
-        "the catalog fetch refuses redirects and oversized bodies": 1,
-        "the loader reads the keyless catalog and collapses duplicate ids": 1,
-        "the shared catalog slots are not raised to make room for this pack": 1,
-        "the unselected label is the intersection, trimmed to the code width": 1
-      },
-      "origin": "upstream-sync",
-      "since": "2026-09-25"
-    },
     "src/data/cctvCards.test.mjs": {
       "names": {
         "CCTV card module cannot resurrect a canvas, projection, listener, or private hit store": 1,
@@ -24618,50 +23935,6 @@
       "origin": "pre-spec",
       "since": "2026-09-15"
     },
-    "src/data/cctvCatalogCap.test.mjs": {
-      "names": {
-        "a cap at the shared floor reserves nothing and thins every pack evenly": 1,
-        "a duplicate inside one pack takes one slot, not two": 1,
-        "a failed background refresh keeps the catalog, warns once, and waits a TTL to retry": 1,
-        "a pack trimmed to its nearest cameras reports how many it offered": 1,
-        "a short pack releases its turns to the others": 1,
-        "a small cap (dev-secure 48) still reaches the shared packs first": 1,
-        "an empty background refresh keeps the catalog and waits a TTL before fetching again": 1,
-        "an expired catalog is served at once while a slow pack refreshes in the background": 1,
-        "at the default cap reserved packs are whole and shared packs keep the floor": 1,
-        "duplicate ids resolve last-pack-wins and count against the winning pack": 1,
-        "over the cap the packs share it round-robin, and the last pack is never starved": 1,
-        "reservations fill only the room above the floor, round-robin between reserved packs": 1,
-        "resolveCatalogCap bounds the env value and falls back to the default": 1,
-        "the catalog applies the fair cap to configured packs end to end": 1,
-        "the default cap is the shared floor plus the reserved Québec and World packs": 1,
-        "under the cap every pack is served whole, in merge order": 1
-      },
-      "origin": "upstream-sync",
-      "since": "2026-09-25"
-    },
-    "src/data/cctvCataloniaSource.test.mjs": {
-      "names": {
-        "CCTV catalog merges Catalonia cameras and CCTV_CATALONIA_ENABLED=0 skips the request": 1,
-        "Catalonia camera ids survive an upstream restart that changes every fid": 1,
-        "Catalonia loader collapses rows the feed repeats for one camera": 1,
-        "Catalonia loader drops ported and bad-sctidcam links but keeps the rest": 1,
-        "Catalonia loader fails soft on HTTP errors, empty payloads and network errors": 1,
-        "Catalonia loader keeps SCT, Barcelona and Terrassa cameras with per-publisher credit": 1,
-        "a malformed numeric entity in one row neither throws nor empties the Catalonia pack": 1,
-        "cataloniaCameraName joins road and municipality, skipping a redundant municipality": 1,
-        "decodeNumericEntities decodes decimal and hex references and leaves invalid ones as written": 1,
-        "normalizeCataloniaImageUrl accepts only a bare image filename as the SCT sctidcam": 1,
-        "normalizeCataloniaImageUrl accepts the other registered hosts, upgraded to https": 1,
-        "normalizeCataloniaImageUrl rejects credential-bearing URLs on every allowed host": 1,
-        "normalizeCataloniaImageUrl rejects explicit ports and paths outside each host's frame directory": 1,
-        "normalizeCataloniaImageUrl rewrites SCT RenderService links to the direct http TransitCamera URL": 1,
-        "parseCataloniaXml extracts every field from a feature block": 1,
-        "the Catalonia catalog fetch refuses redirects and oversized bodies": 1
-      },
-      "origin": "upstream-sync-6",
-      "since": "2026-10-17"
-    },
     "src/data/cctvCellCounts.test.mjs": {
       "names": {
         "a lone camera between two counts joins one of them and does not merge them": 1,
@@ -24675,57 +23948,6 @@
       "origin": "upstream-sync-11",
       "since": "2026-11-21"
     },
-    "src/data/cctvDisplayCode.test.mjs": {
-      "names": {
-        "cameraDisplayCode trims long names with an ellipsis and collapses whitespace": 1,
-        "every pack labels by its feed name; explicit codes win; the id is the last resort": 1
-      },
-      "origin": "upstream-sync",
-      "since": "2026-09-25"
-    },
-    "src/data/cctvDriveBcSource.test.mjs": {
-      "names": {
-        "CCTV catalog merges DriveBC cameras and CCTV_DRIVEBC_ENABLED=0 skips the request": 1,
-        "DriveBC credit keeps partner attribution and drops operational notes": 1,
-        "DriveBC loader fails soft on HTTP errors, unexpected payloads and network errors": 1,
-        "DriveBC loader keeps published cameras and builds frame URLs from the camera id": 1,
-        "DriveBC loader keeps the cameras nearest Vancouver and Victoria under its cap": 1,
-        "default caps of the original packs fit inside the shared catalog slots": 1
-      },
-      "origin": "upstream-sync",
-      "since": "2026-09-25"
-    },
-    "src/data/cctvEstonia.test.mjs": {
-      "names": {
-        "Tallinn catalog loads curated ristmikud stills only": 1,
-        "Tarktee DATEX image parser rejects non-official hosts": 1,
-        "Tarktee DATEX parsers join location UUIDs to image URLs": 1,
-        "Tarktee DATEX requests wait 30 s, past the slow answers measured live": 1,
-        "Tarktee aborts a pending sibling when https://tarktee.transpordiamet.ee/api/v1/datex/roadCameraImages rejects": 1,
-        "Tarktee aborts a pending sibling when https://tarktee.transpordiamet.ee/api/v1/datex/roadCameraLocations rejects": 1,
-        "Tarktee aborts pending headers as soon as its sibling returns an HTTP error": 1,
-        "Tarktee cancels a late sibling when https://tarktee.transpordiamet.ee/api/v1/datex/roadCameraImages rejects before headers": 1,
-        "Tarktee cancels a late sibling when https://tarktee.transpordiamet.ee/api/v1/datex/roadCameraLocations rejects before headers": 1,
-        "Tarktee cancels a received sibling when https://tarktee.transpordiamet.ee/api/v1/datex/roadCameraImages rejects before headers": 1,
-        "Tarktee cancels a received sibling when https://tarktee.transpordiamet.ee/api/v1/datex/roadCameraLocations rejects before headers": 1,
-        "Tarktee cancels both lengthless streams when one exceeds the byte cap": 1,
-        "Tarktee loader cancels the sibling body when one feed fails or overflows the byte cap": 1,
-        "Tarktee loader deduplicates cameras sharing an image number before the cap": 1,
-        "Tarktee loader refuses a redirect and cancels both response bodies": 1
-      },
-      "origin": "upstream-sync",
-      "since": "2026-09-25"
-    },
-    "src/data/cctvEstoniaBodyPhase.test.mjs": {
-      "names": {
-        "Tarktee aborts /img pending headers when /loc declares a body over the byte cap": 1,
-        "Tarktee aborts /img pending headers when /loc resets the connection mid-body": 1,
-        "Tarktee aborts /loc pending headers when /img declares a body over the byte cap": 1,
-        "Tarktee aborts /loc pending headers when /img resets the connection mid-body": 1
-      },
-      "origin": "upstream-sync-12",
-      "since": "2026-11-25"
-    },
     "src/data/cctvExplicitPickEndsOpening.test.mjs": {
       "names": {
         "an explicit NEAREST (focusNearest) pick of the re-opened camera ends the opening pick": 1,
@@ -24736,39 +23958,6 @@
       },
       "origin": "upstream-sync-12",
       "since": "2026-11-25"
-    },
-    "src/data/cctvFintraffic.test.mjs": {
-      "names": {
-        "Fintraffic frame URLs are built on the official image origin": 1,
-        "Fintraffic ground elevation uses a reported altitude and falls back otherwise": 1,
-        "Fintraffic loader drops dead stations, uncollected presets and bad ids": 1,
-        "Fintraffic loader identifies itself to Digitraffic and refuses redirects": 1,
-        "Fintraffic loader turns every in-collection preset into one camera": 1,
-        "Fintraffic pack caps itself and fails to an empty list, never a throw": 1,
-        "fintrafficCameraName unpacks the machine station name and the view number": 1,
-        "isLikelyFinlandCoordinate spans the catalog extent and rejects the rest": 1
-      },
-      "origin": "upstream-sync",
-      "since": "2026-09-25"
-    },
-    "src/data/cctvFlorida.test.mjs": {
-      "names": {
-        "NOT DIRECTIONAL takes the id-hash fallback at low confidence": 1,
-        "a failed later page keeps the pages already read": 1,
-        "a redirect on any page drops the whole pack and releases it": 1,
-        "a service that ignores resultOffset stops at the page ceiling with a warning": 1,
-        "an FL511 feature maps to a source on a pinned HTTPS frame host": 1,
-        "an oversized catalog page is refused": 1,
-        "camera ids come from the image channel, not the repeating ID column": 1,
-        "isLikelyFloridaCoordinate spans the state and rejects the rest": 1,
-        "pages shorter than requested keep paging while the server says more remain": 1,
-        "rows outside Florida, off-host frames and unusable rows are dropped": 1,
-        "the Florida lane stays off unless CCTV_FLORIDA_ENABLED=1": 1,
-        "the loader pages until exceededTransferLimit clears and collapses repeated rows": 1,
-        "with CCTV_FLORIDA_ENABLED=1 the Florida lane is wired into the catalog": 1
-      },
-      "origin": "upstream-sync-8",
-      "since": "2026-10-21"
     },
     "src/data/cctvFootprint.test.mjs": {
       "names": {
@@ -24800,138 +23989,6 @@
       },
       "origin": "pre-spec",
       "since": "2026-09-15"
-    },
-    "src/data/cctvGroundHeights.test.mjs": {
-      "names": {
-        "a shipped entry attaches only while the nominal pose still matches": 1,
-        "the sidecar loads from the source root and tolerates a missing or malformed file": 1
-      },
-      "origin": "upstream-sync",
-      "since": "2026-09-25"
-    },
-    "src/data/cctvHk.test.mjs": {
-      "names": {
-        "CCTV_HK_ENABLED=0 keeps the lane from being loaded at all": 1,
-        "a lowered HK cap still keeps Sha Tin when New Territories anchors are set": 1,
-        "a nameless row still gets a label": 1,
-        "a reduced catalog cap thins every pack instead of dropping HK": 1,
-        "an HK row maps to a source on the pinned HTTPS frame host": 1,
-        "an upstream failure yields an empty pack and releases the response": 1,
-        "frame URLs are rebuilt from the key and pinned to the TD host": 1,
-        "rows outside Hong Kong, off-host frames and unusable keys are dropped": 1,
-        "the HK lane is wired into the catalog and its loader runs": 1,
-        "the HK pack default sits above the full TD catalog and anchors the New Territories": 1,
-        "the XML parser reads each image block": 1,
-        "the catalog fetch refuses redirects and oversized bodies": 1,
-        "the loader reads the keyless catalog and collapses duplicate ids": 1,
-        "the shared catalog slots are not raised to make room for this pack": 1,
-        "the unselected label is the description, trimmed to the code width": 1
-      },
-      "origin": "upstream-sync-8",
-      "since": "2026-10-21"
-    },
-    "src/data/cctvHlsMiddleware.test.mjs": {
-      "names": {
-        "a cross-site request can neither read nor release a live HLS lease": 1,
-        "a failing HLS upstream with free slots is still reported degraded": 1,
-        "a lease keeps working after its viewer reconnects from another address": 1,
-        "a registered HLS snapshot can be viewed without changing live stream health": 1,
-        "ninth viewer frame fallback preserves active camera health": 1,
-        "third camera frame fallback keeps absent health": 1,
-        "viewers behind one shared address get every slot, and no more": 1
-      },
-      "origin": "upstream-sync-12",
-      "since": "2026-11-25"
-    },
-    "src/data/cctvHlsStream.test.mjs": {
-      "names": {
-        "HLS downloads still reject declared and chunked bodies above 8 MiB": 1,
-        "a reused agency sequence with changed segment URI cannot remain stale": 1,
-        "agency sequence rollback creates a monotonic local discontinuity": 1,
-        "an abandoned consumer expires while a renewed consumer keeps the session": 1,
-        "downloads reject redirect responses, oversized declared and chunked bodies": 1,
-        "high-resolution HLS segments play while the retained session cache stays bounded": 1,
-        "idle cleanup stops all polling without a background sweep": 1,
-        "one session is reserved before await; disk-free cache and capacity remain bounded": 1,
-        "playlist parser uses sequence, refuses escaping and unsupported references": 1,
-        "shutdown cancels in-flight downloads and late responses cannot refill cache": 1,
-        "two consumers share downloads but release and abandoned expiry are independent": 1,
-        "upstream discontinuity tags survive the media parser": 1
-      },
-      "origin": "upstream-sync",
-      "since": "2026-09-25"
-    },
-    "src/data/cctvHouston.test.mjs": {
-      "names": {
-        "Houston stays unloaded unless CCTV_HOUSTON_ENABLED=1": 1,
-        "a Houston row maps to a source on the pinned HTTPS frame host": 1,
-        "a nameless row still gets a label": 1,
-        "a reduced pack cap keeps cameras nearest the metro anchors": 1,
-        "an upstream failure yields an empty pack and releases the response": 1,
-        "dir is the side of the road: it gives a low-confidence travel heading": 1,
-        "frame URLs are synthesized from the numeric id; the payload URL is ignored": 1,
-        "isLikelyHoustonCoordinate spans the metro and rejects the rest": 1,
-        "the Houston lane is wired into the catalog and its loader runs": 1,
-        "the catalog fetch refuses redirects and oversized bodies": 1,
-        "the loader reads the keyless catalog and collapses duplicate ids": 1,
-        "the shared catalog slots are not raised to make room for this pack": 1,
-        "the unselected label is the interchange, trimmed to the code width": 1,
-        "zero ids, off-city geometry and unusable ids are dropped": 1
-      },
-      "origin": "upstream-sync-11",
-      "since": "2026-11-21"
-    },
-    "src/data/cctvIceland.test.mjs": {
-      "names": {
-        "CCTV catalog merges Iceland cameras and CCTV_ICELAND_ENABLED=0 skips the request": 1,
-        "CCTV_ICELAND_MAX_SOURCES is clamped to 8..600 and ignored when not a number": 1,
-        "a redirect on the Iceland frame host stays inside vefmyndavelar/": 1,
-        "a row with no label, station or station number is named by its frame": 1,
-        "a view that states no facing takes the low-confidence id-hash pose": 1,
-        "an Iceland row maps to a source on the pinned frame directory": 1,
-        "only an explicit facing sets a heading": 1,
-        "rows off the pinned directory, or with unusable frames or places, are dropped": 1,
-        "the Iceland catalog fetch refuses redirects and oversized bodies": 1,
-        "the Iceland loader fails soft on HTTP errors, bad payloads and network errors": 1,
-        "the Iceland loader reads the list with redirects refused and keeps the nearest cameras": 1,
-        "the default Iceland cap is DEFAULT_ICELAND_MAX_SOURCES": 1,
-        "the label collapses the feed’s doubled spaces and repeated words": 1
-      },
-      "origin": "upstream-sync-11",
-      "since": "2026-11-21"
-    },
-    "src/data/cctvKingCountySource.test.mjs": {
-      "names": {
-        "King County loader defaults its cap and survives upstream failure": 1,
-        "King County loader does not follow a redirected catalog": 1,
-        "King County loader drops duplicate ids before the per-pack cap": 1,
-        "King County loader honors the max-sources cap": 1,
-        "King County loader keeps live county cameras and upgrades frame URLs to HTTPS": 1,
-        "King County loader omits vendor-generic model strings": 1,
-        "King County loader rejects an oversized catalog": 1,
-        "King County model and manufacturer survive the /api/cctv/sources boundary into the browser catalog": 1,
-        "normalizeSourceItem passes a hardware model through and omits it otherwise": 1
-      },
-      "origin": "upstream-sync-6",
-      "since": "2026-10-17"
-    },
-    "src/data/cctvLithuania.test.mjs": {
-      "names": {
-        "CCTV_LITHUANIA_ENABLED=0 makes no Lithuania request": 1,
-        "CCTV_LITHUANIA_ENABLED=1 wires the Lithuania pack into the catalog": 1,
-        "CCTV_LITHUANIA_ENABLED=true makes no Lithuania request": 1,
-        "Lithuania joins by ID and uses WGS84 latitude/longitude, never LKS-94 metres": 1,
-        "a failed catalog cancels the sibling request instead of waiting for the timeout": 1,
-        "a malformed catalog cancels the sibling request instead of waiting for the timeout": 1,
-        "a redirected catalog is reported as not followed": 1,
-        "an empty CCTV_LITHUANIA_ENABLED makes no Lithuania request": 1,
-        "an unset CCTV_LITHUANIA_ENABLED makes no Lithuania request": 1,
-        "failed, redirected, malformed and oversized catalogs degrade to an empty pack": 1,
-        "invalid joins, coordinates and image destinations cannot enter the proxy registry": 1,
-        "loader deduplicates and omits cameras without matching published coordinates": 1
-      },
-      "origin": "upstream-sync-6",
-      "since": "2026-10-17"
     },
     "src/data/cctvLod.test.mjs": {
       "names": {
@@ -24967,262 +24024,6 @@
       },
       "origin": "pre-spec",
       "since": "2026-09-15"
-    },
-    "src/data/cctvMediaFeedType.test.mjs": {
-      "names": {
-        "/frame does not follow a still camera off its origin": 1,
-        "/frame falls back past a non-raster upstream and Street View frame": 1,
-        "/media does not follow a live camera off its origin": 1,
-        "/media refuses an upstream type that does not match the feed kind": 1,
-        "/media relays each feed kind under its canonical type, including a partial response": 1,
-        "a forwarded same-origin request reaches every CCTV route but not the Street View fallback": 1,
-        "a still camera is refused by /media without any upstream request": 1,
-        "a still camera is still served through /frame with its bounded fetch": 1,
-        "a video camera is still relayed by /media": 1,
-        "an MJPEG camera is still relayed by /media": 1,
-        "an unregistered camera id is refused by /media the same way": 1,
-        "every CCTV route refuses cross-site requests and admits the app itself": 1,
-        "the Street View fallback frames catalog cameras only, from the catalog position": 1,
-        "the Street View fallback spends a per-IP Google budget, and only with a key": 1
-      },
-      "origin": "upstream-sync-6",
-      "since": "2026-10-17"
-    },
-    "src/data/cctvMediaRange.test.mjs": {
-      "names": {
-        "a canonical range reaches the upstream and its 206 is passed through": 1,
-        "a client that cannot keep up is not mistaken for a stalled upstream": 1,
-        "a client that disconnects mid-stream stops the upstream read": 1,
-        "a client that leaves before the headers arrive cancels the upstream request": 1,
-        "a folded CR/LF range never reaches the upstream through a real client": 1,
-        "a live feed that keeps producing is not cut off by the idle deadline": 1,
-        "a multi-range request is served whole rather than as multipart": 1,
-        "a rejected range is dropped and the request proceeds without one": 1,
-        "a rejected range leaves the camera health report untouched": 1,
-        "an oversized declared body is refused even when a bounded range asked for it": 1,
-        "an unbounded seek is bounded before it is forwarded": 1,
-        "an upstream 416 is reported as the upstream status, not as a proxy error": 1,
-        "an upstream that goes silent after its headers is released at the idle deadline": 1,
-        "an upstream that ignores the range still serves its whole body": 1,
-        "every accepted form is bounded to the relay body cap": 1,
-        "inverted and unsafe-integer positions are dropped": 1,
-        "malformed, non-byte and CR/LF-bearing values are dropped, not forwarded": 1,
-        "multi-range is dropped so the upstream never answers multipart/byteranges": 1,
-        "non-string and empty inputs yield no Range header": 1,
-        "single well-formed byte ranges pass through canonicalized": 1,
-        "two sequential seeks are served as two partial responses": 1
-      },
-      "origin": "upstream-sync",
-      "since": "2026-09-25"
-    },
-    "src/data/cctvMissingNumbers.test.mjs": {
-      "names": {
-        "Tallinn rows with a null heading or ground keep the low-confidence prior": 1,
-        "TfL JamCams with null coordinates are dropped instead of placed at 0,0": 1,
-        "a Caltrans camera with a blank elevation keeps the 150 m ground prior": 1,
-        "a Catalonia feature with a blank longitude is not read as the zero meridian": 1,
-        "a source-pack camera that omits or nulls its pose gets the browser defaults, not the clamp floors": 1,
-        "absent, blank and boolean values take the fallback on both sides of the source list": 1
-      },
-      "origin": "upstream-sync-6",
-      "since": "2026-10-17"
-    },
-    "src/data/cctvNswSource.test.mjs": {
-      "names": {
-        "NSW feature maps to a source with a compass heading and a pinned image host": 1,
-        "NSW label prefers the view sentence and falls back to the title for works notices": 1,
-        "NSW loader reads the keyless feed and caps around Sydney": 1,
-        "NSW mapping rejects off-host images and unusable geometry": 1,
-        "the browser User-Agent applies to the NSW image host only": 1,
-        "the frame path follows redirects within the host only": 1
-      },
-      "origin": "upstream-sync",
-      "since": "2026-09-25"
-    },
-    "src/data/cctvNyc.test.mjs": {
-      "names": {
-        "CCTV_NYC_ENABLED=0 makes no NYC request": 1,
-        "CCTV_NYC_ENABLED=1 wires the NYC lane into the catalog": 1,
-        "CCTV_NYC_ENABLED=true makes no NYC request": 1,
-        "a NYC row maps to a source on the pinned HTTPS frame host": 1,
-        "a nameless row still gets a label": 1,
-        "a reduced pack cap keeps cameras nearest the borough anchors": 1,
-        "an empty CCTV_NYC_ENABLED makes no NYC request": 1,
-        "an unset CCTV_NYC_ENABLED makes no NYC request": 1,
-        "an upstream failure yields an empty pack and releases the response": 1,
-        "frame URLs are synthesized from the UUID; the payload URL is ignored": 1,
-        "ids lower-case the UUID and unknown boroughs fall back to New York": 1,
-        "isLikelyNycCoordinate spans the five boroughs and rejects the rest": 1,
-        "offline cameras, off-city geometry and unusable ids are dropped": 1,
-        "the catalog fetch refuses redirects and oversized bodies": 1,
-        "the loader reads the keyless catalog and collapses duplicate ids": 1,
-        "the shared catalog slots are not raised to make room for this pack": 1,
-        "the unselected label is the intersection, trimmed to the code width": 1
-      },
-      "origin": "upstream-sync-6",
-      "since": "2026-10-17"
-    },
-    "src/data/cctvOttawa.test.mjs": {
-      "names": {
-        "CCTV catalog merges Ottawa cameras with a certificate and CCTV_OTTAWA_ENABLED=0 skips the request": 1,
-        "Ottawa frame URLs are signed only inside the opendata camera path": 1,
-        "Ottawa frames stay inside the city image directory": 1,
-        "Ottawa loader fails soft on HTTP errors, unexpected payloads and network errors": 1,
-        "Ottawa loader keeps in-city cameras and builds keyless frame URLs from the camera number": 1,
-        "Ottawa loader keeps the cameras nearest downtown under its cap": 1,
-        "without OTTAWA_CAMERA_CERTIFICATE the Ottawa pack is skipped with no request, logged once": 1
-      },
-      "origin": "upstream-sync-11",
-      "since": "2026-11-21"
-    },
-    "src/data/cctvProxy.test.mjs": {
-      "names": {
-        "CCTV MJPEG part without Content-Length ends at the next delimiter, not at an inner JPEG end marker": 1,
-        "CCTV media upstream fetch aborts when response headers never arrive": 1,
-        "CCTV media upstream fetch never cuts a stream whose headers arrived in time": 1,
-        "CCTV upstream frame fetch aborts an undeclared body once it crosses the cap": 1,
-        "CCTV upstream frame fetch accepts a CRLF preamble and a boundary that already starts with --": 1,
-        "CCTV upstream frame fetch accepts only raster image types and sends their canonical type": 1,
-        "CCTV upstream frame fetch does not cross into a later part when the first JPEG is truncated": 1,
-        "CCTV upstream frame fetch extracts only the first JPEG from MJPEG": 1,
-        "CCTV upstream frame fetch ignores MJPEG unless the source is registered as MJPEG": 1,
-        "CCTV upstream frame fetch ignores a garbage Content-Length and still caps the stream": 1,
-        "CCTV upstream frame fetch keeps a body that lands exactly on the cap": 1,
-        "CCTV upstream frame fetch refuses a body it cannot stream instead of buffering it uncapped": 1,
-        "CCTV upstream frame fetch rejects a declared oversize body without draining it": 1,
-        "CCTV upstream frame fetch rejects malformed and non-JPEG MJPEG parts": 1,
-        "CCTV upstream frame fetch rejects truncated or oversized MJPEG parts": 1,
-        "CCTV upstream frame fetch retains owned bytes, not the chunk's backing allocation": 1,
-        "CCTV upstream frame fetch returns a valid image response": 1,
-        "CCTV upstream frame fetch still returns a chunked body under the cap": 1,
-        "CCTV upstream frame fetch supplies a bounded abort signal": 1,
-        "reader-only snapshots release their lock on success, overflow and read failure": 1,
-        "rejected snapshot responses abort the upstream download": 1,
-        "the snapshot deadline remains active after headers while reading a stalled body": 1
-      },
-      "origin": "pre-spec",
-      "since": "2026-09-15"
-    },
-    "src/data/cctvRefusedViewerBadge.test.mjs": {
-      "names": {
-        "a capacity-refused viewer is not shown its fallback frame as live and ok": 1
-      },
-      "origin": "upstream-sync-12",
-      "since": "2026-11-25"
-    },
-    "src/data/cctvSourcePins.test.mjs": {
-      "names": {
-        "TfL JamCams keep only frames inside the official bucket, by parsed URL": 1,
-        "a pin prefix without a trailing slash still names a directory": 1,
-        "a redirect on a pinned camera host stays inside the pinned directory": 1
-      },
-      "origin": "upstream-sync-9",
-      "since": "2026-10-27"
-    },
-    "src/data/cctvStreetViewDisconnect.test.mjs": {
-      "names": {
-        "a client that disconnects mid-fetch stays inside its own Street View budget": 1
-      },
-      "origin": "upstream-sync-12",
-      "since": "2026-11-25"
-    },
-    "src/data/cctvTaiwan.test.mjs": {
-      "names": {
-        "CCTV_TAIWAN_ENABLED=0 makes no Taiwan catalog request": 1,
-        "CCTV_TAIWAN_MAX_SOURCES is clamped to 1-2000": 1,
-        "Chinese place names in CCTVID stay in the record without shaping the key": 1,
-        "a catalog over the byte cap or a failed request contributes an empty pack": 1,
-        "a failed download is not retried until the backoff ends": 1,
-        "a failed download serves the last good table": 1,
-        "a redirected or failed catalog contributes an empty pack": 1,
-        "camera numbers that are UUIDs keep their case in the frame URL only": 1,
-        "coordinates outside Taiwan, swapped or missing are rejected": 1,
-        "each camera server maps its stream path to its own still path only": 1,
-        "falls back to Highway Bureau MJPEG cameras when the Freeway catalog fails": 1,
-        "loader deduplicates cameras that share a camera number": 1,
-        "names fall back to the published ID when the row has no road details": 1,
-        "numeric character references in the table are decoded": 1,
-        "off-host, downgraded or malformed stream URLs never enter the proxy registry": 1,
-        "parses the MOTC 2.0 table and registers the same camera still": 1,
-        "the Highway Bureau fallback registers only approved HTTPS camera servers": 1,
-        "the Taiwan pack is in the catalog by default": 1
-      },
-      "origin": "upstream-sync-8",
-      "since": "2026-10-21"
-    },
-    "src/data/cctvToronto.test.mjs": {
-      "names": {
-        "CCTV_TORONTO_ENABLED=0 keeps the lane from being loaded at all": 1,
-        "a RESCU row maps to a source on the constructed frame URL": 1,
-        "a nameless row still gets a label": 1,
-        "a reduced catalog cap thins every pack instead of dropping Toronto": 1,
-        "an upstream failure yields an empty pack and releases the response": 1,
-        "rows outside Toronto and unusable geometry are dropped": 1,
-        "the JSONP envelope is unwrapped, and only that envelope": 1,
-        "the comparison directions never become a camera heading": 1,
-        "the frame URL is built from the camera number, never read from the payload": 1,
-        "the list fetch refuses redirects and oversized bodies": 1,
-        "the loader reads the keyless list and collapses duplicate numbers": 1,
-        "the pack is registered, so its cameras reach the served catalog": 1,
-        "the shared catalog slots are not raised to make room for this pack": 1,
-        "the two cameras at one intersection are kept apart": 1,
-        "the unselected label is the intersection, trimmed to the code width": 1
-      },
-      "origin": "upstream-sync-6",
-      "since": "2026-10-17"
-    },
-    "src/data/cctvTxdotSource.test.mjs": {
-      "names": {
-        "TxDOT camera ids are district-scoped and stable across runs": 1,
-        "TxDOT catalog dedupes a camera listed under two roadways": 1,
-        "TxDOT catalog keeps only online cameras with finite coordinates": 1,
-        "TxDOT catalog tolerates a malformed payload": 1,
-        "TxDOT ground elevation uses a per-district prior": 1,
-        "TxDOT heading comes from an explicit travel token, never the roadway direction": 1,
-        "TxDOT heading refuses bare cardinals in Texas route names": 1,
-        "TxDOT ids stay distinct for distinct device keys, whatever they hash or slug to": 1,
-        "TxDOT loader fetches each configured district and ignores unknown codes": 1,
-        "TxDOT snapshot decodes JSON only from the official origin and only as JPEG": 1
-      },
-      "origin": "upstream-sync",
-      "since": "2026-09-25"
-    },
-    "src/data/cctvVegvesen.test.mjs": {
-      "names": {
-        "CCTV_VEGVESEN_ENABLED=0 keeps the lane from being loaded": 1,
-        "CCTV_VEGVESEN_HEIGHTS=0 skips the lookup": 1,
-        "Kartverket heights come in batches of 20, matched by echoed coordinates": 1,
-        "Retry-After sets the backoff, bounded to [1 min, 1 h]": 1,
-        "a 429 backs off for its Retry-After, not the default": 1,
-        "a 4xx rejects that request only: its points get no height, the rest go on": 1,
-        "a 503, an unreadable or an oversized body stops the lookup": 1,
-        "a Vegvesen feature maps to a source on the pinned frame host": 1,
-        "a lookup cut short by its deadline resumes on the next refresh": 1,
-        "a lookup started before a cache clear cannot write after it": 1,
-        "a point a 200 answer leaves out is cached as no height": 1,
-        "a slow lookup does not hold the catalog; the next refresh applies it": 1,
-        "a transport failure stops the lookup: no retries, no new requests": 1,
-        "a warm cache does not wait for a few new cameras": 1,
-        "after a failure no lookup starts until the backoff ends": 1,
-        "cameras that publish HLS get live video with the still as fallback": 1,
-        "cameras without numeric coordinates are skipped, never thrown on": 1,
-        "either water marker counts as the surface": 1,
-        "faulty cameras, off-host frames and bad geometry are dropped": 1,
-        "heights are cached, and misses are not asked again until they expire": 1,
-        "heights outside -20..2500 m and points outside Norway are not used": 1,
-        "no more than eight requests are in flight": 1,
-        "one hanging request times out on its own, as a failing service": 1,
-        "only the points a request asked about are recorded": 1,
-        "overlapping refreshes share one lookup": 1,
-        "the Vegvesen lane is wired into the catalog": 1,
-        "the deadline is shared: later requests do not get a fresh one": 1,
-        "the loader applies Kartverket heights to the cameras it returns": 1,
-        "the loader budgets the height wait from its own start": 1,
-        "the loader dedupes, and failures degrade to an empty pack": 1,
-        "the lookup deadline bounds a hanging service": 1
-      },
-      "origin": "upstream-sync-3",
-      "since": "2026-10-08"
     },
     "src/data/cctvViewPass.test.mjs": {
       "names": {
@@ -25295,45 +24096,6 @@
       "origin": "pre-spec",
       "since": "2026-09-15"
     },
-    "src/data/cctvWarendorf.test.mjs": {
-      "names": {
-        "Warendorf catalog registers the Marktplatz webcam on official hosts only": 1,
-        "Warendorf loader skips malformed rows without throwing": 1,
-        "Warendorf loader tolerates a missing catalog file": 1
-      },
-      "origin": "upstream-sync",
-      "since": "2026-09-25"
-    },
-    "src/data/cctvWorldQuebec.test.mjs": {
-      "names": {
-        "/sources lists Québec browser media only when the operator opts in": 1,
-        "Ottawa frames are signed with the certificate at fetch time only": 1,
-        "Québec 511 browser video is opt-in": 1,
-        "a World frame is fetched once per refresh floor and the cooldown never spends Street View": 1,
-        "only the exact MLIT adjustment image is recognised": 1,
-        "the Québec loader maps ids by kind, keeps https viewer links, and splits the MTQ credit": 1,
-        "the World loader accepts a pinned row and rejects anything outside its policy": 1,
-        "the World loader fails soft on a missing or malformed catalog": 1,
-        "the shipped Québec catalog loads every location": 1,
-        "the shipped World catalog loads every curated row": 1
-      },
-      "origin": "upstream-sync-11",
-      "since": "2026-11-21"
-    },
-    "src/data/cctvWsdotSource.test.mjs": {
-      "names": {
-        "CCTV_WSDOT_ENABLED=0 skips the WSDOT request": 1,
-        "WSDOT loader defaults its cap and survives upstream failure": 1,
-        "WSDOT loader honors the max-sources cap": 1,
-        "WSDOT loader keeps official-host cameras and maps compass directions": 1,
-        "WSDOT loader maps every CompassDirection code": 1,
-        "the catalog fetch refuses a body over the byte cap": 1,
-        "the catalog fetch refuses a redirect and cancels its body": 1,
-        "webMercatorToWgs84 recovers WGS84 degrees from layer geometry": 1
-      },
-      "origin": "upstream-sync-6",
-      "since": "2026-10-17"
-    },
     "src/data/clickSelect.test.mjs": {
       "names": {
         "a click centres once, keeping the camera’s distance and angle, and follows nothing": 1,
@@ -25378,27 +24140,6 @@
         "a Cockpit subject duplicated across commercial and military feeds is suppressed in both": 1,
         "commercial detection omits only the active Cockpit AIR subject": 1,
         "military detection omits only the active Cockpit AIR subject": 1
-      },
-      "origin": "pre-spec",
-      "since": "2026-09-15"
-    },
-    "src/data/cockpitModels.test.mjs": {
-      "names": {
-        "flights: 3D models come from the shared aircraft model module": 1,
-        "flights: Cockpit 3D obeys the shared Display toggle": 1,
-        "flights: Cockpit exit clears near state before restoring map presentation": 1,
-        "flights: every GLB creation bypasses the tile-contended frame-spread queue": 1,
-        "flights: model eligibility nudges enrichment and the tick floors grounded icons": 1,
-        "flights: models draw within 3 km in both modes; Cockpit's AIR band keeps its own radii": 1,
-        "flights: near AIR state is independent from model admission": 1,
-        "flights: the pilot's own airframe stays hidden in cockpit": 1,
-        "militaryFlights: 3D models come from the shared aircraft model module": 1,
-        "militaryFlights: Cockpit 3D obeys the shared Display toggle": 1,
-        "militaryFlights: Cockpit exit clears near state before restoring map presentation": 1,
-        "militaryFlights: every GLB creation bypasses the tile-contended frame-spread queue": 1,
-        "militaryFlights: models draw within 3 km in both modes; Cockpit's AIR band keeps its own radii": 1,
-        "militaryFlights: near AIR state is independent from model admission": 1,
-        "militaryFlights: the pilot's own airframe stays hidden in cockpit": 1
       },
       "origin": "pre-spec",
       "since": "2026-09-15"
@@ -25490,30 +24231,6 @@
       },
       "origin": "upstream-sync-11",
       "since": "2026-11-21"
-    },
-    "src/data/cyclonesProxy.test.mjs": {
-      "names": {
-        "JTWC reads go through the bounded fetch with no redirects": 1,
-        "JTWC storms join NHC’s, and NHC’s advisory wins for a storm both list": 1,
-        "a JTWC that hangs or answers 500 leaves NHC’s answer unchanged": 1,
-        "a cached answer drops each storm whose own advisory is past use, not all of them": 1,
-        "a failed JTWC read keeps its last storms and leaves NHC’s answer fresh": 1,
-        "advisories published before their nominal time are accepted, far-future ones are not": 1,
-        "advisory and position times are bounded at 90 minutes ahead and 12 hours old": 1,
-        "coherent geometry is retained with holes/dateline while older advisory geometry is omitted": 1,
-        "confirmed empty status skips GIS; broken GIS keeps honest current positions": 1,
-        "dev and preview serve only fixed bounded NOAA queries, caching a complete snapshot": 1,
-        "five-minute TTL, failure cooldown and age-limited last-good retain original advisory/fetch clocks": 1,
-        "geometry rejects transfer truncation, duplicate tracks, invalid coordinates and structural budgets": 1,
-        "malformed, duplicate, oversized, future and expired status is rejected rather than reported empty": 1,
-        "query/method rejection cannot redirect or widen provider work": 1,
-        "shared refresh caps waiting consumers and rejects redirects without exposing upstream errors": 1,
-        "shared refresh survives one disconnect and aborts when its last consumer leaves": 1,
-        "status retains official clocks, knots, source links and finite current position": 1,
-        "stream caps and whole refresh deadline cancel oversized or stalled response bodies": 1
-      },
-      "origin": "upstream-sync",
-      "since": "2026-09-25"
     },
     "src/data/dataCredits.test.mjs": {
       "names": {
@@ -25717,13 +24434,6 @@
       "origin": "pre-spec",
       "since": "2026-09-15"
     },
-    "src/data/detectionSonarAdmission.test.mjs": {
-      "names": {
-        "Sonar changes paint alpha without changing detection cohort admission": 1
-      },
-      "origin": "upstream-sync",
-      "since": "2026-09-25"
-    },
     "src/data/directionText.test.mjs": {
       "names": {
         "REGRESSION: bare cardinals in free-form names do NOT resolve (allowBare=false)": 1,
@@ -25798,25 +24508,6 @@
         "kilometres come back rounded, so toFixed and Intl agree": 1,
         "kilometres drop their decimal where the tenth rounds to 10.0": 1,
         "metres below exactBelowM stay whole while the rest round to the step": 1
-      },
-      "origin": "upstream-sync-11",
-      "since": "2026-11-21"
-    },
-    "src/data/droneAirspaceProxy.test.mjs": {
-      "names": {
-        "a cached snapshot is reused until TTL, then refreshed": 1,
-        "a cold upstream failure is 502, not an empty snapshot": 1,
-        "a cross-site page is refused before it spends quota or reaches FAA": 1,
-        "a failed refresh serves the last good snapshot as stale": 1,
-        "a flagged page that adds no features keeps the last good one": 1,
-        "a page whose every feature is invalid keeps the last good one": 1,
-        "a stale snapshot is served for at most a day, then refused": 1,
-        "an empty upstream snapshot keeps the last good one": 1,
-        "configurePreviewServer: paging follows offsets and normalizes the combined snapshot": 1,
-        "configureServer: paging follows offsets and normalizes the combined snapshot": 1,
-        "method, unknown routes and rate limits are rejected": 1,
-        "paging that exhausts its page limit still flagged keeps the last good one": 1,
-        "the app served behind a reverse proxy still gets the zones": 1
       },
       "origin": "upstream-sync-11",
       "since": "2026-11-21"
@@ -25909,13 +24600,6 @@
       },
       "origin": "pre-spec",
       "since": "2026-09-15"
-    },
-    "src/data/firePerimetersProxy.test.mjs": {
-      "names": {
-        "the WFIGS query asks for the mapping and edit times, and rows keep both": 1
-      },
-      "origin": "upstream-sync-12",
-      "since": "2026-11-25"
     },
     "src/data/firms-calendar-validity.test.mjs": {
       "names": {
@@ -26109,29 +24793,6 @@
         "FIRMS helper module cannot resurrect a dedicated canvas renderer": 1,
         "FIRMS power that rounds to 10 MW drops the decimal": 1,
         "FIRMS satellite names retain the three VIIRS abbreviations": 1
-      },
-      "origin": "pre-spec",
-      "since": "2026-09-15"
-    },
-    "src/data/firmsProxy.test.mjs": {
-      "names": {
-        "FIRMS distinguishes all-source failure from successful empty sources": 1,
-        "FIRMS does not retry anything but an address-selection failure": 1,
-        "FIRMS failures log the socket cause, never the keyed URL": 1,
-        "FIRMS keeps successful sources when another upstream fails": 1,
-        "FIRMS reports one failure if consuming a source throws before append": 1,
-        "FIRMS requests only the satellites NASA still delivers": 1,
-        "FIRMS retains large sources in order and filters expired rows": 1,
-        "FIRMS retries once over IPv4 when every address fails to connect": 1,
-        "a real all-addresses connect failure is recognised as address selection": 1,
-        "every FIRMS upstream request goes through the IPv4 fallback": 1,
-        "the IPv4 retry answering an invalid reason phrase rejects instead of crashing": 1,
-        "the IPv4 retry answering null-body status 204 resolves instead of crashing": 1,
-        "the IPv4 retry answering null-body status 205 resolves instead of crashing": 1,
-        "the IPv4 retry answering null-body status 304 resolves instead of crashing": 1,
-        "the IPv4 retry answering out-of-range status 600 rejects instead of crashing": 1,
-        "the IPv4 retry answering out-of-range status 999 rejects instead of crashing": 1,
-        "the IPv4 retry connects to an IPv4 address only": 1
       },
       "origin": "pre-spec",
       "since": "2026-09-15"
@@ -26356,36 +25017,6 @@
       "origin": "upstream-sync-11",
       "since": "2026-11-21"
     },
-    "src/data/gbfsProxy.test.mjs": {
-      "names": {
-        "GBFS cancels an oversized declared body without pulling it": 1,
-        "GBFS deadline includes a stalled body after successful headers": 1,
-        "GBFS rejects redirects and caps bodies through both server hooks": 1,
-        "GBFS relays only JSON, re-serialized under a fixed type, through both server hooks": 1,
-        "GBFS upstream fetch aborts a stalled connection with the timeout signal": 1,
-        "GBFS upstream fetch adds ET-Client-Name for Entur and only for Entur": 1,
-        "GBFS upstream fetch cancels a length-less body the moment it passes the cap": 1,
-        "GBFS upstream fetch forwards a non-redirect error status for the middleware to relay": 1,
-        "GBFS upstream fetch measures the cap in bytes and accepts a body exactly at it": 1,
-        "GBFS upstream fetch names the app in the Client-Identifier header": 1,
-        "GBFS upstream fetch names the host of a relative redirect": 1,
-        "GBFS upstream fetch passes a direct 200 through unchanged": 1,
-        "GBFS upstream fetch rejects an oversized Content-Length before reading the body": 1,
-        "GBFS upstream fetch rejects every redirect status and never fetches the target": 1
-      },
-      "origin": "pre-spec",
-      "since": "2026-09-15"
-    },
-    "src/data/gbfsProxyRateLimit.test.mjs": {
-      "names": {
-        "a different client keeps its own budget": 1,
-        "a maximal real session is never throttled": 1,
-        "an unbounded relay is refused, and refusal costs no outbound fetch": 1,
-        "the limiter does not displace the existing guards": 1
-      },
-      "origin": "upstream-sync-6",
-      "since": "2026-10-17"
-    },
     "src/data/geoFileImport.test.mjs": {
       "names": {
         "GPX keeps each track segment as its own line, names as text, no times": 1,
@@ -26493,30 +25124,6 @@
       },
       "origin": "upstream-sync-11",
       "since": "2026-11-21"
-    },
-    "src/data/gnssIntegrityProxy.test.mjs": {
-      "names": {
-        "GERMAN: 5xx, network timeouts and malformed JSON share a short cooldown": 1,
-        "GERMAN: cache age and cooldown remain stable across a wall-clock rollback": 1,
-        "GERMAN: cache hits and coalesced reads do not consume upstream admission": 1,
-        "GERMAN: distinct concurrent upstream reads are bounded": 1,
-        "GERMAN: pathological retry deadlines are bounded": 1,
-        "GERMAN: source timestamp dates evidence; frozen old snapshots are rejected": 1,
-        "Retry-After accepts sane seconds or HTTP dates up to one hour": 1,
-        "a cached anchor keeps serving its last snapshot as stale during a cooldown": 1,
-        "a stale snapshot older than the layer window is no longer served": 1,
-        "an oversized upstream body is refused as 502 without being parsed": 1,
-        "an upstream 429 starts a cooldown with no further upstream calls": 1,
-        "an upstream failure serves the last snapshot as stale, else 502": 1,
-        "anchors snap to whole degrees and reject missing or out-of-range values": 1,
-        "configurePreviewServer: fetches the fixed adsb.lol origin and returns only integrity facts": 1,
-        "configureServer: fetches the fixed adsb.lol origin and returns only integrity facts": 1,
-        "overlapping 429s preserve the longest shared deadline": 1,
-        "snapshots are cached per anchor and concurrent reads share one upstream call": 1,
-        "the route rejects other methods, paths, bad anchors, a malformed feed and floods": 1
-      },
-      "origin": "upstream-sync-6",
-      "since": "2026-10-17"
     },
     "src/data/groundFloor.test.mjs": {
       "names": {
@@ -26752,29 +25359,6 @@
         "first fetch, retry, cached data and success have distinct copy": 1,
         "only known failure reasons get specific attribution": 1,
         "retry copy follows the real deadline and does not promise an overdue timer fired": 1
-      },
-      "origin": "pre-spec",
-      "since": "2026-09-15"
-    },
-    "src/data/installationProxy.test.mjs": {
-      "names": {
-        "a bbox already on the grid is left alone rather than pushed a whole cell": 1,
-        "a malformed or truncated disk entry is never served": 1,
-        "a pre-fix cache entry derives its missing saturation flag instead of lying": 1,
-        "a real miss, write, and restart round trip serves from disk": 1,
-        "a torn write leaves the previous entry readable": 1,
-        "an expired disk entry stops answering, but still serves stale when upstream is down": 1,
-        "an in-flight request is joined instead of paying for a disk read": 1,
-        "an installation entry is not served after OVERPASS_UPSTREAMS is repointed": 1,
-        "an unwritable cache directory degrades to a miss instead of throwing": 1,
-        "exact-viewport answers are keyed apart from snapped ones": 1,
-        "exact-viewport keys carry the same precision as the query bounds": 1,
-        "installation failure reasons disclose no raw upstream error and do not guess overload": 1,
-        "nearby viewports share one cache key while a distant one does not": 1,
-        "persisted installations stay fresh for 30 days and no longer": 1,
-        "snapping never pushes a bbox off the globe": 1,
-        "the cache bbox snaps OUTWARD so a cached answer always covers the request": 1,
-        "the snapped bbox stays acceptable to the request validator": 1
       },
       "origin": "pre-spec",
       "since": "2026-09-15"
@@ -27117,24 +25701,6 @@
       },
       "origin": "pre-spec",
       "since": "2026-09-15"
-    },
-    "src/data/localReceiversProxy.test.mjs": {
-      "names": {
-        "LOCAL_RECEIVER_FEEDS accepts local http(s) aircraft.json feeds per band": 1,
-        "LOCAL_RECEIVER_FEEDS rejects public, link-local and named hosts, bad paths and bands": 1,
-        "a feed name is resolved, every address checked, and the connection pinned to it": 1,
-        "a feed that exceeds the timeout is unreachable": 1,
-        "a feed whose own now is over 10 s old is stale; failures are unreachable": 1,
-        "a stalled DNS lookup fails its feed at the deadline without holding other feeds or later polls": 1,
-        "an unconfigured route answers 200 without fetching anything": 1,
-        "construction mounts the route once and neither parses nor fetches": 1,
-        "live feeds are read in parallel and labelled with their band": 1,
-        "null-body statuses (204, 205, 304) from a named feed are a clean feed error, never an uncaught exception": 1,
-        "requests within a second share one read of every feed": 1,
-        "the default transport connects to the validated address, not a re-resolution": 1
-      },
-      "origin": "upstream-sync",
-      "since": "2026-09-25"
     },
     "src/data/locate.test.mjs": {
       "names": {
@@ -27696,22 +26262,6 @@
       "origin": "upstream-sync-11",
       "since": "2026-11-21"
     },
-    "src/data/overpassProxy.test.mjs": {
-      "names": {
-        "a joined client retries admission with its own quota after another client is rate limited": 1,
-        "boundary-class queries detected for the long disk TTL": 1,
-        "cold disk lookup is single-flight through upstream publication and quota admission": 1,
-        "preflight checks memory, in-flight, then disk before consuming limiter quota": 1,
-        "preflight treats cached refusals as misses without spending extra quota": 1,
-        "simplify: geometry stays within tolerance of the original shape": 1,
-        "simplify: giant way geometry is decimated, endpoints preserved": 1,
-        "simplify: relation member geometries are decimated too": 1,
-        "simplify: small geometries (building footprints) pass through untouched": 1,
-        "simplify: sub-threshold bodies and non-JSON pass through byte-identical": 1
-      },
-      "origin": "pre-spec",
-      "since": "2026-09-15"
-    },
     "src/data/packGeometry.test.mjs": {
       "names": {
         "every Census place is a valid MultiPolygon, largest part first": 1,
@@ -28199,21 +26749,6 @@
       "origin": "upstream-sync-14",
       "since": "2026-12-01"
     },
-    "src/data/regionalProxy.test.mjs": {
-      "names": {
-        "Launch Library uses a 15-minute cache and optional server-side token header": 1,
-        "adjacent proxy validators also require every coordinate explicitly": 1,
-        "bounded JSON reader rejects oversized upstream bodies": 1,
-        "local regional news asks for the last day, drops old and undated items, newest first": 1,
-        "missing Google place context is a quiet keyless capability, not a 503": 1,
-        "new data proxies install the same routes in dev and preview servers": 1,
-        "proxy request coalescing shares one per-key refresh and clears it after settlement": 1,
-        "regional brief treats an all-source outage as total failure": 1,
-        "regional proxy rejects absent and blank coordinates instead of coercing them to zero": 1
-      },
-      "origin": "pre-spec",
-      "since": "2026-09-15"
-    },
     "src/data/renderAltitude.test.mjs": {
       "names": {
         "Denver case: no geo_altitude, baro 1600 + N -17.3 -> ~=1582.7": 1,
@@ -28492,23 +27027,6 @@
       "origin": "upstream-sync-14",
       "since": "2026-12-01"
     },
-    "src/data/shipwrecksProxy.test.mjs": {
-      "names": {
-        "a failed refresh serves the last snapshot as stale": 1,
-        "a failed source waits before it is asked again": 1,
-        "a refresh far smaller than the last good set is refused until it expires": 1,
-        "a refresh that gets nothing usable keeps every source's last good wrecks": 1,
-        "a source older than seven days is no longer served": 1,
-        "an upstream body over its cap is a failed source, read only to the cap": 1,
-        "one failing source still serves the other; both failing is a 502": 1,
-        "one source failing keeps its own last records while the other refreshes": 1,
-        "rejects other methods and routes": 1,
-        "serves one cached snapshot from fixed upstreams": 1,
-        "with no data yet, failures are retried only after the wait": 1
-      },
-      "origin": "upstream-sync-11",
-      "since": "2026-11-21"
-    },
     "src/data/spriteOrder.test.mjs": {
       "names": {
         "CCTV, FIRMS and bikeshare make their sprite sets at their draw orders": 1,
@@ -28517,24 +27035,6 @@
       },
       "origin": "pre-spec",
       "since": "2026-09-15"
-    },
-    "src/data/tapAddress.test.mjs": {
-      "names": {
-        "isLocalIpv4: boundaries of each allowed range": 1,
-        "parseTapAddress: accepts loopback and every RFC1918 range": 1,
-        "parseTapAddress: handles non-string and absent input without throwing": 1,
-        "parseTapAddress: malformed dotted-quads are rejected, not treated as private": 1,
-        "parseTapAddress: normalizes case and surrounding whitespace": 1,
-        "parseTapAddress: rejects IPv6 explicitly rather than half-supporting it": 1,
-        "parseTapAddress: rejects a missing, empty, or out-of-range port": 1,
-        "parseTapAddress: rejects anything shaped like a URL rather than repairing it": 1,
-        "parseTapAddress: rejects link-local, so the cloud metadata address cannot be reached": 1,
-        "parseTapAddress: rejects public addresses — a tap reads your own network": 1,
-        "tapUrl: joins a parsed address with a module-supplied path": 1,
-        "tapUrl: refuses an unparsed address or a relative path": 1
-      },
-      "origin": "upstream-sync",
-      "since": "2026-09-25"
     },
     "src/data/telegeographySubmarineCables.test.mjs": {
       "names": {
@@ -29217,47 +27717,6 @@
       "origin": "upstream-sync-6",
       "since": "2026-10-17"
     },
-    "src/data/weatherProxy.test.mjs": {
-      "names": {
-        "capabilities TTL and bounded last-good state keep observed time distinct from fetch time": 1,
-        "capabilities select exact leaves and preserve irregular observation times": 1,
-        "clouds-regional sizes select WMS dimensions and distinct immutable cache entries": 1,
-        "detail windows take a rounded 2:1 bbox inside the product bounds, cached by product, time, size and bbox": 1,
-        "disconnecting the last metadata consumer permits an immediate new acquisition": 1,
-        "eight upstream slots and a 96-entry queue bound concurrent unique tile work": 1,
-        "every product serves one whole-extent image at its advertised bounds, sized up to its limit": 1,
-        "exact frame tiles and images are immutable for a day; manifests and errors are uncached": 1,
-        "failed tile retries use a bounded cooldown without caching an error as an image": 1,
-        "geographic tile coordinates use a 2x1 root and reject wrapping/out-of-range input": 1,
-        "global infrared image uses one fixed advertised extent and exact 2048x1024 shape": 1,
-        "global whole images and tiles share a byte budget without sharing cache identities": 1,
-        "invalid enums, arbitrary destinations and malformed tile inputs never fetch upstream": 1,
-        "large tile validation checks requested dimensions and bounded compressed bytes": 1,
-        "lightning density uses a fixed observed WMS product with attribution and ten-minute metadata TTL": 1,
-        "lightning sizes select WMS dimensions and distinct immutable cache entries": 1,
-        "malformed detail windows fail before any upstream request": 1,
-        "manifest provides honest coverage, actual frame times and a same-origin tile template": 1,
-        "metadata caps advertised frames without fabricating interval timestamps": 1,
-        "metadata deadline cancels stalled bodies and returns a sanitized unavailable manifest": 1,
-        "new metadata revokes removed times before any WMS nearestValue request": 1,
-        "radar sizes select WMS dimensions and distinct immutable cache entries": 1,
-        "shared tile survives one disconnected consumer but aborts when all leave": 1,
-        "simultaneous metadata coalesces service acquisition without mixing product metadata": 1,
-        "stale metadata serves only already-cached exact tiles, never nearest-frame substitution": 1,
-        "streamed metadata cap cancels oversized capabilities before parsing": 1,
-        "tile LRU enforces both 128 entries and a 16 MiB byte budget": 1,
-        "tile body deadline cancels a stream after valid headers and PNG prefix": 1,
-        "tile fixes upstream host/layer/style/size/projection/time and caches exact frame bytes": 1,
-        "tile rejects invalid MIME/signature/dimensions, redirects/status errors and oversized bodies": 1,
-        "unsupported or duplicate sizes fail before upstream acquisition": 1,
-        "whole-image PNG bounds reject wrong dimensions and cap declared or streamed bytes at 16 MiB": 1,
-        "whole-image cache identity includes metadata bounds and shares cancellation/deadlines": 1,
-        "whole-image observations must be advertised and unavailable manifests expose no image URL": 1,
-        "whole-image route rejects unknown products, sizes above each product limit, coordinates and arbitrary destinations": 1
-      },
-      "origin": "upstream-sync",
-      "since": "2026-09-25"
-    },
     "src/data/wikidataCities.test.mjs": {
       "names": {
         "a circle that reaches a pole spans every longitude": 1,
@@ -29278,89 +27737,6 @@
       },
       "origin": "upstream-sync-11",
       "since": "2026-11-21"
-    },
-    "src/data/windDecode.test.mjs": {
-      "names": {
-        "decoder uses bounded virtual storage and releases both handle and message on errors": 1
-      },
-      "origin": "upstream-sync",
-      "since": "2026-09-25"
-    },
-    "src/data/windDecoder.test.mjs": {
-      "names": {
-        "a blocking decode runs off the server thread": 1,
-        "a caller's Buffer view reaches the worker intact and stays usable": 1,
-        "a cancelled hung decode is still retired at its own deadline": 1,
-        "a decode that never returns is cut off at its deadline": 1,
-        "a throwing, crashing or exiting decode rejects its job and the next decode recovers": 1,
-        "a worker crash during a refresh answers the request and the next refresh recovers": 1,
-        "an hourly IFS refresh within one forecast step fetches only the index": 1,
-        "an idle decode worker does not keep the process alive": 1,
-        "an overlay change within the same forecast object fetches and decodes only the scalar": 1,
-        "closing one decoder rejects its jobs and leaves another working": 1,
-        "closing the server that mounts the wind proxy, or its bundle, stops its decode worker": 1,
-        "partial and failed refreshes match the synchronous path through the worker": 1,
-        "the default wind provider decodes in the worker and matches the synchronous path byte for byte": 1,
-        "wind that failed its checks is never retained for a later overlay": 1
-      },
-      "origin": "upstream-sync-13",
-      "since": "2026-11-26"
-    },
-    "src/data/windGfs.test.mjs": {
-      "names": {
-        "GFS overlays select exact levels from the same issue and forecast object": 1,
-        "GFS preserves wind when its optional temperature is missing or malformed": 1,
-        "catalog and index helpers": 1,
-        "optional scalar timeout cancels only its own fetch and honors parent cancellation": 1,
-        "the optional scalar deadline bounds its download, not a decode still running": 1,
-        "wind range fetch rejects invalid offsets and caps chunked bodies": 1
-      },
-      "origin": "upstream-sync",
-      "since": "2026-09-25"
-    },
-    "src/data/windGrid.test.mjs": {
-      "names": {
-        "optional degradation cannot hide invalid wind geometry": 1,
-        "resamples and wraps a wind grid": 1,
-        "weather components cannot share a grid when shifted, truncated or non-finite": 1,
-        "weather resampling converts temperature and MSL pressure on the wind geometry": 1
-      },
-      "origin": "upstream-sync",
-      "since": "2026-09-25"
-    },
-    "src/data/windIfs.test.mjs": {
-      "names": {
-        "IFS 2t and msl companions use the same issue/valid object as 10u and 10v": 1,
-        "IFS inventory selects only 10 m components and distinct index suffix": 1,
-        "IFS optional pressure refusal preserves same-cycle wind": 1
-      },
-      "origin": "upstream-sync",
-      "since": "2026-09-25"
-    },
-    "src/data/windProxy.test.mjs": {
-      "names": {
-        "a hung scalar decode after a 1 s download serves wind without the field": 1,
-        "a hung scalar decode after an 11 s download still serves wind within the 40 s refresh deadline": 1,
-        "disconnecting an overlay request does not abort a different variant": 1,
-        "optional scalar failure serves wind and recovery has a distinct immutable grid URL": 1,
-        "overlay failures retain only their own last-good scalar and unknown overlays never acquire": 1,
-        "shared upstream work survives one disconnect and aborts when the final client leaves": 1,
-        "weather provider rejects malformed scalar metadata, lengths and non-finite values": 1,
-        "weather variants cache independently, bind binary URLs, and retain two generations per slot": 1,
-        "wind caches forecast steps separately and keeps a prior issued grid readable": 1,
-        "wind failure backoff prevents unbounded repeated upstream acquisition": 1,
-        "wind grid ids and URLs are model-scoped": 1,
-        "wind grid route returns Float32 U then V": 1,
-        "wind manifest describes the GFS cycle and resampled grid": 1,
-        "wind refresh is cached within the TTL and refetches after it": 1,
-        "wind rejects a non-finite grid instead of caching it": 1,
-        "wind rejects unknown models, paths and methods before acquisition": 1,
-        "wind returns a JSON 404 for an unknown grid": 1,
-        "wind serves last-good with stale on upstream failure": 1,
-        "wind status omits the grid url": 1
-      },
-      "origin": "upstream-sync",
-      "since": "2026-09-25"
     },
     "src/data/youtubeApi.test.mjs": {
       "names": {
@@ -29385,35 +27761,6 @@
       },
       "origin": "upstream-sync-12",
       "since": "2026-11-25"
-    },
-    "src/devCctv.test.mjs": {
-      "names": {
-        "CCTV preset preserves explicit LAN and source overrides with a warning": 1,
-        "CCTV preset refuses a catalog that no longer registers its layer": 1,
-        "CCTV preset shares dotenv precedence and names-only credential provenance": 1,
-        "CCTV preset starts keyless on localhost through the normal launcher": 1
-      },
-      "origin": "pre-spec",
-      "since": "2026-09-15"
-    },
-    "src/devFreshAirQualityKeys.test.mjs": {
-      "names": {
-        "dev-fresh reports shell-supplied air-quality keys as external": 1
-      },
-      "origin": "upstream-sync-14",
-      "since": "2026-12-01"
-    },
-    "src/devFreshDotenv.test.mjs": {
-      "names": {
-        "an inherited export never masks the value written in the file": 1,
-        "dev-fresh gives explicit or dotenv Google configuration precedence over Keychain": 1,
-        "dev-fresh passes names-only boot provenance before resolving file fallbacks": 1,
-        "dev-fresh reports the real keyless startup map and fallback": 1,
-        "dotenv reader preserves values without executing shell metacharacters": 1,
-        "the external-keys provenance block survives set -u keyless and joins names when keys are exported": 1
-      },
-      "origin": "pre-spec",
-      "since": "2026-09-15"
     },
     "src/director/camera.test.mjs": {
       "names": {
@@ -29519,24 +27866,6 @@
       "origin": "upstream-sync",
       "since": "2026-09-25"
     },
-    "src/dockerLauncher.test.mjs": {
-      "names": {
-        "an operator list wins, and no gateway trusts nothing": 1,
-        "an unwritable checkout is named at start instead of failing quietly": 1,
-        "the container gateway is decoded from the kernel routing table": 1
-      },
-      "origin": "upstream-sync-6",
-      "since": "2026-10-17"
-    },
-    "src/dockerTrustedPeers.test.mjs": {
-      "names": {
-        "none resolves to an empty trust list even with a valid container gateway": 1,
-        "the real Docker entry point seals none before importing Vite and the setup gate refuses the gateway": 1,
-        "unset, blank and explicit peers retain gateway admission without weakening Origin checks": 1
-      },
-      "origin": "upstream-sync-9",
-      "since": "2026-10-27"
-    },
     "src/firstRunExperience.test.mjs": {
       "names": {
         "Environmental enables BOTH its feeds and pulls out to the globe": 1,
@@ -29607,70 +27936,6 @@
       },
       "origin": "upstream-sync-11",
       "since": "2026-11-21"
-    },
-    "src/geminiChatServer.test.mjs": {
-      "names": {
-        "Gemini chat pins text output, server tools and model without Live settings": 1,
-        "chat history round-trips signatures and function results while rejecting user signatures": 1,
-        "chat refuses audio models and hides upstream errors": 1,
-        "chat rejects caller configuration, media and undeclared tool history before upstream": 1,
-        "foreign and missing origins cannot spend the server key": 1
-      },
-      "origin": "upstream-sync-11",
-      "since": "2026-11-21"
-    },
-    "src/geminiComposition.test.mjs": {
-      "names": {
-        "Gemini key setup uses the existing server-only status and save contract": 1,
-        "local hosts opt into Gemini explicitly and retain the default plugin order": 1,
-        "opted-in configurePreviewServer locks the standalone catalog into the Gemini token": 1,
-        "opted-in configureServer locks the standalone catalog into the Gemini token": 1
-      },
-      "origin": "upstream-sync-8",
-      "since": "2026-10-21"
-    },
-    "src/geminiServer.test.mjs": {
-      "names": {
-        "LAN binding, exact configured hosts, IPs, and localhost subdomains follow the app host policy": 1,
-        "a chunked overflow delivers fixed 413 while its upload is still open": 1,
-        "a partial token request cannot hold the handler beyond its deadline": 1,
-        "a positive fraction applies a real cap and only explicit zero disables it": 1,
-        "a stalled mint is aborted at the deadline without forwarding error details": 1,
-        "all shared proxy signals and same-site cross-origin metadata fail before minting": 1,
-        "chunked client uploads are capped without starting a mint": 1,
-        "client bodies cannot override model or locked settings and stay byte bounded": 1,
-        "deadline responds before an abort-ignoring mint settles and cancels its late body": 1,
-        "dev and preview install the same bounded Gemini token endpoint": 1,
-        "disconnect at mint resolution settles without publishing and discards the response body": 1,
-        "forwarded requests cannot mint or consume the real socket peer rate cap": 1,
-        "malformed or oversized successful upstream replies never reach the browser": 1,
-        "mint locks canonical action schemas and server instructions with no permanent credential in browser data": 1,
-        "missing key and malformed model fail without an upstream request": 1,
-        "mounted token handler completes synchronous resolver failures without exposing details > healthy control": 1,
-        "mounted token handler completes synchronous resolver failures without exposing details > resolveAllowedHosts": 1,
-        "mounted token handler completes synchronous resolver failures without exposing details > resolveApiKey": 1,
-        "mounted token handler completes synchronous resolver failures without exposing details > resolveHost": 1,
-        "mounted token handler completes synchronous resolver failures without exposing details > resolveModel": 1,
-        "mounted token handler completes synchronous resolver failures without exposing details > resolveRateLimit": 1,
-        "only the PTT gesture selects manual activity in the complete locked setup": 1,
-        "other methods, missing/cross origins, hostile hosts and cross-site metadata cannot mint": 1,
-        "real Vite dev and preview reject hostile hosts before the Gemini middleware > dev": 1,
-        "real Vite dev and preview reject hostile hosts before the Gemini middleware > preview": 1,
-        "request disconnect cancels its pending mint and cannot publish a late token": 1,
-        "same-origin local and explicitly bound hosts work without trusting forwarded authority": 1,
-        "standalone mints lock the full voice query catalog in both credential and browser setup": 1,
-        "timeout also bounds a stalled upstream response body": 1,
-        "unset, blank, malformed and negative rate limits keep the 30-per-minute cap >   ": 1,
-        "unset, blank, malformed and negative rate limits keep the 30-per-minute cap > -1": 1,
-        "unset, blank, malformed and negative rate limits keep the 30-per-minute cap > 3O": 1,
-        "unset, blank, malformed and negative rate limits keep the 30-per-minute cap > <anonymous>": 1,
-        "unset, blank, malformed and negative rate limits keep the 30-per-minute cap > Infinity": 1,
-        "unset, blank, malformed and negative rate limits keep the 30-per-minute cap > undefined": 1,
-        "upstream refusals and network exceptions are normalized and never log secrets": 1,
-        "wrong-destination and redirected successful responses discard their bodies": 1
-      },
-      "origin": "upstream-sync-8",
-      "since": "2026-10-21"
     },
     "src/geo/celestial.test.mjs": {
       "names": {
@@ -29805,46 +28070,6 @@
       },
       "origin": "upstream-sync-7",
       "since": "2026-10-19"
-    },
-    "src/googleGeocodeProxy.test.mjs": {
-      "names": {
-        "a bad or keyless geocode request never reaches Google": 1,
-        "an oversized upstream body is dropped rather than buffered": 1,
-        "an upstream failure reaches the browser as fixed public text": 1,
-        "geocoder query and viewport bias are validated before Google is paid": 1,
-        "only a Geocoding answer is kept by the browser": 1,
-        "the geocode routes keep the key server-side and answer in Google shape": 1
-      },
-      "origin": "upstream-sync-6",
-      "since": "2026-10-17"
-    },
-    "src/googlePlacesCoordinates.test.mjs": {
-      "names": {
-        "both Places routes answer bad coordinates with a 400 before the limiter and before Google": 1,
-        "preview validates both Places routes and keeps the keyless response": 1,
-        "validatePlacesCoordinates refuses missing, blank, non-numeric, and out-of-range values": 1
-      },
-      "origin": "pre-spec",
-      "since": "2026-09-15"
-    },
-    "src/googlePlacesKeyless.test.mjs": {
-      "names": {
-        "builds the keyless capability response only for a blank key": 1,
-        "keyless Places routes stay successful after the Google quota is exhausted": 1
-      },
-      "origin": "pre-spec",
-      "since": "2026-09-15"
-    },
-    "src/googleServerKey.test.mjs": {
-      "names": {
-        "every Google route selects the intended key and keeps it out of responses": 1,
-        "keyless stays keyless": 1,
-        "server-side Google calls prefer the server-only key": 1,
-        "the Street View tool resolves per-variable overrides before preferring the server key": 1,
-        "unsplit setups still work: falls back to the browser key": 1
-      },
-      "origin": "pre-spec",
-      "since": "2026-09-15"
     },
     "src/homeCountry.test.mjs": {
       "names": {
@@ -30100,13 +28325,6 @@
       "names": {
         "Japanese cockpit distances keep the unit in its own case": 1,
         "Japanese near-locality keeps the unit case": 1
-      },
-      "origin": "upstream-sync-11",
-      "since": "2026-11-21"
-    },
-    "src/i18n/ja-hud-units.test.mjs": {
-      "names": {
-        "Japanese HUD units keep their case, like the cockpit": 1
       },
       "origin": "upstream-sync-11",
       "since": "2026-11-21"
@@ -30369,29 +28587,6 @@
       "origin": "upstream-sync-6",
       "since": "2026-10-17"
     },
-    "src/keySetupHardening.test.mjs": {
-      "names": {
-        "32-bit Windows hardening uses the native Sysnative bridge": 1,
-        "POSIX hardening verifies the resulting 0600 mode": 1,
-        "Windows hardening accepts a canonical Windows root on a non-default drive": 1,
-        "Windows hardening applies and then verifies the exact restricted DACL": 1,
-        "Windows hardening bypasses PATH-shadowed native ACL tools": 1,
-        "Windows hardening converts subprocess exceptions into a fail-closed result": 1,
-        "Windows hardening fails closed when ACL application or verification fails": 1,
-        "Windows hardening isolates the verify PowerShell from a pwsh7-polluted PSModulePath": 1,
-        "Windows hardening refuses an unstructured or broad owner SID before icacls": 1,
-        "Windows hardening rejects missing, redirected, or non-file native tools": 1,
-        "Windows hardening rejects redirected or ambiguous system roots before spawning": 1,
-        "Windows production hardener applies its exact DACL with native tools": 1,
-        "a 32-bit caller passes the physical module directory, not the Sysnative bridge": 1,
-        "differently cased PSModulePath aliases do not survive into the verify process": 1,
-        "macOS ACL removal failure stops before chmod and fails closed": 1,
-        "macOS ACL removal spawns Apple /bin/chmod by absolute path, not via PATH": 1,
-        "the verify script takes its module path from the running interpreter": 1
-      },
-      "origin": "pre-spec",
-      "since": "2026-09-15"
-    },
     "src/keySetupOAuthFailure.test.mjs": {
       "names": {
         "a fallback-only OAuth failure is shown without the wrapper in every locale": 1,
@@ -30581,13 +28776,6 @@
       "origin": "upstream-sync-14",
       "since": "2026-12-01"
     },
-    "src/layers/airQuality/empty_viewport_not_stale.test.mjs": {
-      "names": {
-        "a successful empty OpenAQ viewport is not reported stale": 1
-      },
-      "origin": "upstream-sync-14",
-      "since": "2026-12-01"
-    },
     "src/layers/airQuality/field.test.mjs": {
       "names": {
         "\"Model field unavailable\" only once a manifest has been read": 1,
@@ -30700,28 +28888,6 @@
       "origin": "upstream-sync-15",
       "since": "2026-12-02"
     },
-    "src/layers/airQuality/first_manifest_recovery.test.mjs": {
-      "names": {
-        "a configured field that fails its first manifest is asked again": 1
-      },
-      "origin": "upstream-sync-14",
-      "since": "2026-12-01"
-    },
-    "src/layers/airQuality/forecast_survives_outage.test.mjs": {
-      "names": {
-        "a forecast on the map keeps the shared snapshot available while station keys are missing": 1,
-        "a usable forecast keeps the layer on when its station network fails": 1
-      },
-      "origin": "upstream-sync-14",
-      "since": "2026-12-01"
-    },
-    "src/layers/airQuality/future_first_step.test.mjs": {
-      "names": {
-        "a run whose first step is ahead of now reaches the timeline": 1
-      },
-      "origin": "upstream-sync-14",
-      "since": "2026-12-01"
-    },
     "src/layers/airQuality/groups.test.mjs": {
       "names": {
         "a click is near an item within its radius and 6 px": 1,
@@ -30775,20 +28941,6 @@
         "an answer that lands after the layer is switched off draws nothing": 1,
         "in one view, a superseded answer never replaces the newer one": 1,
         "switching view clears old markers and a late answer for the old view cannot replace the new one": 1
-      },
-      "origin": "upstream-sync-14",
-      "since": "2026-12-01"
-    },
-    "src/layers/airQuality/live_stations_same_step.test.mjs": {
-      "names": {
-        "live stations are hidden at a cursor ten hours from now": 1
-      },
-      "origin": "upstream-sync-14",
-      "since": "2026-12-01"
-    },
-    "src/layers/airQuality/manifest_404_recovery.test.mjs": {
-      "names": {
-        "a 404 after the field was read is retried, not taken as no field": 1
       },
       "origin": "upstream-sync-14",
       "since": "2026-12-01"
@@ -30938,13 +29090,6 @@
       "origin": "upstream-sync-15",
       "since": "2026-12-02"
     },
-    "src/layers/airQuality/provider_row_isolation.test.mjs": {
-      "names": {
-        "a malformed row from one provider does not stop another being drawn": 1
-      },
-      "origin": "upstream-sync-14",
-      "since": "2026-12-01"
-    },
     "src/layers/airQuality/source.test.mjs": {
       "names": {
         "a national snapshot keeps its stale status; a stale one is asked again, a fresh one reused": 1,
@@ -30964,13 +29109,6 @@
         "ahead of now no station is drawn and none is asked for": 1,
         "past readings are aged against the hour asked": 1,
         "stations follow the timeline to a past hour and back": 1
-      },
-      "origin": "upstream-sync-14",
-      "since": "2026-12-01"
-    },
-    "src/layers/airQuality/tie_without_station_id.test.mjs": {
-      "names": {
-        "equal readings without stationId are ordered by their id": 1
       },
       "origin": "upstream-sync-14",
       "since": "2026-12-01"
@@ -31211,25 +29349,6 @@
       "origin": "upstream-sync-11",
       "since": "2026-11-21"
     },
-    "src/layers/bikeshare/barcelonaSystems.test.mjs": {
-      "names": {
-        "Bicing and AMBici are registered and readable through the proxy": 1,
-        "a camera over central Barcelona activates both systems": 1,
-        "a camera over each outermost station activates its system": 1,
-        "each load radius reaches its outermost stations": 1,
-        "the nextbike allowance is that one host, not its domain": 1
-      },
-      "origin": "upstream-sync-6",
-      "since": "2026-10-17"
-    },
-    "src/layers/bikeshare/brPbscCities.test.mjs": {
-      "names": {
-        "a camera over each outermost station activates its system": 1,
-        "the Bike Itaú systems are registered and readable through the proxy": 1
-      },
-      "origin": "upstream-sync-6",
-      "since": "2026-10-17"
-    },
     "src/layers/bikeshare/citySystems.test.mjs": {
       "names": {
         "HIBike stays inactive away from Hawaii Island": 1,
@@ -31289,17 +29408,6 @@
       "origin": "upstream-sync-14",
       "since": "2026-12-01"
     },
-    "src/layers/bikeshare/latamPbscCities.test.mjs": {
-      "names": {
-        "Bogotá and Santiago are registered and readable through the proxy": 1,
-        "a camera over each outermost station activates its system": 1,
-        "a feed with only far-away stations reports no station information": 1,
-        "each load radius reaches its outermost stations": 1,
-        "stations a feed lists on another continent are not loaded": 1
-      },
-      "origin": "upstream-sync-6",
-      "since": "2026-10-17"
-    },
     "src/layers/bikeshare/proxyRoute.test.mjs": {
       "names": {
         "a station without a published capacity re-derives it from every status poll": 1,
@@ -31358,28 +29466,6 @@
       "origin": "pre-spec",
       "since": "2026-09-15"
     },
-    "src/layers/bikeshare/spainCitiesSystems.test.mjs": {
-      "names": {
-        "JCDecaux station names reach the layer without underscores": 1,
-        "PBSC station capacity reaches the layer as docks, without the geofenced area": 1,
-        "a camera over central Madrid activates BiciMAD and BicinRivas": 1,
-        "a camera over each outermost station activates its system": 1,
-        "each load radius reaches its outermost stations": 1,
-        "stations a feed lists away from its city are not loaded": 1,
-        "the Spanish city systems are registered and readable through the proxy": 1
-      },
-      "origin": "upstream-sync-7",
-      "since": "2026-10-19"
-    },
-    "src/layers/bikeshare/usPbscCities.test.mjs": {
-      "names": {
-        "HIBike stays inactive away from Hawaii Island": 1,
-        "a camera over each outermost station activates its system": 1,
-        "the added US PBSC systems are registered and readable through the proxy": 1
-      },
-      "origin": "upstream-sync-6",
-      "since": "2026-10-17"
-    },
     "src/layers/cctv/countMarkers.test.mjs": {
       "names": {
         "a count on ground below the ellipsoid stays painted while its mounts are above the horizon": 1,
@@ -31387,13 +29473,6 @@
         "a lone camera clear of the HUD keeps its icon when the count beside it is hidden": 1,
         "a restored count includes the lone camera it still covers at the HUD edge": 1,
         "counts fade with the Scope keyhole like the callouts": 1
-      },
-      "origin": "upstream-sync-11",
-      "since": "2026-11-21"
-    },
-    "src/layers/cctv/count_click_east_west.test.mjs": {
-      "names": {
-        "a count click on an east-west group that fits keeps every member in the frame": 1
       },
       "origin": "upstream-sync-11",
       "since": "2026-11-21"
@@ -31409,31 +29488,10 @@
       "origin": "upstream-sync-11",
       "since": "2026-11-21"
     },
-    "src/layers/cctv/count_click_near_lone.test.mjs": {
-      "names": {
-        "a count click does not fly to a lone camera that joined the count": 1
-      },
-      "origin": "upstream-sync-11",
-      "since": "2026-11-21"
-    },
     "src/layers/cctv/count_click_overlay.test.mjs": {
       "names": {
         "a click a painted overlay target took (Space Missions label) does not fly to the count": 1,
         "another layer's world-overlay card on top (clickCard) takes the click from the count": 1
-      },
-      "origin": "upstream-sync-11",
-      "since": "2026-11-21"
-    },
-    "src/layers/cctv/count_click_relief.test.mjs": {
-      "names": {
-        "a count click on pairs 300 m above the ground under the group centre keeps a member in the frame": 1
-      },
-      "origin": "upstream-sync-11",
-      "since": "2026-11-21"
-    },
-    "src/layers/cctv/count_click_ultrawide.test.mjs": {
-      "names": {
-        "a count click on a north-south group in a 32:9 window keeps every member in the frame": 1
       },
       "origin": "upstream-sync-11",
       "since": "2026-11-21"
@@ -31577,14 +29635,6 @@
       "origin": "upstream-sync-11",
       "since": "2026-11-21"
     },
-    "src/layers/cctv/presentation.test.mjs": {
-      "names": {
-        "English keeps the summary codes": 1,
-        "Portuguese summary values are translated": 1
-      },
-      "origin": "upstream-sync-11",
-      "since": "2026-11-21"
-    },
     "src/layers/cctv/rendering.test.mjs": {
       "names": {
         "a pose with no perspective field of view is projected by the renderer": 1,
@@ -31721,15 +29771,6 @@
       "origin": "upstream-sync-11",
       "since": "2026-11-21"
     },
-    "src/layers/droneAirspace/docs.test.mjs": {
-      "names": {
-        "CURRENT-STATE matches the layer being outside voice and the analyst": 1,
-        "CURRENT-STATE names the reserved share-link token": 1,
-        "CURRENT-STATE states what the layer does not cover": 1
-      },
-      "origin": "upstream-sync-11",
-      "since": "2026-11-21"
-    },
     "src/layers/droneAirspace/ownership.test.mjs": {
       "names": {
         "a boundary change alone redraws the zone; identical geometry does not": 1,
@@ -31836,27 +29877,11 @@
       "origin": "upstream-sync-11",
       "since": "2026-11-21"
     },
-    "src/layers/feedDegradationI18n.test.mjs": {
-      "names": {
-        "AIS degraded-feed reasons are localized in es": 1,
-        "English degraded-feed wording is unchanged": 1,
-        "traffic \"SIMULATED — <reason>\" is localized in es": 1
-      },
-      "origin": "upstream-sync-6",
-      "since": "2026-10-17"
-    },
     "src/layers/firms/cells.test.mjs": {
       "names": {
         "far out, one heatmap is draped through the globe port and the markers under it are hidden": 1,
         "with no query or frame port, the layer still follows the camera through ports built over the viewer's scene": 1,
         "zooming in cross-fades the heatmap out and the markers in": 1
-      },
-      "origin": "upstream-sync-11",
-      "since": "2026-11-21"
-    },
-    "src/layers/firms/filterExport.test.mjs": {
-      "names": {
-        "the fire layer exports the filter its markers use": 1
       },
       "origin": "upstream-sync-11",
       "since": "2026-11-21"
@@ -32000,14 +30025,6 @@
         "contacts are drawn behind the live edge, and at the time following the clock": 1,
         "following the clock, civil polls stop and a poll already out is dropped": 1,
         "leaving the live edge forgets every contact a host placement was told of": 1
-      },
-      "origin": "upstream-sync-11",
-      "since": "2026-11-21"
-    },
-    "src/layers/flights/controller.test.mjs": {
-      "names": {
-        "the feed is asked for the flights around the camera port’s ground point": 1,
-        "with no viewer or camera the query names no area": 1
       },
       "origin": "upstream-sync-11",
       "since": "2026-11-21"
@@ -32170,13 +30187,6 @@
       },
       "origin": "upstream-sync-9",
       "since": "2026-10-27"
-    },
-    "src/layers/flights/recordPolicy.test.mjs": {
-      "names": {
-        "approximate distance takes the short way across the antimeridian": 1
-      },
-      "origin": "upstream-sync-6",
-      "since": "2026-10-17"
     },
     "src/layers/flights/records.test.mjs": {
       "names": {
@@ -32807,13 +30817,6 @@
       "origin": "upstream-sync-6",
       "since": "2026-10-17"
     },
-    "src/layers/localAdsb/card.test.mjs": {
-      "names": {
-        "a track of 359.7° reads TRK 0°, not TRK 360°": 1
-      },
-      "origin": "upstream-sync-9",
-      "since": "2026-10-27"
-    },
     "src/layers/localAdsb/enrichment.test.mjs": {
       "names": {
         "a 404 from adsbdb is final": 1,
@@ -33039,14 +31042,6 @@
         "a cruising military contact still heard after its last position coasts past 90 s, for up to 5 minutes, then stops": 1,
         "a holding military contact draws no head and its trail ends at the last report": 1,
         "a military contact stale after a low approach holds at its last report": 1
-      },
-      "origin": "upstream-sync-11",
-      "since": "2026-11-21"
-    },
-    "src/layers/military/tracking.test.mjs": {
-      "names": {
-        "flights: a tracked ground station's mast is never turned": 1,
-        "military: a tracked ground station's mast is never turned": 1
       },
       "origin": "upstream-sync-11",
       "since": "2026-11-21"
@@ -33683,24 +31678,6 @@
       "origin": "upstream-sync-12",
       "since": "2026-11-25"
     },
-    "src/layers/recentImagery/cmr-raw-page-budget.test.mjs": {
-      "names": {
-        "a non-page-multiple limit never returns more admitted records than its budget": 1,
-        "discarded rows do not turn a full CMR page into a final page": 1,
-        "malformed rows discarded under the cap leave a fully examined result untruncated": 1,
-        "valid records dropped by the cap mark the result truncated even when every hit was read": 1
-      },
-      "origin": "upstream-sync-6",
-      "since": "2026-10-17"
-    },
-    "src/layers/recentImagery/imagery-box-missing-edge.test.mjs": {
-      "names": {
-        "every edge and every box entry point refuses a missing edge": 1,
-        "missing imagery edges do not turn into invented zero coordinates": 1
-      },
-      "origin": "upstream-sync-6",
-      "since": "2026-10-17"
-    },
     "src/layers/recentImagery/index.test.mjs": {
       "names": {
         "A / B: A pins, the focused day previews as B against it, B pins, and a day is in one slot only": 1,
@@ -33836,13 +31813,6 @@
       },
       "origin": "upstream-sync-5",
       "since": "2026-10-10"
-    },
-    "src/layers/recentImagery/thumbnail-presence-proof.test.mjs": {
-      "names": {
-        "missing or malformed presence evidence cannot prove thumbnail pixels": 1
-      },
-      "origin": "upstream-sync-6",
-      "since": "2026-10-17"
     },
     "src/layers/recentImagery/thumbnails.test.mjs": {
       "names": {
@@ -34594,15 +32564,6 @@
       "origin": "upstream-sync-11",
       "since": "2026-11-21"
     },
-    "src/layers/streetLevel/pickRouter.test.mjs": {
-      "names": {
-        "foreign and malformed ids are not ours": 1,
-        "ids are routed by prefix to their provider instance": 1,
-        "the core-owned marker is owned but routes to no provider": 1
-      },
-      "origin": "upstream-sync-3",
-      "since": "2026-10-08"
-    },
     "src/layers/streetLevel/providerSwitches.test.mjs": {
       "names": {
         "custom switches survive sharing and storage without depending on provider order": 1,
@@ -34821,15 +32782,6 @@
       "origin": "upstream-sync-3",
       "since": "2026-10-08"
     },
-    "src/layers/streetLevel/providers/mapillary/mapillary.test.mjs": {
-      "names": {
-        "a sequence line pick names its sequence; other picks do not": 1,
-        "cone thinning across the date line drops images metres apart": 1,
-        "image deep links match the mapillary.com share format": 1
-      },
-      "origin": "upstream-sync-8",
-      "since": "2026-10-21"
-    },
     "src/layers/streetLevel/providers/mapillary/provider.test.mjs": {
       "names": {
         "a line pick names its sequence; anything else is not a sequence": 1,
@@ -35042,14 +32994,6 @@
       },
       "origin": "upstream-sync-8",
       "since": "2026-10-21"
-    },
-    "src/layers/streetLevel/street-level-unique-tiles.test.mjs": {
-      "names": {
-        "a limit is not spent on repeats": 1,
-        "a polar view across the date line ranks 24 distinct tiles": 1
-      },
-      "origin": "upstream-sync-6",
-      "since": "2026-10-17"
     },
     "src/layers/streetLevel/tileCache.test.mjs": {
       "names": {
@@ -35591,22 +33535,6 @@
       "origin": "upstream-sync",
       "since": "2026-09-25"
     },
-    "src/layers/transit/movement.test.mjs": {
-      "names": {
-        "a lone implausible fix cannot teleport; two coherent replacement fixes break the path": 1,
-        "a placement draws the vehicle where it places it, keeping the playback state": 1,
-        "a refused fix is never told to the placement": 1,
-        "clock correction requires three distinct advancing observations, never three cached packets": 1,
-        "course fallback prefers held course, then finite reported bearing, then unknown": 1,
-        "display copy never borrows a future bearing and follows anchored freshness after a wall jump": 1,
-        "mesh-floor sampling owns fully initialized numeric scratch before the first frame": 1,
-        "orientation alone smooths at 120 degrees/s and waiting/stale override moving copy": 1,
-        "transit mode admission retains the permissive ceiling for inferred modes": 1,
-        "without a placement, or one that places nothing, playback is the layer own": 1
-      },
-      "origin": "upstream-sync",
-      "since": "2026-09-25"
-    },
     "src/layers/transit/qaMetrics.test.mjs": {
       "names": {
         "Boston mid-luma fixtures cannot qualify as bright or dark": 1,
@@ -36067,14 +33995,6 @@
       "origin": "upstream-sync-11",
       "since": "2026-11-21"
     },
-    "src/layers/weather/imageryHost.test.mjs": {
-      "names": {
-        "only a missing host suspends weather; 3D Tiles has no height gate": 1,
-        "weather drapes on the map stack imagery host": 1
-      },
-      "origin": "upstream-sync",
-      "since": "2026-09-25"
-    },
     "src/layers/weather/imageryOrder.test.mjs": {
       "names": {
         "Active Fires heat, then an air-quality field and its Europe inset, then wind: never a tie": 1,
@@ -36169,13 +34089,6 @@
       },
       "origin": "upstream-sync",
       "since": "2026-09-25"
-    },
-    "src/layers/weather/valueAt.test.mjs": {
-      "names": {
-        "weather layers offer no value at a point": 1
-      },
-      "origin": "upstream-sync-13",
-      "since": "2026-11-26"
     },
     "src/layers/weather/weather.test.mjs": {
       "names": {
@@ -36381,19 +34294,6 @@
         "styles follow persisted mono/CRT and cockpit vision overrides, without adding a second ramp": 1,
         "uniform occupied cells make a continuous field with no visible lattice": 1,
         "visibility and antimeridian padding are applied on data/moveEnd work only": 1
-      },
-      "origin": "upstream-sync-11",
-      "since": "2026-11-21"
-    },
-    "src/layers/wildlifeSightings/docs.test.mjs": {
-      "names": {
-        "Wildlife docs cite the documented UTFGrid endpoint and the Acartia key request": 1,
-        "Wildlife docs describe direct photo selection and text-only privacy rows": 1,
-        "Wildlife docs describe one source link, name declutter and globe glow limits": 1,
-        "Wildlife docs name the permanent token, voice policy and coverage limits": 1,
-        "Wildlife docs record queue failure isolation and the complete badge mapping": 1,
-        "Wildlife docs separate density from real observation icons and define persistent selection": 1,
-        "Wildlife documentation defines recency by observation time and compact ambient credit": 1
       },
       "origin": "upstream-sync-11",
       "since": "2026-11-21"
@@ -37072,13 +34972,6 @@
       "origin": "upstream-sync-3",
       "since": "2026-10-08"
     },
-    "src/locationReadouts.test.mjs": {
-      "names": {
-        "the ACTIVE STYLE indicator is written from the style name and nothing else": 1
-      },
-      "origin": "pre-spec",
-      "since": "2026-09-15"
-    },
     "src/locations.test.mjs": {
       "names": {
         "GLOBE_VIEW preset height sits in the global view band": 1,
@@ -37536,40 +35429,6 @@
       "origin": "upstream-sync",
       "since": "2026-09-25"
     },
-    "src/overpassOffload.test.mjs": {
-      "names": {
-        "a server without the status probe still answers through the query itself": 1,
-        "an unconfigured server is probed once and never sent a feature query": 1,
-        "annotation capability miss keeps its pin and exposes the unavailable label without a synthetic ring": 1,
-        "configured URL credentials stay server-side and never appear in returned metadata": 1,
-        "configured refusal response has a safe JSON body, Retry-After and no URL header": 1,
-        "default handlers serve expired caches with original dates and no upstream header or refresh": 1,
-        "feature capability misses stop source calls and deferred outline retry waits": 1,
-        "installation capability miss switches to tiles once, including later viewport loads": 1,
-        "lazy configuration validates HTTP(S), allows private hosts, replaces defaults and never exposes bad values": 1,
-        "the installations proxy refuses cross-site and forwarded requests before any Overpass work": 1,
-        "the shared transport refuses an unset chain without calling fetch": 1,
-        "zero egress: every Overpass consumer reaches real default handlers, and regional context never calls Nominatim": 1
-      },
-      "origin": "upstream-sync-2",
-      "since": "2026-10-02"
-    },
-    "src/overpassProxy.test.mjs": {
-      "names": {
-        "406 and 429 honor Retry-After across different queries without more egress": 1,
-        "HTTP-date Retry-After is respected, and absent delays use bounded backoff": 1,
-        "a disk entry is not served after OVERPASS_UPSTREAMS is repointed": 1,
-        "caller cancellation aborts transport without cooling down the upstream": 1,
-        "coalesced outage callers both receive last-good data, never a cached refusal": 1,
-        "configured failover accepts empty data and keeps the application identity": 1,
-        "disk cache rejects old refusals for fresh and stale reads but preserves last-good data": 1,
-        "element data that mentions a failure phrase is data, and sets no cooldown": 1,
-        "only a 2xx that is neither rate-limited nor a runtime error is data": 1,
-        "production reader rejects oversized, malformed and runtime-failure bodies": 1
-      },
-      "origin": "pre-spec",
-      "since": "2026-09-15"
-    },
     "src/panelEscape.test.mjs": {
       "names": {
         "Cockpit Escape collapses Contact or Live Signals before exiting Cockpit": 1,
@@ -37620,195 +35479,12 @@
       "origin": "upstream-sync-12",
       "since": "2026-11-25"
     },
-    "src/perfTestRunner.test.mjs": {
-      "names": {
-        "test:perf discovers every benchmark and enables timing budgets in a serial process": 1,
-        "timing assertions are skipped with an actionable message unless explicitly enabled": 1
-      },
-      "origin": "upstream-sync-11",
-      "since": "2026-11-21"
-    },
-    "src/pinokioAirQualityKeys.test.mjs": {
-      "names": {
-        "Pinokio app scope owns the air-quality keys": 1
-      },
-      "origin": "upstream-sync-14",
-      "since": "2026-12-01"
-    },
-    "src/pinokioEnvironment.test.mjs": {
-      "names": {
-        "UTF-16BE Pinokio configuration preserves provider values during migration": 1,
-        "UTF-16LE Pinokio configuration preserves provider values during migration": 1,
-        "an existing Pinokio file gains the canonical non-secret sharing boundary": 1,
-        "blank and duplicate sharing controls are canonicalized before Pinokio re-reads them": 1,
-        "raw app-file values override Pinokio-global values, including blanks": 1,
-        "server Google key follows app values, blanks and absence instead of inherited credentials": 1,
-        "the fresh template keeps provider credentials out of native Configure": 1
-      },
-      "origin": "pre-spec",
-      "since": "2026-09-15"
-    },
-    "src/pinokioLauncherContract.test.mjs": {
-      "names": {
-        "Pinokio Update forwards the app fields used by its install doctor": 1,
-        "Pinokio direct execution fallback remains exact and Update-safe": 1,
-        "Pinokio install recognizes direct execution through a linked app directory": 1,
-        "Pinokio install records success explicitly instead of trusting node_modules": 1,
-        "Pinokio keeps the supported local.url readiness key while disabling its share trigger": 1,
-        "Pinokio menu resolves the nested install marker and exposes each lifecycle state": 1,
-        "Pinokio start enters the canonical app root before loading Vite": 1,
-        "Pinokio start has one fail-closed launcher process": 1,
-        "Pinokio start runner emits an ANSI-independent ready URL": 1
-      },
-      "origin": "pre-spec",
-      "since": "2026-09-15"
-    },
-    "src/pinokioPreflight.test.mjs": {
-      "names": {
-        "Pinokio matches the platform truthiness contract after trimming": 1,
-        "Pinokio refuses Cloudflare sharing on the current supported release": 1,
-        "Pinokio refuses its post-ready LAN sharing path too": 1,
-        "Pinokio requires its share-trigger variable to remain isolated from the Open URL": 1,
-        "Pinokio stays local by default": 1,
-        "a strong passcode cannot bypass the current sharing refusal": 1
-      },
-      "origin": "pre-spec",
-      "since": "2026-09-15"
-    },
-    "src/pinokioUpdatePreview.test.mjs": {
-      "names": {
-        "a bare token in the remote URL is not printed": 1,
-        "a checkout with no upstream is reported and left to the plain pull": 1,
-        "a credential in a query parameter is not printed": 1,
-        "a credential-bearing remote is redacted in the printed report": 1,
-        "a diffstat that cannot be read is reported, and the commits still are": 1,
-        "a failed git read is null, and an empty successful read is an empty string": 1,
-        "a password in the remote URL is not printed": 1,
-        "a remote that is behind this checkout is named, not announced as incoming": 1,
-        "a remote that moves during the update does not change what is applied": 1,
-        "a remote whose name contains a slash is read correctly": 1,
-        "a stop means nothing is installed, and the script fails": 1,
-        "an ordinary remote URL is printed unchanged": 1,
-        "an ordinary update installs once and does not fail": 1,
-        "an unreadable commit range is reported as unreadable, not as up to date": 1,
-        "an up-to-date checkout says so and applies nothing": 1,
-        "an up-to-date checkout still reinstalls": 1,
-        "an upstream that cannot be resolved after fetching stops the update": 1,
-        "diverged history is refused rather than applied": 1,
-        "the disclosed revision is applied by merge, not by a second pull": 1,
-        "the entrypoint is what the direct invocation runs": 1,
-        "the incoming commits and their diffstat are printed, and the report alone applies nothing": 1,
-        "the revision that is applied is the revision that was disclosed": 1,
-        "the tracking branch and the remote it fetches from are printed": 1,
-        "the update and reinstall stay behind the direct-invocation guard": 1,
-        "the whole update applies exactly one disclosed revision": 1
-      },
-      "origin": "upstream-sync",
-      "since": "2026-09-25"
-    },
-    "src/proxyErrorResponses.test.mjs": {
-      "names": {
-        "ADSBDB retains validation and missing-aircraft semantics": 1,
-        "ADSBDB unexpected failures hide details": 1,
-        "CelesTrak retains fresh and stale TLE caches": 1,
-        "CelesTrak retains invalid-group and unavailable responses": 1,
-        "CelesTrak unexpected failures hide details": 1,
-        "Launch Library 401 stays generic in development": 1,
-        "Launch Library 401 stays generic in preview": 1,
-        "Launch Library 429 stays generic in development": 1,
-        "Launch Library 429 stays generic in preview": 1,
-        "Launch Library 500 stays generic in development": 1,
-        "Launch Library 500 stays generic in preview": 1,
-        "Launch Library invalid feed returns 502": 1,
-        "Launch Library malformed JSON returns 502": 1,
-        "Launch Library network error returns 502": 1,
-        "Launch Library oversized response returns 502": 1,
-        "Launch Library retains single-flight, fresh cache, stale fallback, and method guard": 1,
-        "terrain server rejects out-of-range points before upstream resolution in development": 1,
-        "terrain server rejects out-of-range points before upstream resolution in preview": 1,
-        "terrain unexpected failures hide details": 1,
-        "terrain validation and resolver outcomes remain intact": 1
-      },
-      "origin": "pre-spec",
-      "since": "2026-09-15"
-    },
-    "src/qaAircraftViewSheetOutput.test.mjs": {
-      "names": {
-        "the QA rejects invalid subject names before creating its output": 1
-      },
-      "origin": "upstream-sync-13",
-      "since": "2026-11-26"
-    },
-    "src/qaAircraftViewsBrowserFlags.test.mjs": {
-      "names": {
-        "Chromium launch protections: the view QA keeps sandbox and origin checks": 1
-      },
-      "origin": "upstream-sync-13",
-      "since": "2026-11-26"
-    },
-    "src/qaChrome.test.mjs": {
-      "names": {
-        "an explicit executable path wins": 1,
-        "gates fall back to Puppeteer’s browser without macOS Chrome": 1,
-        "gates keep macOS Chrome where it is installed": 1,
-        "headless capture does not manipulate a native window": 1,
-        "screenshots restore minimized test windows before capture and detach their session": 1
-      },
-      "origin": "upstream-sync-6",
-      "since": "2026-10-17"
-    },
     "src/qaFixtureMmsis.test.mjs": {
       "names": {
         "synthetic harbor visibility: QA fixture MMSIs are shown by default": 1
       },
       "origin": "upstream-sync-14",
       "since": "2026-12-01"
-    },
-    "src/qaL9MatrixVerdicts.test.mjs": {
-      "names": {
-        "ENV is only claimed when the harness itself says the server was absent": 1,
-        "READY with a nonzero failure count is contradictory, not a pass": 1,
-        "a SKIPPED verdict must name its reason": 1,
-        "a duplicated scoreboard is a crash — which run is it reporting?": 1,
-        "a known condition annotates a failure without changing it": 1,
-        "a known condition is evidence-gated and never touches a pass": 1,
-        "a malformed verdict cannot slip through as a silent skip": 1,
-        "a missing scoreboard is a harness crash, not an environment skip": 1,
-        "a scoreboard line with trailing garbage is not a scoreboard": 1,
-        "a scoreboard that asserted nothing is not a pass": 1,
-        "a single well-formed line still parses, indentation and all": 1,
-        "a traffic result that landed empty keeps failing": 1,
-        "an inconclusive floor verdict fails the oracle, it does not skip it": 1,
-        "an unevaluable engines range reports unknown rather than guessing": 1,
-        "an unknown key state fails; it never becomes an owner-run skip": 1,
-        "an unknown status is a runner bug, not an outcome": 1,
-        "an unmapped layer fails closed rather than passing unchecked": 1,
-        "cockpit READY passes only at zero failures": 1,
-        "credit exemptions are explicit and carry a reason": 1,
-        "duplicate cockpit and floor verdicts are crashes too": 1,
-        "every layer the matrix can enable has an attribution expectation": 1,
-        "every supported Node major counts as a calibrated allocation runtime": 1,
-        "expectation and exemption lists never overlap": 1,
-        "failures and post-report exits are never green": 1,
-        "the engines floor is enforced, not just the major version": 1,
-        "traffic is inconclusive only when the flow fetch never landed": 1,
-        "two contradictory scoreboards are a crash, not \"first one wins\"": 1,
-        "unrun assertions are surfaced, never folded into a plain pass": 1,
-        "valid verdicts pass through untouched": 1
-      },
-      "origin": "pre-spec",
-      "since": "2026-09-15"
-    },
-    "src/qaVesselCardsHarness.test.mjs": {
-      "names": {
-        "vessel-card QA distinguishes hardware evidence from software rendering": 1,
-        "vessel-card QA filenames cannot collide across live and synthetic evidence": 1,
-        "vessel-card QA keeps live AISStream as the default and synthetic opt-in": 1,
-        "vessel-card QA manifest binds screenshot provenance, launch mode, and renderer": 1,
-        "vessel-card QA output makes synthetic provenance and upstream context explicit": 1
-      },
-      "origin": "pre-spec",
-      "since": "2026-09-15"
     },
     "src/queries/heights.test.mjs": {
       "names": {
@@ -38739,48 +36415,6 @@
       "origin": "upstream-sync-11",
       "since": "2026-11-21"
     },
-    "src/render/cesium/renderFailureEventRetry.test.mjs": {
-      "names": {
-        "a listener added, removed and added again while the loop is stopped runs after Retry": 1,
-        "a listener that throws in camera.changed leaves it finished": 1,
-        "a listener that throws in camera.moveEnd leaves it finished": 1,
-        "a listener that throws in camera.moveStart leaves it finished": 1,
-        "a listener that throws in clock.onStop leaves it finished": 1,
-        "a listener that throws in clock.onTick leaves it finished": 1,
-        "a listener that throws in globe.tileLoadProgressEvent leaves it finished": 1,
-        "a listener that throws in scene.postRender leaves it finished": 1,
-        "a listener that throws in scene.postUpdate leaves it finished": 1,
-        "a listener that throws in scene.preRender leaves it finished": 1,
-        "a listener that throws in scene.preUpdate leaves it finished": 1,
-        "a listener that throws in tileset.allTilesLoaded leaves it finished": 1,
-        "a listener that throws in tileset.initialTilesLoaded leaves it finished": 1,
-        "a listener that throws in tileset.loadProgress leaves it finished": 1,
-        "a listener turned off and on while the loop is stopped runs after Retry": 1,
-        "a throwing postRender listener removed before Retry is not called again": 1,
-        "idle: a postRender listener that threw once; a successful Retry clears the notice": 1,
-        "idle: a preUpdate listener that threw once; a successful Retry clears the notice": 1
-      },
-      "origin": "upstream-sync-11",
-      "since": "2026-11-21"
-    },
-    "src/render/cesium/renderFailureLoopErrors.test.mjs": {
-      "names": {
-        "an error Scene raised and threw on with rethrowRenderErrors is reported once": 1,
-        "an error thrown outside tryAndCatchError still shows the notice": 1
-      },
-      "origin": "upstream-sync-11",
-      "since": "2026-11-21"
-    },
-    "src/render/cesium/renderFailureSecondLoop.test.mjs": {
-      "names": {
-        "a tab hidden and shown again before the next frame after an error Scene caught keeps one render loop": 1,
-        "control: Retry after the next frame ran keeps one render loop": 1,
-        "targetFrameRate 60: Retry before the next frame after an error Scene caught keeps one render loop": 1,
-        "targetFrameRate undefined: Retry before the next frame after an error Scene caught keeps one render loop": 1
-      },
-      "origin": "upstream-sync-11",
-      "since": "2026-11-21"
-    },
     "src/render/cesium/sceneCommandRelease.test.mjs": {
       "names": {
         "Cesium still reuses per-pass command arrays without clearing their tail": 1,
@@ -39343,13 +36977,6 @@
       "origin": "upstream-sync-9",
       "since": "2026-10-27"
     },
-    "src/scenes/bootstrapTitleProvenance.test.mjs": {
-      "names": {
-        "an operator-typed title in the built-in Nepal scene stays as typed": 1
-      },
-      "origin": "upstream-sync-11",
-      "since": "2026-11-21"
-    },
     "src/scenes/cameraMotion.test.mjs": {
       "names": {
         "abort and replacement settle immediately and revoke already queued callbacks": 1,
@@ -39685,20 +37312,6 @@
       "origin": "upstream-sync",
       "since": "2026-09-25"
     },
-    "src/sdr/decoderDiagnostics.test.mjs": {
-      "names": {
-        "FM SNR and levels publish at most every 250 ms, while audio and spectrum stay immediate": 1,
-        "an overload freezes one snapshot before pending work is cleared": 1,
-        "blocks request a spectrum only while seeking": 1,
-        "diagnostic timings: fixed-size per-second summaries; the 256-record ring stays internal": 1,
-        "diagnostics are off by default: no timestamps, no timing state": 1,
-        "the real decoder computes spectra only when requested, with audio unchanged": 1,
-        "the real decoder returns timings only for stamped blocks": 1,
-        "without diagnostics the overload snapshot keeps counts only": 1
-      },
-      "origin": "upstream-sync-6",
-      "since": "2026-10-17"
-    },
     "src/sdr/gain.test.mjs": {
       "names": {
         "AUTO hands gain to the tuner AGC; a step passes through": 1,
@@ -39708,18 +37321,6 @@
       },
       "origin": "upstream-sync",
       "since": "2026-09-25"
-    },
-    "src/sdr/readPipeline.diag.test.mjs": {
-      "names": {
-        "a hung control operation cannot block a new session after the queue is abandoned": 1,
-        "a read that fails while control work is pending still lets the drain settle": 1,
-        "a retune posts its tagged reset only after every pre-retune block reached the worker": 1,
-        "blocks read by an ended session are never delivered after reconnect": 1,
-        "control work waits for in-flight reads, and no read is issued until it finishes": 1,
-        "reads stay queued at the host while a completed block is handled": 1
-      },
-      "origin": "upstream-sync-6",
-      "since": "2026-10-17"
     },
     "src/sdr/sdrAudioWorklet.test.mjs": {
       "names": {
@@ -39979,29 +37580,6 @@
       },
       "origin": "upstream-sync",
       "since": "2026-09-25"
-    },
-    "src/setupDoctor.test.mjs": {
-      "names": {
-        "Pinokio-scoped diagnosis does not count dotenv values shadowed by blank app fields": 1,
-        "Pinokio-scoped diagnosis ignores Keychain items its start path does not import": 1,
-        "doctor counts OPENSKY_CREDENTIALS_FILE as OAuth credentials, from the environment or .env": 1,
-        "doctor describes the credential ladder without exposing values": 1,
-        "doctor distinguishes supported, usable EOL, and unsupported Node versions": 1,
-        "doctor never calls a dependency-missing setup ready": 1,
-        "doctor reads the dotenv ladder without requiring Vite to be installed": 1,
-        "doctor recognizes every OpenSky OAuth keychain alias used by dev-fresh": 1,
-        "doctor rejects an empty node_modules and requires every direct package": 1,
-        "doctor reports auto mode without assuming its eventual credential choice": 1,
-        "doctor reports keyless anonymous OpenSky access for explicit anon mode": 1,
-        "doctor reports retired Basic mode as anonymous, whatever OAuth credentials exist": 1,
-        "doctor resolves OpenSky auth mode with launcher-compatible precedence": 1,
-        "doctor retains OAuth capability wording for a complete client pair": 1,
-        "doctor selects a Windows-safe npm process without changing Unix behavior": 1,
-        "doctor sends Keychain-backed reports to dev-fresh and describes OpenSky as presence only": 1,
-        "placeholder values are never counted as configured credentials": 1
-      },
-      "origin": "pre-spec",
-      "since": "2026-09-15"
     },
     "src/share/legacyShareState.test.mjs": {
       "names": {
@@ -40512,29 +38090,6 @@
       "origin": "upstream-sync-11",
       "since": "2026-11-21"
     },
-    "src/standalone/startupChrome.test.mjs": {
-      "names": {
-        "a bare address plays the opening, and welcome waits for its end": 1,
-        "a link to a camera the person moved first opens without the opening": 1,
-        "a link to a failed restore opens without the opening": 1,
-        "a link to a followed target opens without the opening": 1,
-        "a link to a shared thing opens without the opening": 1,
-        "a link to only a view opens with the opening, ending at that view": 1,
-        "a navigation before the opening starts keeps the camera from it": 1,
-        "a rejected share code opens without the opening": 1,
-        "a share restore whose navigation was superseded does not start the opening": 1,
-        "a skipped opening reveals welcome only once the cover has faded": 1,
-        "an opening that does not play releases the address at once": 1,
-        "control: a bare address still plays it": 1,
-        "reduced motion uses the bounded fallback after the cover hides": 1,
-        "shutdown during the cover transition cancels the listener and fallback": 1,
-        "shutdown while restore is pending never reveals late welcome UI": 1,
-        "the opening's frames stay out of the address until it ends": 1,
-        "welcome waits for restoration, minimum delay, and the cover transition": 1
-      },
-      "origin": "pre-spec",
-      "since": "2026-09-15"
-    },
     "src/stories/boot.test.mjs": {
       "names": {
         "a Stories link loads the controller straight away": 1,
@@ -40689,70 +38244,6 @@
       "origin": "upstream-sync-11",
       "since": "2026-11-21"
     },
-    "src/terrainHeightsBounds.test.mjs": {
-      "names": {
-        "a coordinate off the globe is not a cache key": 1,
-        "a cross-site page cannot fill the cache or spend the visitor quota": 1,
-        "a refetched point counts as new when the cache evicts": 1,
-        "a second client keeps its own quota": 1,
-        "an out-of-range point is refused before it reaches upstream or the cache": 1,
-        "an over-large cache file is not read back into memory": 1,
-        "cost-bearing routes still refuse proxied requests": 1,
-        "one 64-point chunk is accepted; larger batches fail before cache or upstream work": 1,
-        "one out-of-range point rejects the batch it is hidden in": 1,
-        "the app served behind a reverse proxy still gets terrain": 1,
-        "the point cache stops growing, and an evicted point is simply refetched": 1,
-        "the route refuses a flood of requests from one client": 1
-      },
-      "origin": "upstream-sync-8",
-      "since": "2026-10-21"
-    },
-    "src/textChatServer.test.mjs": {
-      "names": {
-        "OpenAI chat schemas drop only the patterns Chat Completions refuses": 1,
-        "OpenAI empty tool arrays are removed before history is returned": 1,
-        "chat throttles read their own variables and fall back per provider": 1,
-        "every spoken phrase chat rewrites still occurs in the voice directives": 1,
-        "gemini a 403 or an out-of-credit 429 cools down with its own code": 1,
-        "gemini an invalid-key 400 cools down like 401, and every refusal names the key": 1,
-        "gemini chat throttle follows the provider throttle unless set": 1,
-        "gemini client disconnect aborts upstream and cancels a late body": 1,
-        "gemini invalid upstream content still returns reported usage": 1,
-        "gemini offers osm_query, and names it, only with Overpass, as voice does": 1,
-        "gemini only an exact invalid-key reason marks a 400 as a rejected key": 1,
-        "gemini refusal bodies are read within 16 KB and released when unread": 1,
-        "gemini rejected key cools down until it changes or the window ends": 1,
-        "gemini route caps the upstream response and never echoes the key": 1,
-        "gemini route names a missing key without calling upstream": 1,
-        "gemini route refuses bad methods, media types and bodies before upstream": 1,
-        "gemini route refuses redirects and unexpected destinations": 1,
-        "gemini text route validates calls, retains usage and only accepts paired history": 1,
-        "gemini throttled replies say they are rate limited": 1,
-        "gemini upstream 429 and 503 keep their status and a sane Retry-After": 1,
-        "gemini upstream deadline answers 504 and aborts the call": 1,
-        "openai a 403 or an out-of-credit 429 cools down with its own code": 1,
-        "openai an invalid-key 400 cools down like 401, and every refusal names the key": 1,
-        "openai chat throttle follows the provider throttle unless set": 1,
-        "openai client disconnect aborts upstream and cancels a late body": 1,
-        "openai invalid upstream content still returns reported usage": 1,
-        "openai offers osm_query, and names it, only with Overpass, as voice does": 1,
-        "openai only an exact invalid-key reason marks a 400 as a rejected key": 1,
-        "openai refusal bodies are read within 16 KB and released when unread": 1,
-        "openai rejected key cools down until it changes or the window ends": 1,
-        "openai route caps the upstream response and never echoes the key": 1,
-        "openai route names a missing key without calling upstream": 1,
-        "openai route refuses bad methods, media types and bodies before upstream": 1,
-        "openai route refuses redirects and unexpected destinations": 1,
-        "openai text route validates calls, retains usage and only accepts paired history": 1,
-        "openai throttled replies say they are rate limited": 1,
-        "openai upstream 429 and 503 keep their status and a sane Retry-After": 1,
-        "openai upstream deadline answers 504 and aborts the call": 1,
-        "text adapts speech wording while retaining shared Radio and annotation policies": 1,
-        "the ChatGPT OAuth lock refuses OpenAI chat but not Gemini chat": 1
-      },
-      "origin": "upstream-sync-11",
-      "since": "2026-11-21"
-    },
     "src/time/frameWait.test.mjs": {
       "names": {
         "a long gap between frames adds at most one step": 1,
@@ -40842,15 +38333,6 @@
       "origin": "upstream-sync-11",
       "since": "2026-11-21"
     },
-    "src/toolProjectRoot.test.mjs": {
-      "names": {
-        "doctor inspects the selected project dependencies and dotenv without disclosing values": 1,
-        "launcher reads the selected project keys and starts its command while source checks use the installation": 1,
-        "tool project paths default to the installation and accept an explicit directory": 1
-      },
-      "origin": "upstream-sync",
-      "since": "2026-09-25"
-    },
     "src/tooling/allowedHosts.test.mjs": {
       "names": {
         "a Host is allowed by the same rule Vite applies": 1,
@@ -40871,28 +38353,6 @@
       },
       "origin": "upstream-sync",
       "since": "2026-09-25"
-    },
-    "src/tooling/blender-cut-time.test.mjs": {
-      "names": {
-        "nine shot cut": 1,
-        "six shot seek total": 1
-      },
-      "origin": "upstream-sync-12",
-      "since": "2026-11-25"
-    },
-    "src/tooling/blender-import-timing.test.mjs": {
-      "names": {
-        "Director import timing": 1
-      },
-      "origin": "upstream-sync-12",
-      "since": "2026-11-25"
-    },
-    "src/tooling/blender-legacy-numbers.test.mjs": {
-      "names": {
-        "legacy numeric fields": 1
-      },
-      "origin": "upstream-sync-12",
-      "since": "2026-11-25"
     },
     "src/tooling/blenderCamera.test.mjs": {
       "names": {
@@ -40920,14 +38380,6 @@
       "origin": "upstream-sync-12",
       "since": "2026-11-25"
     },
-    "src/tooling/blenderCameraBom.test.mjs": {
-      "names": {
-        "a UTF-8 BOM scene exports like the same scene without BOM (Director import accepts both)": 1,
-        "the input file size limit includes the UTF-8 BOM": 1
-      },
-      "origin": "upstream-sync-12",
-      "since": "2026-11-25"
-    },
     "src/tooling/blenderCameraCli.test.mjs": {
       "names": {
         "a FIFO --input without a writer is rejected as non-regular instead of hanging": 1,
@@ -40939,28 +38391,6 @@
       },
       "origin": "upstream-sync-15",
       "since": "2026-12-02"
-    },
-    "src/tooling/blenderCameraFifoInput.test.mjs": {
-      "names": {
-        "a FIFO --input without a writer is rejected as non-regular instead of hanging": 1
-      },
-      "origin": "upstream-sync-12",
-      "since": "2026-11-25"
-    },
-    "src/tooling/blenderCameraPartialWrite.test.mjs": {
-      "names": {
-        "a failed write leaves no partial stage and a retry succeeds": 1
-      },
-      "origin": "upstream-sync-12",
-      "since": "2026-11-25"
-    },
-    "src/tooling/blenderCameraStderr.test.mjs": {
-      "names": {
-        "exporter diagnostics with a shot ID are one line without raw control bytes": 1,
-        "validator diagnostics from document field names are one line without raw control bytes": 1
-      },
-      "origin": "upstream-sync-12",
-      "since": "2026-11-25"
     },
     "src/tooling/boundedCache.test.mjs": {
       "names": {
@@ -42267,14 +39697,6 @@
       },
       "origin": "upstream-sync-9",
       "since": "2026-10-27"
-    },
-    "src/tools/queries/hud-caption-feed-state.test.mjs": {
-      "names": {
-        "get_hud_caption drops words whose feed state is not the app one": 1,
-        "get_hud_caption keeps the canonical feed state of a stale view": 1
-      },
-      "origin": "upstream-sync-11",
-      "since": "2026-11-21"
     },
     "src/tools/queries/imagery.test.mjs": {
       "names": {
@@ -43977,91 +41399,10 @@
       "origin": "upstream-sync-14",
       "since": "2026-12-01"
     },
-    "src/ui/kit/bhoteKoshiControls.test.mjs": {
-      "names": {
-        "the Bhote Koshi views hand-write no Material glyph": 1,
-        "the Bhote Koshi views hand-write no button; each is a kit button": 1,
-        "the cinematic button takes the kit pressed state": 1,
-        "the media cards are drawn by their view, not built in script": 1
-      },
-      "origin": "upstream-sync-11",
-      "since": "2026-11-21"
-    },
-    "src/ui/kit/chatVoiceControls.test.mjs": {
-      "names": {
-        "the chat and voice views hand-write no button; each is the kit": 1,
-        "the only native fields left are the message box, file picker and minutes": 1,
-        "the pressed toggles take the kit pressed state": 1,
-        "the views hand-write no Material glyph; each is a UiIcon the site sizes": 1,
-        "the voice modules build no buttons or Material glyphs in script": 1
-      },
-      "origin": "upstream-sync-11",
-      "since": "2026-11-21"
-    },
-    "src/ui/kit/checkboxes.test.mjs": {
-      "names": {
-        "no SFC hand-writes a checkbox; each is a UiCheckbox": 1,
-        "the scan finds each hand-written checkbox": 1
-      },
-      "origin": "upstream-sync-11",
-      "since": "2026-11-21"
-    },
-    "src/ui/kit/closeButtons.test.mjs": {
-      "names": {
-        "no SFC hand-writes a close button; each is a UiCloseButton": 1,
-        "the scan finds each hand-written close glyph": 1
-      },
-      "origin": "upstream-sync-11",
-      "since": "2026-11-21"
-    },
-    "src/ui/kit/cockpitControls.test.mjs": {
-      "names": {
-        "every Cockpit view is in the list above": 1,
-        "the Cockpit views hand-write no Material glyph; each is a UiIcon": 1,
-        "the Cockpit views hand-write no button; each is a UiButton": 1,
-        "the Cockpit views hand-write no select, checkbox or range": 1,
-        "the heading caret outranks the kit icon rule that loads after it": 1,
-        "the pressed toggles take the kit pressed state": 1
-      },
-      "origin": "upstream-sync-11",
-      "since": "2026-11-21"
-    },
-    "src/ui/kit/commandDockControls.test.mjs": {
-      "names": {
-        "Context's tabs say they are chosen, not pressed": 1,
-        "no tag hand-writes aria-pressed; the pressed toggles take :pressed": 1,
-        "the dock and Context hand-write no button; each is a UiButton": 1,
-        "they hand-write no Material glyph; each is a UiIcon": 1
-      },
-      "origin": "upstream-sync-11",
-      "since": "2026-11-21"
-    },
     "src/ui/kit/dialogs.test.mjs": {
       "names": {
         "no SFC hand-writes a dialog; each is a UiDialog": 1,
         "the scan finds each hand-written dialog": 1
-      },
-      "origin": "upstream-sync-11",
-      "since": "2026-11-21"
-    },
-    "src/ui/kit/drawControls.test.mjs": {
-      "names": {
-        "code that focuses a converted button reaches its element": 1,
-        "no tag hand-writes aria-pressed; Draw is a pressed toggle with active": 1,
-        "the Draw, Import and Street Level views hand-write no button": 1,
-        "the colour swatches are radios chosen by aria-checked, never pressed": 1,
-        "they hand-write no Material glyph; each is a UiIcon sized by the site": 1,
-        "they hand-write no select, checkbox or range": 1
-      },
-      "origin": "upstream-sync-11",
-      "since": "2026-11-21"
-    },
-    "src/ui/kit/entityCardControls.test.mjs": {
-      "names": {
-        "the entity card hand-writes no Material glyph; each is a UiIcon": 1,
-        "the entity card hand-writes no button; each is a UiButton": 1,
-        "the only inline SVG glyph is the Ask GEV chat bubble": 1,
-        "the preview switch and Follow are pressed toggles with their classes": 1
       },
       "origin": "upstream-sync-11",
       "since": "2026-11-21"
@@ -44083,67 +41424,6 @@
       "origin": "upstream-sync-11",
       "since": "2026-11-21"
     },
-    "src/ui/kit/layerFinderControls.test.mjs": {
-      "names": {
-        "its pressed toggles leave aria-pressed to UiButton": 1,
-        "the Layer Finder hand-writes no Material glyph; each is a UiIcon": 1,
-        "the Layer Finder hand-writes no button; each is a UiButton": 1
-      },
-      "origin": "upstream-sync-11",
-      "since": "2026-11-21"
-    },
-    "src/ui/kit/missionsRadioControls.test.mjs": {
-      "names": {
-        "Play and Locate keep their own active class rather than pressed": 1,
-        "no tag hand-writes aria-pressed; the pressed toggles take :pressed": 1,
-        "their selects and ranges are the kit’s, apart from the tuner": 1,
-        "they hand-write no Material glyph; each is a UiIcon sized by its site": 1,
-        "they hand-write no button; each is a UiButton or UiCloseButton": 1
-      },
-      "origin": "upstream-sync-11",
-      "since": "2026-11-21"
-    },
-    "src/ui/kit/omnibarControls.test.mjs": {
-      "names": {
-        "the Omnibar hand-writes no Material glyph; each is a UiIcon": 1,
-        "the Omnibar hand-writes no button; each is a UiButton": 1,
-        "the only inline SVG glyphs are the mic and the chat row bubble": 1
-      },
-      "origin": "upstream-sync-11",
-      "since": "2026-11-21"
-    },
-    "src/ui/kit/smallSurfacesControls.test.mjs": {
-      "names": {
-        "buttons whose owner patches synchronously redraw their contents with it": 1,
-        "the Omnibar guide draws its extra rings in its template": 1,
-        "the layer disclosure builds no control": 1,
-        "the only inline SVG glyphs are the locale picker’s and a News category’s": 1,
-        "the small surfaces hand-write no Material glyph; each is a UiIcon": 1,
-        "the small surfaces hand-write no button; each is a kit button": 1
-      },
-      "origin": "upstream-sync-11",
-      "since": "2026-11-21"
-    },
-    "src/ui/kit/storiesControls.test.mjs": {
-      "names": {
-        "Explore's filter options are UiCheckboxes in their own label": 1,
-        "the Stories views hand-write no button; each is a UiButton": 1,
-        "the glyphs stay inline SVG; no view hand-writes a Material span": 1,
-        "the pressed toggles take the kit pressed state": 1
-      },
-      "origin": "upstream-sync-11",
-      "since": "2026-11-21"
-    },
-    "src/ui/kit/streetLevelPhotoControls.test.mjs": {
-      "names": {
-        "the photo viewer hand-writes no Material glyph": 1,
-        "the photo viewer hand-writes no button; ‹ and › are kit buttons": 1,
-        "the photo viewer is drawn by its view, and its layer needs no Vue": 1,
-        "the step buttons are not pressed toggles": 1
-      },
-      "origin": "upstream-sync-11",
-      "since": "2026-11-21"
-    },
     "src/ui/kit/viewControls.test.mjs": {
       "names": {
         "every Material Symbols glyph in the views is a UiIcon": 1,
@@ -44159,24 +41439,6 @@
         "the scans find each hand-written button, glyph, checkbox and range": 1,
         "the scans find each hand-written control": 1,
         "the views are read: the scan reaches the views and skips the kit": 1
-      },
-      "origin": "upstream-sync-11",
-      "since": "2026-11-21"
-    },
-    "src/ui/kit/visualControls.test.mjs": {
-      "names": {
-        "the Visual panel hand-writes no Material glyph; each is a UiIcon": 1,
-        "the Visual panel hand-writes no button; each is a UiButton": 1,
-        "the toggles keep their text glyphs as plain spans": 1
-      },
-      "origin": "upstream-sync-11",
-      "since": "2026-11-21"
-    },
-    "src/ui/kit/welcomeControls.test.mjs": {
-      "names": {
-        "the only inline SVGs are Keyhole mode preview drawings": 1,
-        "the welcome card hand-writes no Material glyph; each is a UiIcon": 1,
-        "the welcome card hand-writes no button; each is a UiButton": 1
       },
       "origin": "upstream-sync-11",
       "since": "2026-11-21"
@@ -46006,16 +43268,6 @@
       "origin": "upstream-sync-11",
       "since": "2026-11-21"
     },
-    "src/unitTestRunner.test.mjs": {
-      "names": {
-        "allocation runtime calibration covers both supported Node majors": 1,
-        "npm test calibrates both supported engines while retaining off-range warnings": 1,
-        "the runner discovers every test file in the repository": 1,
-        "unit runner serializes only GC-bracketed allocation microbenchmarks": 1
-      },
-      "origin": "pre-spec",
-      "since": "2026-09-15"
-    },
     "src/view/index.test.mjs": {
       "names": {
         "KartaView photos travel in a link and light KartaView alone, on any map": 1,
@@ -47817,13 +45069,6 @@
       },
       "origin": "pre-spec",
       "since": "2026-09-15"
-    },
-    "voice_fly_beyond_500.test.mjs": {
-      "names": {
-        "fly_to_location reaches an air-quality station beyond the first 500 records": 1
-      },
-      "origin": "upstream-sync-14",
-      "since": "2026-12-01"
     }
   }
 }
