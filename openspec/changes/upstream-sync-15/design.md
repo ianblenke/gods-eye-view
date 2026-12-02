@@ -32,6 +32,14 @@ The fork image has its own base, its own environment and the entry `npm run dev`
 
 The scenario `wind-019` no longer says that the model gives a color. The scenario `recent-imagery-009` no longer says radians.
 
+### D6: One backfill test keeps the coverage
+
+Upstream changed `weather/display.test.mjs`. The test no longer makes a fake globe port with no options. So the default settle function of `fakeGlobePort.mjs` has no coverage, and the ledger lost it. The change adds one fork test for that default.
+
+The code change below makes the test fail: the default settle function returns false. Then the test of `fake-globe-port-001` fails.
+
+Purpose at archive time of `fake-globe-port`: Give tests a fake globe port. With no settle function, it reports each kind as settled.
+
 ## Risks
 
 An upstream change to a shape that a fork layer reads can break the layer while the tests pass. After the merge, a read-only search agent searches the tree for such faults.

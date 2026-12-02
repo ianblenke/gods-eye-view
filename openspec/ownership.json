@@ -173,6 +173,7 @@
     "src/ui/styles/osh-panel.css",
     "src/testSupport/sceneViewer.mjs",
     "src/director/document.forkBackfill.test.mjs",
+    "src/testSupport/fakeGlobePort.forkBackfill.test.mjs",
     "src/layers/ghostMaps/records.forkBackfill.test.mjs",
     "src/layers/perimeters/cards.forkBackfill.test.mjs",
     "src/ui/contextActions.forkBackfill.test.mjs",

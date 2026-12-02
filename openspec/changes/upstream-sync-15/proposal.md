@@ -16,13 +16,14 @@ Upstream has more commits after that point. A large feature starts there, so a l
 - Keep the Dockerfile of the fork, with its own entry point.
 - Change the fork code and tests that used a module that upstream moved or removed. For example `tapAddress.js` moved to `server/providers`, and `data/manager.js` is now `testSupport/dataLayerManager.mjs`.
 - Move the fork test of the fire perimeter proxy to `firePerimeters.forkBackfill.test.mjs`, because upstream now owns the name `firePerimeters.test.mjs`.
+- Add the backfill scenario `fake-globe-port-001`. Upstream changed a weather test, and no other test then ran the default answer of the fake globe port.
 - Run the adopt command for each upstream file that the merge brings and that has a coverage gap.
 
 ## Capabilities
 
 ### New Capabilities
 
-None.
+- `fake-globe-port`: the settled answer of the fake globe port of the tests. It is a backfill.
 
 ### Modified Capabilities
 
@@ -32,6 +33,8 @@ None.
 ## Impact
 
 Rule 23: the change moves the fork test `server/providers/firePerimeters.test.mjs` to `server/providers/firePerimeters.forkBackfill.test.mjs`. It changes the path in `openspec/ownership.json`.
+
+Rule 23: the change adds the test file `src/testSupport/fakeGlobePort.forkBackfill.test.mjs` that the fork writes. It adds the file to `openspec/ownership.json`.
 
 Rule 25: upstream removed the functions `windColor` and `boxFromRectangle`. The change writes the scenarios `wind-019` and `recent-imagery-009` again. It retires no scenario.
 
