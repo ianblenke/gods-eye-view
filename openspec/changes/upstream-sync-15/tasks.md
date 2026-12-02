@@ -10,7 +10,8 @@
 - [x] 1.8 Keep the tests of these scenarios of `wind`: wind-018.
 - [x] 1.9 Write the test of recent-imagery-009.
 - [x] 1.10 Write the test of fake-globe-port-001.
-- [x] 1.11 Search the merged tree for faults in the behavior of the fork that no test finds.
+- [x] 1.11 Make the test `localAdsb/proxyRetry.test.mjs` wait for the result of each step.
+- [x] 1.12 Search the merged tree for faults in the behavior of the fork that no test finds.
 
 ## 2. Host evidence
 
@@ -23,9 +24,9 @@
 
 - [x] 3.1 Check the second parent of the merge commit against the upstream remote.
 - [x] 3.2 Run the adopt command for each upstream file with a coverage gap.
-- [x] 3.3 Run `make ratchet CHANGE=upstream-sync-15`.
-- [x] 3.4 Run the two review agents in each round.
-- [x] 3.5 Write review.md.
+- [ ] 3.3 Run `make ratchet CHANGE=upstream-sync-15`.
+- [ ] 3.4 Run the two review agents in each round.
+- [ ] 3.5 Write review.md.
 - [ ] 3.6 Run `make gates CHANGE=upstream-sync-15` on the final tree.
 - [ ] 3.7 Open the pull request.
 - [ ] 3.8 Merge the pull request only when the owner says so.

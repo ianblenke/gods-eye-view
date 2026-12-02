@@ -47,6 +47,12 @@ The first review round asked for exact values in two tests. Each code change bel
 - The function `advectParticle` uses the length of one degree of longitude at the equator: the test of `wind-019` fails.
 - The function `boxFromDegrees` reads the north edge for the south edge: the test of `recent-imagery-009` fails.
 
+### D8: One correction after the first CI run
+
+CI of the pull request failed with two cases of the upstream test `localAdsb/proxyRetry.test.mjs`. The runs on the development machine passed, also under a heavy load. The test waited six turns of the event loop after each request. The proxy reads and writes a cache file, so a slow machine can need more turns.
+
+The test now waits until the call count or the result shows the step, with a limit of two seconds. No code change makes this test fail, so D8 has no evidence of the fault.
+
 ## Risks
 
 An upstream change to a shape that a fork layer reads can break the layer while the tests pass. After the merge, a search agent that can only read searches the tree for such faults.

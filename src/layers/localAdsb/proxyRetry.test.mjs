@@ -8,9 +8,11 @@ import { createLocalAdsbEnrichment } from './enrichment.js';
 import { adsbdbProxy } from '../../../server/providers/aircraft/enrichment.js';
 import { createFlightSource } from '../../sources/live/standalone.js';
 
-const settle = async () => {
-  for (let i = 0; i < 6; i += 1)
-    await new Promise((resolve) => setImmediate(resolve));
+// A slow machine needs more than a fixed count of turns: the proxy reads and
+// writes its cache file, so each step waits for real input and output.
+const settle = async (done) => {
+  for (let i = 0; i < 400 && !done(); i += 1)
+    await new Promise((resolve) => setTimeout(resolve, 5));
 };
 
 for (const failure of ['503', '429', 'timeout']) {
@@ -82,13 +84,13 @@ for (const failure of ['503', '429', 'timeout']) {
     t.after(() => enrichment.destroy());
 
     enrichment.request({ icao: 'abc9f1' });
-    await settle();
+    await settle(() => upstreamCalls === 1);
     assert.equal(upstreamCalls, 1);
 
     healthy = true;
     clock.now += ENRICH_RETRY_COOLDOWN_MS + 1;
     enrichment.request({ icao: 'abc9f1' });
-    await settle();
+    await settle(() => enrichment.get('abc9f1')?.typeCode === 'B407');
     assert.equal(
       upstreamCalls,
       2,

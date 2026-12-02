@@ -17,6 +17,7 @@ Upstream has more commits after that point. A large feature starts there, so a l
 - Change the fork code and tests that used a module that upstream moved or removed. For example `tapAddress.js` moved to `server/providers`, and `data/manager.js` is now `testSupport/dataLayerManager.mjs`.
 - Move the fork test of the fire perimeter proxy to `firePerimeters.forkBackfill.test.mjs`, because upstream now owns the name `firePerimeters.test.mjs`.
 - Add the backfill scenario `fake-globe-port-001`. Upstream changed a weather test, and no other test then ran the default answer of the fake globe port.
+- Make the upstream test `localAdsb/proxyRetry.test.mjs` wait for the result of each step, because it failed in CI.
 - Run the adopt command for each upstream file that the merge brings and that has a coverage gap.
 
 ## Capabilities
@@ -47,4 +48,5 @@ The change adds no route and no QA script of the fork.
 - Known limit `leak-record`: the fork tests of upstream code that upstream removed are gone. The record `openspec/trace/upstream-test-findings.json` keeps their entries.
 - Known limit `vue-timer`: the fix of the Vue timer in `installVueDom` has no scenario and no direct test. Its proof is that no test leaves the timer.
 - Known limit `wind-speed`: the second test with the tag `wind-019` checks `windSpeed`, which no line of the scenario names.
+- Known limit `ci-timing`: the upstream test `localAdsb/proxyRetry.test.mjs` failed in CI for two of its three cases, and no run on the development machine showed it. The test now waits for the result of each step, not for a fixed count of turns. The cause of the CI failure has no proof.
 - Known limit `later-upstream`: upstream has more commits after `6d4230ff0`. Later syncs merge them.
