@@ -48,5 +48,5 @@ The change adds no route and no QA script of the fork.
 - Known limit `leak-record`: the fork tests of upstream code that upstream removed are gone. The record `openspec/trace/upstream-test-findings.json` keeps their entries.
 - Known limit `vue-timer`: the fix of the Vue timer in `installVueDom` has no scenario and no direct test. Its proof is that no test leaves the timer.
 - Known limit `wind-speed`: the second test with the tag `wind-019` checks `windSpeed`, which no line of the scenario names.
-- Known limit `ci-timing`: the upstream test `localAdsb/proxyRetry.test.mjs` failed in CI for two of its three cases, and no run on the development machine showed the failure. The test now waits for the answer and the result of each request, not for a fixed count of turns. The cause of the CI failure has no proof.
+- Known limit `ci-timing`: the upstream test `localAdsb/proxyRetry.test.mjs` failed in CI for two of its three cases. No run on the development machine showed the failure. The test now waits for the answer and the result of each request, not for a fixed count of turns. The cause of the CI failure has no proof.
 - Known limit `later-upstream`: upstream has more commits after `6d4230ff0`. Later syncs merge them.
