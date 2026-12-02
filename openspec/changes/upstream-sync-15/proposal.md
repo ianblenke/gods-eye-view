@@ -11,7 +11,7 @@ Upstream has more commits after that point. A large feature starts there, so a l
 
 - Merge the upstream commit `6d4230ff0` into the fork in one merge commit.
 - Resolve the 24 conflicts of the merge by hand.
-- Use the real layers for cyclones, GNSS integrity, news and OSM places in the application catalog. Keep the application wrappers of the fork layers.
+- Use the layers of upstream for cyclones, GNSS integrity, news and OSM places in the application catalog. Keep the application wrappers of the fork layers.
 - Move the Vue timer fix into `installVueDom`, so the one registration function keeps it.
 - Keep the Dockerfile of the fork, with its own entry point.
 - Change the fork code and tests that used a module that upstream moved or removed. For example `tapAddress.js` moved to `server/providers`, and `data/manager.js` is now `testSupport/dataLayerManager.mjs`.
@@ -45,4 +45,6 @@ The change adds no route and no QA script of the fork.
 ## Known limits and later changes
 
 - Known limit `leak-record`: the fork tests of upstream code that upstream removed are gone. The record `openspec/trace/upstream-test-findings.json` keeps their entries.
+- Known limit `vue-timer`: the fix of the Vue timer in `installVueDom` has no scenario and no direct test. Its proof is that no test leaves the timer.
+- Known limit `wind-speed`: the second test with the tag `wind-019` checks `windSpeed`, which no line of the scenario names.
 - Known limit `later-upstream`: upstream has more commits after `6d4230ff0`. Later syncs merge them.

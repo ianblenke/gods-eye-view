@@ -10,7 +10,7 @@
 - [x] 1.8 Keep the tests of these scenarios of `wind`: wind-018.
 - [x] 1.9 Write the test of recent-imagery-009.
 - [x] 1.10 Write the test of fake-globe-port-001.
-- [x] 1.11 Search the merged tree for breaks of fork behaviour that no test finds.
+- [x] 1.11 Search the merged tree for faults in the behavior of the fork that no test finds.
 
 ## 2. Host evidence
 

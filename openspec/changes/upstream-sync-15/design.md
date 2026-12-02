@@ -14,7 +14,7 @@ When upstream moved a file, the fork takes the new name. The fork edits stay in 
 
 ### D3: Keep the fork Dockerfile
 
-The fork image has its own base, its own environment and the entry `npm run dev`. The upstream Dockerfile has a different entry point. So the two upstream tests about that entry point stay out of the fork.
+The fork image has its own base, its own environment and the entry point `npm run dev`. The upstream Dockerfile has a different entry point. So the two upstream tests about that entry point stay out of the fork.
 
 ### D4: Tests that used removed code
 
@@ -36,10 +36,17 @@ The scenario `wind-019` no longer says that the model gives a color. The scenari
 
 Upstream changed `weather/display.test.mjs`. The test no longer makes a fake globe port with no options. So the default settle function of `fakeGlobePort.mjs` has no coverage, and the ledger lost it. The change adds one fork test for that default.
 
-The code change below makes the test fail: the default settle function returns false. Then the test of `fake-globe-port-001` fails.
+This code change makes the test fail: the default settle function returns false. Then the test of `fake-globe-port-001` fails.
 
 Purpose at archive time of `fake-globe-port`: Give tests a fake globe port. With no settle function, it reports each kind as settled.
 
+### D7: Two tests are stronger after the first review round
+
+The first review round asked for exact values in two tests. Each code change below makes a test fail:
+
+- The function `advectParticle` uses the length of one degree of longitude at the equator: the test of `wind-019` fails.
+- The function `boxFromDegrees` reads the north edge for the south edge: the test of `recent-imagery-009` fails.
+
 ## Risks
 
-An upstream change to a shape that a fork layer reads can break the layer while the tests pass. After the merge, a read-only search agent searches the tree for such faults.
+An upstream change to a shape that a fork layer reads can break the layer while the tests pass. After the merge, a search agent that reads only searches the tree for such faults.

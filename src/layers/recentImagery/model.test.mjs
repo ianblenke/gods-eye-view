@@ -197,7 +197,7 @@ test('[recent-imagery-008] boxFromPin builds a 10 km square within 2% at any lat
 
 test('[recent-imagery-009] rectangles convert from degrees and the share-link quantization round-trips', () => {
   const box = boxFromDegrees({ west: -90, south: 0, east: -45, north: 30 });
-  assert.ok(box.west === -90 && box.north === 30);
+  assert.deepEqual(box, { west: -90, south: 0, east: -45, north: 30 });
   assert.equal(boxFromDegrees(null), null);
   const ints = quantizeBox({
     west: -97.812345678,
