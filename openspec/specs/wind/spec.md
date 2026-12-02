@@ -31,9 +31,9 @@ Origin: backfill
 - **WHEN** a point is in a grid
 - **THEN** the model interpolates wind and wraps longitude
 
-#### Scenario: Move and color a particle `wind-019`
+#### Scenario: Move a particle `wind-019`
 - **WHEN** a particle has wind and a speed
-- **THEN** the model moves it within bounds and gives a color
+- **THEN** the model moves it within bounds
 
 ### Requirement: presentation behavior
 The presentation MUST format a saved wind readout and its unit controls.
