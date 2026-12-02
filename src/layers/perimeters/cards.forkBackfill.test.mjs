@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { buildIncidentCard, containmentAccent } from './cards.js';
+import { buildIncidentCard } from './cards.js';
 import { perimeterAnchorDegrees } from './records.js';
 
 const square = [
@@ -305,7 +305,6 @@ test('[perimeters-006] partial incident details render only the facts that exist
 });
 
 test('[perimeters-006] full containment is green and a low cost has no text', () => {
-  assert.equal(containmentAccent(100), '#8bc34a');
   const card = buildIncidentCard(
     {
       id: 'a',

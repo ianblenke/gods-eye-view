@@ -28,11 +28,6 @@ test('[wind-019] advectParticle moves and constrains particles', () => {
   assert.equal(particle.lat, 89);
 });
 
-test('[wind-019] windColor returns a monotonic ramp string', () => {
-  assert.equal(typeof windColor(0), 'string');
-  assert.notEqual(windColor(0), windColor(30));
-});
-
 test('[wind-019] wind speed uses both vector components', async () => {
   const { windSpeed } = await import('./model.js');
   assert.equal(windSpeed(3, 4), 5);

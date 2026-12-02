@@ -8,6 +8,10 @@ import {
   inciwebNodeId,
 } from './inciweb.js';
 
+// The first link is the newest page of the own name.
+const resolveInciwebNodeLink = (rows, incident) =>
+  findInciwebLinks(rows, incident)[0] ?? null;
+
 const firstLink = (rows, incident) =>
   findInciwebLinks(rows, incident)[0] ?? null;
 

@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { parseKmlCoordinates, readGhostMapsKml } from './kml.js';
+import { readGhostMapsKml } from './kml.js';
 
 function el(localName, children = [], value = '', attributes = {}) {
   const node = {
@@ -25,26 +25,40 @@ const read = (children, resolver) => readGhostMapsKml(doc(children), resolver);
 const ring = (name, value) =>
   el(name, [el('LinearRing', [text('coordinates', value)])]);
 
-for (const [name, value, expected] of [
-  ['finite longitude', 'NaN,1', []],
-  ['finite latitude', '1,NaN', []],
-  ['the north bound', '1,91', []],
-  ['the south bound', '1,-91', []],
-  ['the east bound', '181,1', []],
-  ['the west bound', '-181,1', []],
+// The coordinate parser is private to the reader, so each case reads one
+// placemark: a point shows its first valid tuple, a line shows all of them.
+const coordinates = (kind, value) => {
+  const geometry =
+    kind === 'point'
+      ? el('Point', [text('coordinates', value)])
+      : el('LineString', [text('coordinates', value)]);
+  const [feature] = read([mark([geometry])]).features;
+  if (!feature) return [];
+  const [shape] = feature.geometries;
+  return kind === 'point' ? [shape.position] : shape.positions;
+};
+
+for (const [name, kind, value, expected] of [
+  ['finite longitude', 'point', 'NaN,1', []],
+  ['finite latitude', 'point', '1,NaN', []],
+  ['the north bound', 'point', '1,91', []],
+  ['the south bound', 'point', '1,-91', []],
+  ['the east bound', 'point', '181,1', []],
+  ['the west bound', 'point', '-181,1', []],
   [
     'bounds',
+    'line',
     '-180,-90 180,90',
     [
       [-180, -90],
       [180, 90],
     ],
   ],
-  ['altitude', '12,34,99', [[12, 34]]],
-  ['absent text', undefined, []],
+  ['altitude', 'point', '12,34,99', [[12, 34]]],
+  ['absent text', 'point', undefined, []],
 ]) {
   test(`[ghostmaps-025] The coordinate parser checks ${name}`, () => {
-    assert.deepEqual(parseKmlCoordinates(value), expected);
+    assert.deepEqual(coordinates(kind, value), expected);
   });
 }
 

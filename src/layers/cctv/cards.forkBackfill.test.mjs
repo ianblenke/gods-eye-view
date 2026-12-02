@@ -39,6 +39,7 @@ function harness(t) {
     _cardFetchCount: 0,
     _cardFetchTimer: 0,
     _viewer: null,
+    _cctvOverlayHost: { clearSource() {}, setVisible() {} },
   };
   let ticks = 0;
   const cards = createCards({
@@ -48,6 +49,7 @@ function harness(t) {
     parts: {
       frames: { frameUrlFor: (camera, ms) => `/frame/${camera.id}/${ms}` },
       model: { cardFrameTick: () => (ticks += 1) },
+      hover: { clearHoverCard() {} },
     },
   });
   const slot = () => ({ frame: null, stamp: 0, failCount: 0, lastAttemptAt: 0 });
@@ -106,7 +108,7 @@ test('[cctv-card-frames-003] starts one loop, and detaches each open request whe
   assert.equal(h.ticks(), 1);
   h.fetch('a', h.slot());
   const [image] = h.images;
-  h.cards.stopCardFrameLoop();
+  h.cards.teardownAmbientCards();
   t.mock.timers.tick(1000);
   assert.equal(h.ticks(), 1);
   assert.equal(image.onload, null);

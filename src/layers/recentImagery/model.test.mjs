@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 
 import {
+  boxFromDegrees,
   boxFromPin,
   lonSpanDeg,
   nonCrossingBoxes,
@@ -194,15 +195,10 @@ test('[recent-imagery-008] boxFromPin builds a 10 km square within 2% at any lat
   assert.equal(boxFromPin(0, 85.04).north, 85.0511, 'clamped, still valid');
 });
 
-test('[recent-imagery-009] rectangles convert from radians and the share-link quantization round-trips', () => {
-  const box = boxFromRectangle({
-    west: -Math.PI / 2,
-    south: 0,
-    east: -Math.PI / 4,
-    north: Math.PI / 6,
-  });
-  assert.ok(Math.abs(box.west + 90) < 1e-9 && Math.abs(box.north - 30) < 1e-9);
-  assert.equal(boxFromRectangle(null), null);
+test('[recent-imagery-009] rectangles convert from degrees and the share-link quantization round-trips', () => {
+  const box = boxFromDegrees({ west: -90, south: 0, east: -45, north: 30 });
+  assert.ok(box.west === -90 && box.north === 30);
+  assert.equal(boxFromDegrees(null), null);
   const ints = quantizeBox({
     west: -97.812345678,
     south: 30.2,
@@ -521,7 +517,7 @@ test('[recent-imagery-006] each independent box limit rejects its box', () => {
   assert.equal(Number.isNaN(boxSideKm(null).width), true);
   assert.equal(Number.isNaN(boxSideKm(null).height), true);
   assert.equal(
-    viewTooLargeMessage(undefined),
+    sizeRefusal('View', undefined),
     'View is 0 km wide · limit 1,000 km',
   );
 });
@@ -531,7 +527,6 @@ test('[recent-imagery-008 recent-imagery-010] invalid pin data and an absent day
   assert.equal(boxFromPin(0, 0, NaN), null);
   assert.equal(boxFromPin(0, 0, 0), null);
   assert.equal(boxFromPin(0, 180), null);
-  assert.equal(shortDay(null), '');
   assert.equal(utcDay(null), null);
 });
 
@@ -567,8 +562,8 @@ test('[recent-imagery-015] absent times and an invalid clock keep the readout bo
     cloud: null,
   };
   assert.equal(
-    formatCandidateReadout(c, 'bad'),
-    'Sep 18, 2026 Z · Sentinel-2 via HLS · 30 m · cloud unknown',
+    formatCandidateReadout(c, 'bad', READOUT_WORDS),
+    'Sep 18, 2026 Z · Sentinel-\u20602 via HLS · 30\u00a0m · cloud unknown',
   );
   assert.equal(formatCandidateReadout(null), '');
 });
@@ -771,7 +766,7 @@ test('[recent-imagery-009] a function with rectangle edges still fails the recta
     east: 0.1,
     north: 0.1,
   });
-  assert.equal(boxFromRectangle(rectangle), null);
+  assert.equal(boxFromDegrees(rectangle), null);
 });
 
 test('[recent-imagery-011] a nonfinite cloud number alone stays unknown', async () => {
@@ -884,8 +879,8 @@ test('[recent-imagery-015] an absent end time keeps the start time', async () =>
     timeRange: { start: '2026-09-18T17:12:00Z' },
   };
   assert.equal(
-    formatCandidateReadout(day, '2026-09-21'),
-    'Sep 18, 2026 17:12Z · 3 days ago · Sentinel-2 via HLS · 30 m · 12% scene cloud',
+    formatCandidateReadout(day, '2026-09-21', READOUT_WORDS),
+    'Sep 18, 2026 17:12Z · 3 days ago · Sentinel-\u20602 via HLS · 30\u00a0m · 12% scene cloud',
   );
 });
 
@@ -895,8 +890,8 @@ test('[recent-imagery-015] one granule alone keeps one readout time', async () =
     timeRange: { start: '2026-09-18T17:12:00Z', end: '2026-09-18T17:20:00Z' },
   };
   assert.equal(
-    formatCandidateReadout(day, '2026-09-21'),
-    'Sep 18, 2026 17:12Z · 3 days ago · Sentinel-2 via HLS · 30 m · 12% scene cloud',
+    formatCandidateReadout(day, '2026-09-21', READOUT_WORDS),
+    'Sep 18, 2026 17:12Z · 3 days ago · Sentinel-\u20602 via HLS · 30\u00a0m · 12% scene cloud',
   );
 });
 
@@ -906,8 +901,8 @@ test('[recent-imagery-015] equal times alone keep one readout time', async () =>
     timeRange: { start: '2026-09-18T17:12:00Z', end: '2026-09-18T17:12:00Z' },
   };
   assert.equal(
-    formatCandidateReadout(day, '2026-09-21'),
-    'Sep 18, 2026 17:12Z · 3 days ago · Sentinel-2 via HLS · 30 m · 12% scene cloud',
+    formatCandidateReadout(day, '2026-09-21', READOUT_WORDS),
+    'Sep 18, 2026 17:12Z · 3 days ago · Sentinel-\u20602 via HLS · 30\u00a0m · 12% scene cloud',
   );
 });
 

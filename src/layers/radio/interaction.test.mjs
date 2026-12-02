@@ -133,7 +133,7 @@ function installedInteractionPolls(t) {
     _viewer: viewer,
     _enabled: true,
   };
-  const { installInteraction, removeInteraction } = createInteraction({
+  const { syncRadioLifecyclePresentation, removeInteraction } = createInteraction({
     state,
     services: {
       picking: {
@@ -148,20 +148,24 @@ function installedInteractionPolls(t) {
       rendering: {
         radioStationIdFromPick: () => 'kexp',
         updateRenderVisibility: (options) => visibility.push(options),
+        setStationsShown() {},
+        updateSelectionEntity() {},
+        scheduleRadioOverlayPublish() {},
       },
+      playback: { clearPlayFallback() {} },
       selection: {
         selectRadioStation: (...call) => selected.push(call),
       },
     },
   });
-  installInteraction();
+  syncRadioLifecyclePresentation();
   driver.click();
   assert.deepEqual(selected, [['kexp', { autoplay: true, origin: 'user' }]]);
   t.mock.timers.tick(250);
-  assert.deepEqual(visibility, [{ force: false }]);
+  assert.deepEqual(visibility, [undefined, { force: false }]);
   removeInteraction();
   t.mock.timers.tick(500);
-  assert.equal(visibility.length, 1);
+  assert.equal(visibility.length, 2);
 }
 
 function selectionRedrawsAfterDelay(t) {

@@ -1,4 +1,4 @@
-import { parseTapAddress, tapUrl } from '../../src/data/tapAddress.js';
+import { parseTapAddress } from './tapAddress.js';
 import { coalesceProxyRequest, readResponseTextCapped } from './common/http.js';
 
 /**
@@ -194,7 +194,7 @@ export function reticulumProxy({
     const controller = new AbortController();
     const timer = setTimer(() => controller.abort(), TIMEOUT_MS);
     try {
-      const response = await fetchImpl(tapUrl(address, '/interfaces.json'), {
+      const response = await fetchImpl(`${address.origin}/interfaces.json`, {
         signal: controller.signal,
         redirect: 'error',
       });

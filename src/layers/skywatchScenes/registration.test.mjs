@@ -8,7 +8,7 @@ import { createApplicationSkywatchScenes } from '../../app/layers/skywatchScenes
 import { createSurfaceServices } from '../../app/surfaceServices.js';
 import { CATALOG_SOURCE_CONTRACTS } from '../../app/sourceComposition.js';
 import { DATA_CREDITS } from '../../data/dataCredits.js';
-import { DataLayerManager } from '../../data/manager.js';
+import { DataLayerManager } from '../../testSupport/dataLayerManager.mjs';
 import {
   LAYER_STATE_REGISTRY,
   decodeLayerStateParams,
