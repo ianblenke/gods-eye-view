@@ -1,18 +1,23 @@
-Verdict: FAIL
+Verdict: PASS
 
-Commit read: `50f738549`, tree `/home/ianblenke/docker/gev-work/upstream-sync-15`, round 3, scope diff since `3bc15657c`. I ran no code. I read `round3.diff`, the test `src/layers/localAdsb/proxyRetry.test.mjs` and `src/layers/flights/enrichmentQueue.js`. I did not read the gate log. Test names are unchanged, so they have no new fault.
+I read tree `/home/ianblenke/docker/gev-work/upstream-sync-15` at commit `b66db51d7`, round 4, scope diff `50f738549`. I ran no code. I read `round4.diff` and the full `src/layers/localAdsb/proxyRetry.test.mjs`. I did not read the gate log or `enrichmentQueue.js`. I take the lead's mutation run as given.
 
-Check that the wait cannot hide the fault. The wait cannot hide it. The second `settle` waits for `typeCode === 'B407'`. If the queue never asks again, `upstreamCalls` stays 1 and the wait runs out after 400 polls of 5 ms. Then `assert.equal(upstreamCalls, 2)` fails. A wait that ends by timeout does not pass the test.
+Round 3 findings against the files:
+- [x] FINDING minor F1 (was major): closed. The test counts `answered` in `proxyFetch`, so the first wait ends only after the proxy gives the first answer. Then `turns()` waits six turns of `setImmediate`. Each turn drains the microtasks, so the queue's `.then` handlers (`seen.delete`, `retryAfter.set`) run before the clock moves at line 101. I found no race. The second wait still uses `typeCode === 'B407'`, so a missing second call ends in a timeout and the assertions then fail.
+- [x] FINDING minor F2 (was minor): closed. D8 now names the mutation, "the queue does not remove the key from `seen`". It states that the test then finds one call, not two. It keeps the statement that this does not prove the cause of the CI failure. Your brief says the lead ran this mutation and all three cases failed.
+- [x] FINDING minor F3: closed. The STE round 3 report found no other reference to 1.11 or 1.12 outside `review/`. I found no new reference in the diff.
+- [x] FINDING major S1 (STE): closed. The D8 text no longer says "No code change makes this test fail". It now agrees with the mutation and with the `ci-timing` known limit, which still says the cause has no proof.
+- [x] FINDING minor S2: closed. This is the same fix as F1.
+- [x] FINDING minor S3: closed. D8 now says "also when the machine had a heavy load", and "step" and "shows the step" are gone. The new text says the test "waits until the result has the expected value".
+- [x] FINDING minor S4: closed. `proposal.md` now says "No run on the development machine showed the failure."
+- [x] FINDING minor S5: closed. `proposal.md` now says "because the test failed in CI."
 
-- [ ] FINDING major S1 `openspec/changes/archive/2026-12-02-upstream-sync-15/design.md:54` (the D8 text) "No code change makes this test fail, so D8 has no evidence of the fault." This disagrees with the code. A mutation exists. In `src/layers/flights/enrichmentQueue.js:94`, remove the line `seen.delete(job.key);`. After a temporary failure the key stays in `seen`, so `held(key)` returns true after the cool-down. The second request does nothing, `upstreamCalls` stays 1, and the assertion 'the queue should ask again after the cool-down' fails. A second mutation also fails the test: change `retryAfter.set(job.key, now() + ENRICH_RETRY_COOLDOWN_MS)` to a value that is never reached. Write: "This code change makes the test fail: the queue does not remove the key from `seen` after a temporary failure. The test then finds one call, not two. This change proves that the test finds the fault. It does not prove the cause of the CI failure." Correct the known limit `ci-timing` in `proposal.md` if it implies that the test has no proof.
-- [ ] FINDING minor S2 `src/layers/localAdsb/proxyRetry.test.mjs:87` `await settle(() => upstreamCalls === 1);`. The first wait ends when `fetch` is called. It does not end when the queue has recorded the failure. In the lines after the call, the proxy answers, the queue runs the error handler, `seen.delete` runs and `retryAfter.set` runs. If the second `enrichment.request` runs before these steps end, `held(key)` is true and the test fails with one call. This is the same kind of flake that D8 tries to remove. The risk is small, because the poll waits at least 5 ms before it looks. Wait for the end of the first answer. Count the responses in `proxyFetch`, and wait until the count is 1. This is a test fault and not a prose fault, so it is minor. The reviewer cannot run it.
-- [ ] FINDING minor S3 `openspec/changes/archive/2026-12-02-upstream-sync-15/design.md:52-54` (D8). Check 1 and check 2. "also under a heavy load" is a loose phrase. "shows the step" has two readings, and the word "step" has no definition. "so D8 has no evidence of the fault" does not say which fault. Write: "The runs on the development machine passed, also when the machine had a heavy load." and "The test now waits until the call count or the result has the expected value, with a limit of two seconds."
-- [ ] FINDING minor S4 `openspec/changes/archive/2026-12-02-upstream-sync-15/proposal.md:51` (known limit `ci-timing`) "and no run on the development machine showed it". Articles and nouns. "it" can refer to the test or to the failure. Write: "and no run on the development machine showed the failure."
-- [ ] FINDING minor S5 `openspec/changes/archive/2026-12-02-upstream-sync-15/proposal.md:20` "because it failed in CI". "it" can refer to the test or to the change. Write: "because the test failed in CI."
+Faults that a correction adds: none found.
+- The new D8 text is one idea per sentence and uses the active voice. "Then the queue has recorded the failure before the clock moves" has no ambiguity.
+- The new `ci-timing` text agrees with D8 and with the test.
+- The new test code adds no `-ing` word, and the test names are unchanged.
+- The code comment at line 95 is accurate.
 
-Other checks:
-- Task 1.11 starts with a verb in the imperative and gives one instruction.
-- The renumbering of the search task to 1.12 has no other reference in the live change text. A search for "1.11" and "1.12" outside `review/` finds only `tasks.md`.
-- The D7 title and the "can only read" correction from round 2 are right.
+Findings: none.
 
-Not checked: the claim that the CI cause is the cache file. I did not read `server/providers/aircraft/enrichment.js`.
+Not checked: I did not re-read the `seen` logic in `enrichmentQueue.js`. I did not check whether more than six turns could ever be needed for the `.then` chain. I judge six enough, because the chain has no I/O after the answer.

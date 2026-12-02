@@ -1,24 +1,30 @@
-Verdict: FAIL
+Verdict: PASS
 
-Commit read: `50f738549`, tree `/home/ianblenke/docker/gev-work/upstream-sync-15`, round 3, scope diff since `3bc15657c`. I ran no code. I read `round3.diff`, `proxyRetry.test.mjs`, `enrichment.js` and `enrichmentQueue.js`. I did not read the gate log. The brief names `REVIEW-MISSING` as the expected error.
+Commit read: `b66db51d7`, tree `/home/ianblenke/docker/gev-work/upstream-sync-15`, round 4, scope diff since `50f738549`. I ran no code. I read `round4.diff`, the full test `src/layers/localAdsb/proxyRetry.test.mjs`, and the `ERROR` lines of `gates-docs.round4.log`. I did not read `enrichmentQueue.js` again. I rely on the lead's mutation run for the claim about `seen.delete`.
 
-- [ ] FINDING major F1 `src/layers/localAdsb/proxyRetry.test.mjs:87` The first wait is weaker than the old wait, so the CI failure can stay. This reading has no run behind it.
-  - `settle(() => upstreamCalls === 1)` is true as soon as the mock `fetch` is called. On a fast machine the loop then runs no turn at all. The old code waited six turns.
-  - At that moment the queue has not recorded the failure. `enrichmentQueue.js:92-95` runs only after the rejection or the 503/429 answer passes through the proxy's cache read and write. Only then does it run `seen.delete(key)` and `retryAfter.set(key, now() + COOLDOWN)`.
-  - The test then sets `healthy = true` and `clock.now += COOLDOWN + 1`, and calls `request` again. Two outcomes are possible:
-    - The key is still in `seen`. `held()` returns true at `enrichmentQueue.js:48`, the second request is dropped, and `upstreamCalls` stays 1.
-    - The failure lands after the clock step. Then `retryAfter` is the advanced time plus the cool-down, and the second request is held.
-  - Either way the wait runs to its limit of two seconds and the assertion `upstreamCalls === 2` fails, with no fault in the code.
-  - The condition does not show that the first step finished, so the correction can make the test less stable. Wait for the first failure to reach the queue before the clock step. For example, count the responses that `proxyFetch` resolves and wait for that count to be 1. Then wait a few turns for the queue's `.then` handlers. Or wait until `enrichment` has no job in flight. Write the wait so that it shows the finished first step.
+Gate output: the only error is `REVIEW-MISSING` for `review.md`, which the brief expects.
 
-- [ ] FINDING minor F2 `openspec/changes/archive/2026-12-02-upstream-sync-15/design.md:52` D8 says "No code change makes this test fail". This is false, because the test can fail on a real fault.
-  - Mutation: in `enrichmentQueue.js` `held()`, replace `if (now() < until) return true;` with `return true;`. The queue then never asks again after the cool-down. `upstreamCalls` stays 2 at most 1, the wait times out, and both assertions fail.
-  - A second mutation is to remove `seen.delete(job.key)` at line 94.
-  - Replace the sentence with this mutation, following the pattern of D6 and D7. Keep the statement that the cause of the CI failure has no proof.
-  - The wait does not hide this fault. Each wait has a limit, and the assertions come after it. A timeout does not pass the test.
+Round 3 findings against the files:
+- F1 (major, first wait too weak): closed.
+  - `settle(() => answered === 1)` now waits until `proxyFetch` has received the proxy's answer. `turns()` then runs six `setImmediate` turns, so the queue's handlers run before the clock moves.
+  - Test lines 96-98 order the steps as answer, turns, then the `upstreamCalls === 1` assertion.
+  - `answered` rises after the `await` of the response and before `return response`, so the count cannot rise early.
+- S1 (major, D8 says no mutation exists): closed.
+  - D8 now names the mutation: the queue does not remove the key from `seen` after a temporary failure, so the test finds one call, not two.
+  - D8 also says this does not prove the cause of the CI failure.
+  - The lead's run, as the brief reports it: all three cases fail with the mutation and pass without it.
+- F2 and S3 (D8 mutation text and wording): closed. The D8 text now says "also when the machine had a heavy load".
+- S2 (minor, same as F1): closed.
+- S4 and S5 (minor, "it" has two readings): closed. `proposal.md` now says "because the test failed in CI" and "showed the failure".
+- F3 (minor, task 1.11 renumber): the STE report from round 3 found no other reference to "1.11" or "1.12" outside `review/`. I did not search again, because `tasks.md` is not in this diff.
 
-- [ ] FINDING minor F3 `openspec/changes/archive/2026-12-02-upstream-sync-15/tasks.md:13` The change renumbers the old task 1.11 as 1.12 and inserts a new 1.11. Check that no trace file, review file or other document refers to "1.11" with the old meaning. I did not search for such references.
+Faults that a correction adds: none found.
+- The new test code has no race.
+  - `answered` rises on the same path in all three cases. The `timeout` case also goes through the proxy handler's `res.end`, so `answered` still reaches 1.
+  - If the answer never comes, `settle` stops after 2 s. Then `turns()` runs and `assert.equal(upstreamCalls, 1)` or a later assertion fails. A timeout does not pass the test.
+  - The second `settle` and the two final assertions are unchanged. They still fail if the queue does not ask again.
+- The `ci-timing` known limit is accurate. It states that the cause has no proof.
 
-Round 2 findings S7 and S8 are closed by the diff: the D7 title and "can only read" are corrected. The `ci-timing` known limit and the proposal list line add no new STE fault that I found. The `ci-timing` text is accurate about the CI failure and the missing proof of its cause.
-
-Not checked: whether the second wait, on `typeCode === 'B407'`, is sufficient. It looks correct, because the result is the last visible effect.
+Not checked:
+- I did not run the mutation myself.
+- I did not re-check the ledger or trace files, because the diff does not touch them.
