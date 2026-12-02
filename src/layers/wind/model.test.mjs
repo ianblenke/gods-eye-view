@@ -25,6 +25,7 @@ test('[wind-019] advectParticle moves and constrains particles', () => {
   const particle = { lon: 179, lat: 88 };
   advectParticle(particle, { u: 10, v: 100 }, 3600);
   assert.ok(particle.lon < 0);
+  assert.ok(particle.lon >= -180);
   assert.equal(particle.lat, 89);
 });
 
