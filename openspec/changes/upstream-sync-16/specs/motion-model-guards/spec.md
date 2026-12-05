@@ -7,7 +7,7 @@ Origin: backfill
 #### Scenario: Make no forward fix without a basis `motion-model-guards-001`
 - **WHEN** the newest fix gives no basis, or the new time gives no basis, or the contact holds at its report
 - **THEN** the model gives no forward fix
-- **AND** the newest fix gives no basis without a position, a time, or a finite epoch from its epoch or its time
+- **AND** the newest fix gives a basis only when it has a position, a time and a finite epoch from its epoch or its time
 - **AND** the new time gives no basis when it is absent or not after the newest fix
 
 #### Scenario: Take the new kinematics, else the old ones `motion-model-guards-002`
