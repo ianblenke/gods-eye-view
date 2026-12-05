@@ -1,0 +1,29 @@
+## Context
+
+The shared ancestor with the fork is `6d4230ff0`, the last commit of the fifteenth sync. The merged commit is the first-parent commit `a5a748bd9` of upstream main.
+
+## Decisions
+
+### D1: Stop after the large upstream feature
+
+The merge stops at `a5a748bd9`, the merge of pull request 1967. The owner has the plan for this stop. The later upstream commits are many, and they include a release. A later sync merges them.
+
+### D2: Keep the two sides of each list conflict
+
+Four locale files had new keys on each side. The change keeps all of them. The file `same-as-english.json` has lists on each side. The change joins each list with a three-way rule: it keeps each addition of one side and each removal of one side.
+
+### D3: Take the upstream wait of the proxy retry test
+
+The fifteenth sync made the test `localAdsb/proxyRetry.test.mjs` wait for each result. Upstream then made its own correction of the same test. The change takes the upstream file, so the fork has no edit of it.
+
+### D4: Remove the old military panel from the overlay list
+
+Upstream removed the military awareness panel. So the change removes `#military-awareness-panel` from the list of `worldOverlayChrome.js`. The entry `#osh-panel` of the fork stays.
+
+### D5: Keep the fork header of one QA script
+
+The script `qa-camera-controls.mjs` keeps the QA header of the fork and takes the new first sentence of upstream.
+
+## Risks
+
+An upstream change to a shape that a fork layer reads can break the layer while the tests pass. After the merge, a search agent that can only read searched the tree for such faults. It found no confirmed fault at run time. It did not run a browser.

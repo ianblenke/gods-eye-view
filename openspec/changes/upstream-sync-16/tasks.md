@@ -1,0 +1,24 @@
+## 1. Merge and fork edits
+
+- [x] 1.1 Merge the upstream commit `a5a748bd9`.
+- [x] 1.2 Resolve the 8 conflicts of the merge.
+- [x] 1.3 Add `shippedLocales.js` to the fork boundary groups.
+- [x] 1.4 Search the merged tree for faults in the behavior of the fork that no test finds.
+
+## 2. Host evidence
+
+- [x] 2.1 Run each test file alone in the image.
+- [x] 2.2 Run `make precheck`.
+- [ ] 2.3 Run `make lint`.
+- [ ] 2.4 Run `openspec validate --specs`.
+
+## 3. Lead work in the image
+
+- [ ] 3.1 Check the second parent of the merge commit against the upstream remote.
+- [ ] 3.2 Run the adopt command for each upstream file with a coverage gap.
+- [ ] 3.3 Run `make ratchet CHANGE=upstream-sync-16`.
+- [ ] 3.4 Run the two review agents in each round.
+- [ ] 3.5 Write review.md.
+- [ ] 3.6 Run `make gates CHANGE=upstream-sync-16` on the final tree.
+- [ ] 3.7 Open the pull request.
+- [ ] 3.8 Merge the pull request only when the owner says so.
