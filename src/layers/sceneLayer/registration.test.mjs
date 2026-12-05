@@ -8,7 +8,7 @@ import { createApplicationSceneLayer } from '../../app/layers/sceneLayers.js';
 import { CATALOG_SOURCE_CONTRACTS } from '../../app/sourceComposition.js';
 import { createSurfaceServices } from '../../app/surfaceServices.js';
 import { DATA_CREDITS } from '../../data/dataCredits.js';
-import { DataLayerManager } from '../../data/manager.js';
+import { DataLayerManager } from '../../testSupport/dataLayerManager.mjs';
 import {
   LAYER_STATE_REGISTRY,
   decodeLayerStateParams,

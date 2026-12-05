@@ -1615,7 +1615,7 @@
     "src/tooling/bundleCredentials.test.mjs › [credential-boundary-002] a VITE_ value outside the AIS prefix never reaches the bundle"
   ],
   "credential-boundary-003": [
-    "src/googleServerKey.test.mjs › [credential-boundary-003] lists three public names and no server key in the browser define",
+    "src/tooling/googleServerKey.test.mjs › [credential-boundary-003] lists three public names and no server key in the browser define",
     "src/tooling/viteBuild.test.mjs › [credential-boundary-003] build helper does not discover environment values or construct local providers",
     "src/tooling/viteBuild.test.mjs › [credential-boundary-003] explicit build inputs preserve browser-only defines, plugin order and loopback protections"
   ],
@@ -3182,6 +3182,9 @@
   ],
   "director-111": [
     "src/scenes/director.test.mjs › [director-111] a run resumed inside a flight continues from the same moment of the path and the clock"
+  ],
+  "fake-globe-port-001": [
+    "src/testSupport/fakeGlobePort.forkBackfill.test.mjs › [fake-globe-port-001] a port with no settle function reports each kind as settled"
   ],
   "gap-ledger-001": [
     "src/tooling/spec/gates.test.mjs › [gap-ledger-001 gap-ledger-007 spec-trace-030] makes the first ledger, runs the ratchet command for a change and passes the check",
@@ -5873,57 +5876,57 @@
     "src/layers/perimeters/inciweb.test.mjs › [perimeters-009] the publication source fetches timestamps and honors cancellation"
   ],
   "perimeters-017": [
-    "server/providers/firePerimeters.test.mjs › [perimeters-017] a property can mark a page limit",
-    "server/providers/firePerimeters.test.mjs › [perimeters-017] a zero length page stops the feed request",
-    "server/providers/firePerimeters.test.mjs › [perimeters-017] the feed stops after five full pages",
-    "server/providers/firePerimeters.test.mjs › [perimeters-017] the proxy uses the host fetch by default"
+    "server/providers/firePerimeters.forkBackfill.test.mjs › [perimeters-017] a property can mark a page limit",
+    "server/providers/firePerimeters.forkBackfill.test.mjs › [perimeters-017] a zero length page stops the feed request",
+    "server/providers/firePerimeters.forkBackfill.test.mjs › [perimeters-017] the feed stops after five full pages",
+    "server/providers/firePerimeters.forkBackfill.test.mjs › [perimeters-017] the proxy uses the host fetch by default"
   ],
   "perimeters-018": [
-    "server/providers/firePerimeters.test.mjs › [perimeters-018] a valid index has an array response",
-    "server/providers/firePerimeters.test.mjs › [perimeters-018] the index rejects a bad list"
+    "server/providers/firePerimeters.forkBackfill.test.mjs › [perimeters-018] a valid index has an array response",
+    "server/providers/firePerimeters.forkBackfill.test.mjs › [perimeters-018] the index rejects a bad list"
   ],
   "perimeters-019": [
-    "server/providers/firePerimeters.test.mjs › [perimeters-019] a POST request gets a method error",
-    "server/providers/firePerimeters.test.mjs › [perimeters-019] a failed feed cancels its body",
-    "server/providers/firePerimeters.test.mjs › [perimeters-019] a failed page cancels its body",
-    "server/providers/firePerimeters.test.mjs › [perimeters-019] a reply on a closed client has no body",
-    "server/providers/firePerimeters.test.mjs › [perimeters-019] an absent route uses the perimeter feed",
-    "server/providers/firePerimeters.test.mjs › [perimeters-019] an empty route uses the feed and an unknown route fails",
-    "server/providers/firePerimeters.test.mjs › [perimeters-019] too many distinct page requests give a busy status"
+    "server/providers/firePerimeters.forkBackfill.test.mjs › [perimeters-019] a POST request gets a method error",
+    "server/providers/firePerimeters.forkBackfill.test.mjs › [perimeters-019] a failed feed cancels its body",
+    "server/providers/firePerimeters.forkBackfill.test.mjs › [perimeters-019] a failed page cancels its body",
+    "server/providers/firePerimeters.forkBackfill.test.mjs › [perimeters-019] a reply on a closed client has no body",
+    "server/providers/firePerimeters.forkBackfill.test.mjs › [perimeters-019] an absent route uses the perimeter feed",
+    "server/providers/firePerimeters.forkBackfill.test.mjs › [perimeters-019] an empty route uses the feed and an unknown route fails",
+    "server/providers/firePerimeters.forkBackfill.test.mjs › [perimeters-019] too many distinct page requests give a busy status"
   ],
   "perimeters-020": [
-    "src/data/firePerimetersProxy.test.mjs › [perimeters-020] an explicit transfer-limit false stops paging; a fresh cache does not fetch",
-    "src/data/firePerimetersProxy.test.mjs › [perimeters-020] configurePreviewServer: paging stops at five pages and normalizes the combined snapshot",
-    "src/data/firePerimetersProxy.test.mjs › [perimeters-020] configureServer: paging stops at five pages and normalizes the combined snapshot",
-    "src/data/firePerimetersProxy.test.mjs › [perimeters-020] oversized streamed and declared bodies produce sanitized 502 responses"
+    "server/providers/firePerimeters.test.mjs › [perimeters-020] an explicit transfer-limit false stops paging; a fresh cache does not fetch",
+    "server/providers/firePerimeters.test.mjs › [perimeters-020] configurePreviewServer: paging stops at five pages and normalizes the combined snapshot",
+    "server/providers/firePerimeters.test.mjs › [perimeters-020] configureServer: paging stops at five pages and normalizes the combined snapshot",
+    "server/providers/firePerimeters.test.mjs › [perimeters-020] oversized streamed and declared bodies produce sanitized 502 responses"
   ],
   "perimeters-021": [
-    "src/data/firePerimetersProxy.test.mjs › [perimeters-021] a failed refresh serves the last good perimeter snapshot as stale",
-    "src/data/firePerimetersProxy.test.mjs › [perimeters-021] malformed WFIGS data does not become a cached empty snapshot",
+    "server/providers/firePerimeters.test.mjs › [perimeters-021] a failed refresh serves the last good perimeter snapshot as stale",
+    "server/providers/firePerimeters.test.mjs › [perimeters-021] malformed WFIGS data does not become a cached empty snapshot",
     "src/layers/perimeters/source.test.mjs › [perimeters-021] a failed refresh serves the last snapshot as stale data for 24 hours, and then gives status 502"
   ],
   "perimeters-022": [
-    "src/data/firePerimetersProxy.test.mjs › [perimeters-022] concurrent requests share one upstream operation for every route"
+    "server/providers/firePerimeters.test.mjs › [perimeters-022] concurrent requests share one upstream operation for every route"
   ],
   "perimeters-023": [
-    "src/data/firePerimetersProxy.test.mjs › [perimeters-023] bad publication ids and non-GET requests never fetch upstream"
+    "server/providers/firePerimeters.test.mjs › [perimeters-023] bad publication ids and non-GET requests never fetch upstream"
   ],
   "perimeters-024": [
-    "src/data/firePerimetersProxy.test.mjs › [perimeters-024] InciWeb index and publication reads enforce their smaller caps",
-    "src/data/firePerimetersProxy.test.mjs › [perimeters-024] InciWeb index preserves the fixed POST, caches for one hour and serves stale arrays"
+    "server/providers/firePerimeters.test.mjs › [perimeters-024] InciWeb index and publication reads enforce their smaller caps",
+    "server/providers/firePerimeters.test.mjs › [perimeters-024] InciWeb index preserves the fixed POST, caches for one hour and serves stale arrays"
   ],
   "perimeters-025": [
-    "src/data/firePerimetersProxy.test.mjs › [perimeters-025] direct 200 incident pages work, including one missing timestamp",
-    "src/data/firePerimetersProxy.test.mjs › [perimeters-025] incident pages without valid timestamps fail closed and are not cached",
-    "src/data/firePerimetersProxy.test.mjs › [perimeters-025] publication HTML streams are capped at 2 MiB",
-    "src/data/firePerimetersProxy.test.mjs › [perimeters-025] publication timestamps, thirty-minute TTL and oldest-entry eviction"
+    "server/providers/firePerimeters.test.mjs › [perimeters-025] direct 200 incident pages work, including one missing timestamp",
+    "server/providers/firePerimeters.test.mjs › [perimeters-025] incident pages without valid timestamps fail closed and are not cached",
+    "server/providers/firePerimeters.test.mjs › [perimeters-025] publication HTML streams are capped at 2 MiB",
+    "server/providers/firePerimeters.test.mjs › [perimeters-025] publication timestamps, thirty-minute TTL and oldest-entry eviction"
   ],
   "perimeters-026": [
-    "src/data/firePerimetersProxy.test.mjs › [perimeters-026] the per-client limit stops a loop while another client can read the cache"
+    "server/providers/firePerimeters.test.mjs › [perimeters-026] the per-client limit stops a loop while another client can read the cache"
   ],
   "perimeters-027": [
-    "src/data/firePerimetersProxy.test.mjs › [perimeters-027] publication redirects share a signal, cancel the redirect body and force HTTPS",
-    "src/data/firePerimetersProxy.test.mjs › [perimeters-027] unsafe publication redirect locations fail before a second fetch"
+    "server/providers/firePerimeters.test.mjs › [perimeters-027] publication redirects share a signal, cancel the redirect body and force HTTPS",
+    "server/providers/firePerimeters.test.mjs › [perimeters-027] unsafe publication redirect locations fail before a second fetch"
   ],
   "planet-source-001": [
     "src/data/planetProxy.test.mjs › [planet-source-001] localProviderPlugins holds the scenes plugin once",
@@ -6240,7 +6243,7 @@
   ],
   "recent-imagery-009": [
     "src/layers/recentImagery/model.test.mjs › [recent-imagery-009] a function with rectangle edges still fails the rectangle type check",
-    "src/layers/recentImagery/model.test.mjs › [recent-imagery-009] rectangles convert from radians and the share-link quantization round-trips"
+    "src/layers/recentImagery/model.test.mjs › [recent-imagery-009] rectangles convert from degrees and the share-link quantization round-trips"
   ],
   "recent-imagery-010": [
     "src/layers/recentImagery/model.test.mjs › [recent-imagery-008 recent-imagery-010] invalid pin data and an absent day return null",
@@ -9323,8 +9326,7 @@
   ],
   "wind-019": [
     "src/layers/wind/model.test.mjs › [wind-019] advectParticle moves and constrains particles",
-    "src/layers/wind/model.test.mjs › [wind-019] wind speed uses both vector components",
-    "src/layers/wind/model.test.mjs › [wind-019] windColor returns a monotonic ramp string"
+    "src/layers/wind/model.test.mjs › [wind-019] wind speed uses both vector components"
   ],
   "wind-020": [
     "src/layers/wind/presentation.test.mjs › [wind-020] captured reading reformats without changing its sample and produces a portable result block",

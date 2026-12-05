@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import test from 'node:test';
 import { fileURLToPath } from 'node:url';
-import { parseTapAddress, tapUrl } from './tapAddress.js';
+import { parseTapAddress } from '../../server/providers/tapAddress.js';
 
 const ROOT = new URL('../../', import.meta.url);
 const read = (name) => readFileSync(fileURLToPath(new URL(name, ROOT)), 'utf8');
@@ -307,7 +307,7 @@ test('[reticulum-listener-012] tells the app where the listener is and leaves th
     const parsed = parseTapAddress(address);
     assert.ok(parsed, address);
     assert.equal(
-      new URL(tapUrl(parsed, '/interfaces.json')).hostname,
+      new URL(`${parsed.origin}/interfaces.json`).hostname,
       parsed.host,
       address,
     );

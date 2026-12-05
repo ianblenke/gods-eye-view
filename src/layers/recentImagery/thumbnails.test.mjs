@@ -6,6 +6,13 @@ import { nonCrossingBoxes } from './model.js';
 import { BOX, FIJI_BOX, candidate, response, settle } from './testDoubles.mjs';
 
 /** A fetch whose responses the test releases, in any order. */
+// A loader over a fetch double: the loader asks the source for each thumbnail.
+const makeLoader = ({ fetchImpl, ...options } = {}) =>
+  createThumbnailLoader({
+    requestThumbnail: createRecentImagerySource({ fetchImpl }).getThumbnail,
+    ...options,
+  });
+
 function fakeFetch() {
   const calls = [];
   const impl = (url, { signal } = {}) =>
@@ -28,12 +35,14 @@ function fakeFetch() {
   return { impl, calls, respond };
 }
 
-function fixture(options = {}) {
+function fixture({ fetchImpl, ...options } = {}) {
   const fetch = fakeFetch();
   const created = [];
   const revoked = [];
   const loader = createThumbnailLoader({
-    fetchImpl: fetch.impl,
+    requestThumbnail: createRecentImagerySource({
+      fetchImpl: fetchImpl ?? fetch.impl,
+    }).getThumbnail,
     createObjectUrl: () => {
       created.push(`blob:${created.length + 1}`);
       return created.at(-1);
@@ -269,7 +278,7 @@ test('[recent-imagery-026] a request queued behind an aborted fetch still starts
   const fetchImpl = (url, { signal } = {}) =>
     new Promise((resolve) => calls.push({ url, signal, resolve }));
   const loader = createThumbnailLoader({
-    fetchImpl,
+    requestThumbnail: createRecentImagerySource({ fetchImpl }).getThumbnail,
     maxInFlight: 1,
     createObjectUrl: () => 'blob:x',
     revokeObjectUrl: () => {},
@@ -327,7 +336,7 @@ test('[recent-imagery-023 recent-imagery-027] the default loader owns its URLs a
   URL.createObjectURL = () => 'blob:default';
   URL.revokeObjectURL = (url) => revoked.push(url);
   try {
-    const loader = createThumbnailLoader({ maxInFlight: 0, maxDecoded: 0 });
+    const loader = makeLoader({ maxInFlight: 0, maxDecoded: 0 });
     const off = loader.subscribe(null);
     assert.equal(off(), undefined);
     loader.request(null, BOX);
@@ -385,7 +394,7 @@ test('[recent-imagery-023 recent-imagery-027] a listener error or a URL error do
 test('[recent-imagery-026] a stop after blob data does not make an image', async () => {
   let finish;
   const created = [];
-  const loader = createThumbnailLoader({
+  const loader = makeLoader({
     fetchImpl: async () => ({
       ok: true,
       headers: { get: (name) => (name === 'Data-Present' ? 'true' : null) },
@@ -411,7 +420,7 @@ test('[recent-imagery-026] a stop after blob data does not make an image', async
 
 test('[recent-imagery-023 recent-imagery-026 recent-imagery-053] an Error and an AbortError from the fetch give different states', async () => {
   for (const name of ['Error', 'AbortError']) {
-    const loader = createThumbnailLoader({
+    const loader = makeLoader({
       fetchImpl: async () => {
         throw Object.assign(new Error('fetch'), { name });
       },
@@ -431,7 +440,7 @@ test('[recent-imagery-023 recent-imagery-026 recent-imagery-053] an Error and an
 test('[recent-imagery-026] a callback that clears the loader revokes its late URL', async () => {
   const revoked = [];
   let loader;
-  loader = createThumbnailLoader({
+  loader = makeLoader({
     fetchImpl: async () => response({ headers: { 'Data-Present': 'true' } }),
     createObjectUrl: () => {
       loader.clear();
@@ -447,7 +456,7 @@ test('[recent-imagery-026] a callback that clears the loader revokes its late UR
 
 test('[recent-imagery-026] a late empty response after a stop leaves the day unknown', async () => {
   let finish;
-  const loader = createThumbnailLoader({
+  const loader = makeLoader({
     fetchImpl: () =>
       new Promise((resolve) => {
         finish = resolve;
@@ -474,7 +483,7 @@ test('[recent-imagery-024] a duplicate active request uses one fetch', async () 
 
 test('[recent-imagery-026] a late settlement after destroy leaves the queue empty', async () => {
   let finish;
-  const loader = createThumbnailLoader({
+  const loader = makeLoader({
     fetchImpl: () =>
       new Promise((resolve) => {
         finish = resolve;
@@ -583,7 +592,7 @@ test('[recent-imagery-026] a URL callback while the loader clears images does no
   let loader, finish;
   let fetches = 0,
     queued = false;
-  loader = createThumbnailLoader({
+  loader = makeLoader({
     maxInFlight: 1,
     fetchImpl: async () => {
       fetches += 1;
@@ -614,7 +623,7 @@ test('[recent-imagery-026] a URL callback while the loader clears images does no
 test('[recent-imagery-053] the loader starts a new fetch after an external AbortError', async () => {
   let calls = 0;
   const signalsAborted = [];
-  const loader = createThumbnailLoader({
+  const loader = makeLoader({
     fetchImpl: async (_url, { signal }) => {
       calls += 1;
       signalsAborted.push(signal.aborted);
@@ -638,7 +647,7 @@ test('[recent-imagery-053] the loader starts a new fetch after an external Abort
 
 test('[recent-imagery-053] an old fetch cannot remove a new entry', async () => {
   const pending = [];
-  const loader = createThumbnailLoader({
+  const loader = makeLoader({
     fetchImpl: () =>
       new Promise((resolve, reject) => pending.push({ resolve, reject })),
     createObjectUrl: () => 'blob:new',
@@ -856,3 +865,31 @@ for (const cancelRenewed of [false, true]) {
     }
   });
 }
+
+test('missing or malformed presence evidence cannot prove thumbnail pixels', async () => {
+  for (const header of [null, 'unknown', '', 'true', 'false']) {
+    let decodes = 0;
+    const loader = createThumbnailLoader({
+      requestThumbnail: async () => ({
+        ok: true,
+        headers: { get: (key) => (key === 'Data-Present' ? header : null) },
+        blob: async () => {
+          decodes++;
+          return new Blob(['fixture']);
+        },
+      }),
+      createObjectUrl: () => 'blob:fixture',
+    });
+    loader.request(
+      { key: 'fixture', product: 'S30', day: '2026-09-18' },
+      { west: 0, east: 1, south: 0, north: 1 },
+    );
+    await new Promise((resolve) => setImmediate(resolve));
+    assert.equal(
+      loader.get('fixture').status,
+      header === 'true' ? 'present' : header === 'false' ? 'empty' : 'error',
+    );
+    assert.equal(decodes, header === 'true' ? 1 : 0);
+    loader.destroy();
+  }
+});

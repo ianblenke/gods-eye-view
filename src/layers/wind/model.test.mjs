@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { advectParticle, sampleWind, windColor } from './model.js';
+import { advectParticle, sampleWind } from './model.js';
 
 const field = {
   u: Float32Array.from([1, 2, 3, 4]),
@@ -25,12 +25,8 @@ test('[wind-019] advectParticle moves and constrains particles', () => {
   const particle = { lon: 179, lat: 88 };
   advectParticle(particle, { u: 10, v: 100 }, 3600);
   assert.ok(particle.lon < 0);
+  assert.ok(Math.abs(particle.lon - -171.7336) < 1e-3);
   assert.equal(particle.lat, 89);
-});
-
-test('[wind-019] windColor returns a monotonic ramp string', () => {
-  assert.equal(typeof windColor(0), 'string');
-  assert.notEqual(windColor(0), windColor(30));
 });
 
 test('[wind-019] wind speed uses both vector components', async () => {
