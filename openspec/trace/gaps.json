@@ -15158,7 +15158,7 @@
       "functions": 0,
       "totals": {
         "lines": 292,
-        "branches": 87,
+        "branches": 89,
         "functions": 20
       },
       "sha": "d0a0d364c1c9107d222d6df6bc9572c9b4cac981c42c39e24957e7c96abae45e",
@@ -16973,7 +16973,7 @@
       "functions": 0,
       "totals": {
         "lines": 98,
-        "branches": 31,
+        "branches": 32,
         "functions": 6
       },
       "sha": "029e240e8f32e9b5e76eacad56a5a1d9196322ae05d082e62bf82da61b3d6bda",
