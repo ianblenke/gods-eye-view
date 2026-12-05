@@ -55,6 +55,9 @@
     "src/data/trackedModelForm.test.mjs": [
       "GATES-TEST-LEAK"
     ],
+    "src/data/trafficTiming.test.mjs": [
+      "GATES-TEST-LEAK"
+    ],
     "src/firstRunLauncherView.test.mjs": [
       "GATES-TEST-LEAK"
     ],
@@ -143,6 +146,9 @@
       "GATES-TEST-LEAK"
     ],
     "src/streetLevelReplacement.test.mjs": [
+      "GATES-TEST-LEAK"
+    ],
+    "src/tooling/previewServing.test.mjs": [
       "GATES-TEST-LEAK"
     ],
     "src/tooling/transitQa.test.mjs": [

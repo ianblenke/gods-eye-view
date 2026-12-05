@@ -41,4 +41,5 @@ The change adds no route and no QA script of the fork.
 - Known limit `fork-labels`: the label layers of the fork are not in the list of `src/ui/labelLayers.js`.
 - Known limit `osh-overlap`: by the CSS numbers, the open Context column can cover up to 18 pixels of the OSH panel.
 - Known limit `no-browser`: no person and no browser run examined the merged user interface.
+- Known limit `load-timing`: one adopt run failed in the upstream test `nominatimGuardLifecycle.test.mjs`. The test passed three times alone and in the next adopt run. This change does not edit it.
 - Known limit `later-upstream`: upstream has more commits after `a5a748bd9`. Later syncs merge them.

@@ -30,6 +30,10 @@ The upstream test `radioStations.test.mjs` failed in the first findings run. The
 
 The test now holds `performance.now` at one value, so the component does not stop. This code change makes the test fail: the clock moves 5 milliseconds at each read.
 
+### D7: The record of upstream test findings
+
+The command `make findings` wrote the record for this merge. It removed the entries of two test files that still exist, `trafficTiming.test.mjs` and `previewServing.test.mjs`. A live timer depends on the time of a run. So the change puts the two entries back.
+
 ## Risks
 
 An upstream change to a shape that a fork layer reads can break the layer while the tests pass. After the merge, a search agent that can only read searched the tree for such faults. It found no confirmed fault at run time. It did not run a browser.
