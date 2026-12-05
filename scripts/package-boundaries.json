@@ -9509,7 +9509,8 @@
       "src/geo/ellipsoid.js",
       "src/render/rendererOf.js",
       "src/render/color.js",
-      "src/geo/vector.js"
+      "src/geo/vector.js",
+      "src/i18n/shippedLocales.js"
     ],
     "external": ["cesium"]
   },
@@ -9665,7 +9666,8 @@
       "src/input/sensorPick.js",
       "src/styles/styleStages.js",
       "src/data/screenRotation.js",
-      "src/geo/frames.js"
+      "src/geo/frames.js",
+      "src/i18n/shippedLocales.js"
     ],
     "external": ["cesium"]
   },
