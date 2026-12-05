@@ -14,6 +14,7 @@ Upstream has many more commits after that point. Later syncs merge them.
 - Merge the upstream commit `a5a748bd9` into the fork in one merge commit.
 - Resolve the 8 conflicts of the merge by hand.
 - Add the new upstream module `src/i18n/shippedLocales.js` to the fork boundary groups `reticulum` and `osh-layer`.
+- Hold the clock still in the upstream test `radioStations.test.mjs`, because it failed on a slow machine.
 - Run the adopt command for each upstream file that the merge brings and that has a coverage gap.
 
 ## Capabilities

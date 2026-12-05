@@ -10,6 +10,9 @@ import { useRadioStore } from './stores/radio.js';
 import RadioStations from './views/panels/RadioStations.vue';
 
 test('Radio city, tag and Context text filters compose across zoom and directory refresh', async (t) => {
+  // The component yields with a timer after 4 ms of work, and settle() does not
+  // run timers: a still clock keeps a slow runner on the same path.
+  t.mock.method(performance, 'now', () => 0);
   const rows = [
     ['Austin', 30.267, -97.743, 961855, 'US', 'Q16559'],
     ['Austin', 49.7, -100, 9000, 'CA', 'Q60'],

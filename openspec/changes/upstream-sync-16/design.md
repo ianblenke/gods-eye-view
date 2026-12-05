@@ -24,6 +24,12 @@ Upstream removed the military awareness panel. So the change removes `#military-
 
 The script `qa-camera-controls.mjs` keeps the QA header of the fork and takes the new first sentence of upstream.
 
+### D6: Hold the clock still in one upstream test
+
+The upstream test `radioStations.test.mjs` failed in the first findings run. The component `RadioStations.vue` stops after 4 milliseconds of work and continues with a timer. The test does not wait for that timer. So a slow machine gives a list that is not complete.
+
+The test now holds `performance.now` at one value, so the component does not stop. This code change makes the test fail: the clock moves 5 milliseconds at each read.
+
 ## Risks
 
 An upstream change to a shape that a fork layer reads can break the layer while the tests pass. After the merge, a search agent that can only read searched the tree for such faults. It found no confirmed fault at run time. It did not run a browser.

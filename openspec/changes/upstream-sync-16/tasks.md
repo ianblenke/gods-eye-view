@@ -4,6 +4,7 @@
 - [x] 1.2 Resolve the 8 conflicts of the merge.
 - [x] 1.3 Add `shippedLocales.js` to the fork boundary groups.
 - [x] 1.4 Search the merged tree for faults in the behavior of the fork that no test finds.
+- [x] 1.5 Hold the clock still in the upstream test `radioStations.test.mjs`.
 
 ## 2. Host evidence
 
