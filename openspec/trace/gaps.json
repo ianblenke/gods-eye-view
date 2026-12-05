@@ -938,7 +938,7 @@
       "functions": 3,
       "totals": {
         "lines": 289,
-        "branches": 159,
+        "branches": 161,
         "functions": 43
       },
       "sha": "a9c14461cf844f3b97ad7a14869cb84b347c4f9eccb55fa00f6e9797308cb243",
@@ -3398,7 +3398,7 @@
       "functions": 3,
       "totals": {
         "lines": 219,
-        "branches": 64,
+        "branches": 73,
         "functions": 12
       },
       "sha": "5bc47f045ff191d579e0ca02d53150c0530e69a8f9bee020b3ee4fe2b692a9e3",
@@ -3559,7 +3559,7 @@
     "src/cockpitRadar.js": {
       "loaded": true,
       "lines": 0,
-      "branches": 6,
+      "branches": 5,
       "functions": 0,
       "totals": {
         "lines": 166,
@@ -3769,11 +3769,11 @@
     "src/data/aircraftIconLayer.js": {
       "loaded": true,
       "lines": 27,
-      "branches": 48,
+      "branches": 47,
       "functions": 6,
       "totals": {
         "lines": 1470,
-        "branches": 432,
+        "branches": 434,
         "functions": 84
       },
       "sha": "14c036a31c0f7b3f772586a115a89f228ef7f0362c9a969c8b2423edd4e6133a",
@@ -3798,12 +3798,12 @@
     },
     "src/data/aircraftModelLayer.js": {
       "loaded": true,
-      "lines": 178,
-      "branches": 119,
-      "functions": 6,
+      "lines": 176,
+      "branches": 121,
+      "functions": 5,
       "totals": {
         "lines": 1814,
-        "branches": 521,
+        "branches": 524,
         "functions": 81
       },
       "sha": "e25a8836d2dc8f7a3689d2be4989aa10780ec68086f72c16b0918c326637fe5a",
@@ -3934,11 +3934,11 @@
     "src/data/areaGeometry.js": {
       "loaded": true,
       "lines": 2,
-      "branches": 22,
+      "branches": 20,
       "functions": 2,
       "totals": {
         "lines": 372,
-        "branches": 144,
+        "branches": 151,
         "functions": 35
       },
       "sha": "8bedc4487ede1c607621732fbf61ebfe0ddb4abafc905eeb1be5c113afe73193",
@@ -4523,7 +4523,7 @@
       "functions": 3,
       "totals": {
         "lines": 172,
-        "branches": 54,
+        "branches": 55,
         "functions": 18
       },
       "sha": "12b03899fe14c106156f69542d40d4ea3068a336a330bc123c8dc61d0b780768",
@@ -4999,11 +4999,11 @@
     "src/data/locate.js": {
       "loaded": true,
       "lines": 0,
-      "branches": 7,
+      "branches": 6,
       "functions": 0,
       "totals": {
         "lines": 102,
-        "branches": 47,
+        "branches": 46,
         "functions": 4
       },
       "sha": "794d26ad09e96817ba5f50d583247db5210c8c9be486cd010512a8650acae633",
@@ -5104,11 +5104,11 @@
     "src/data/motionModel.js": {
       "loaded": true,
       "lines": 0,
-      "branches": 20,
+      "branches": 10,
       "functions": 0,
       "totals": {
         "lines": 659,
-        "branches": 156,
+        "branches": 159,
         "functions": 20
       },
       "sha": "fe2d17bbc32ca91576203d0f3176e12ecc2a9ba53f7a484814dc86810e9ee2af",
@@ -5213,7 +5213,7 @@
       "functions": 0,
       "totals": {
         "lines": 143,
-        "branches": 76,
+        "branches": 78,
         "functions": 7
       },
       "sha": "23fadc8fe5e5ec5b0bf302c1cbabb45700e02a0c34e3596302ccf14e4908ee83",
@@ -5693,7 +5693,7 @@
       "functions": 0,
       "totals": {
         "lines": 505,
-        "branches": 133,
+        "branches": 135,
         "functions": 20
       },
       "sha": "315e157c83b4d94fb32cba03e400ca8b62c77af3f98362e83340bd2336d6ba41",
@@ -5719,11 +5719,11 @@
     "src/data/trailRenderer.js": {
       "loaded": true,
       "lines": 2,
-      "branches": 11,
+      "branches": 10,
       "functions": 0,
       "totals": {
         "lines": 331,
-        "branches": 106,
+        "branches": 108,
         "functions": 23
       },
       "sha": "ec2718382d88a3859b9828f6143f78a964f33ceef58a4c44d82f2770d750da4a",
@@ -6364,11 +6364,11 @@
     "src/input/testDoubles.mjs": {
       "loaded": true,
       "lines": 0,
-      "branches": 3,
+      "branches": 2,
       "functions": 0,
       "totals": {
         "lines": 175,
-        "branches": 49,
+        "branches": 53,
         "functions": 30
       },
       "sha": "0db87a0785c8a84304dbe16abe0144957958cd4de47ddb9b71e206fe29063eba",
@@ -7219,11 +7219,11 @@
     "src/layers/cctv/frames.js": {
       "loaded": true,
       "lines": 33,
-      "branches": 24,
+      "branches": 23,
       "functions": 0,
       "totals": {
         "lines": 427,
-        "branches": 81,
+        "branches": 80,
         "functions": 14
       },
       "sha": "0572545a42df670f0bb4c599d3f070e087abe6ab1d1539eb887427e5273a3263",
@@ -7238,7 +7238,7 @@
       "functions": 2,
       "totals": {
         "lines": 717,
-        "branches": 118,
+        "branches": 124,
         "functions": 32
       },
       "sha": "56e0ea920d12a3149f47c514c49d8dd40f60fafa29b262175285d23da00ba8a6",
@@ -7253,7 +7253,7 @@
       "functions": 4,
       "totals": {
         "lines": 468,
-        "branches": 82,
+        "branches": 85,
         "functions": 28
       },
       "sha": "4f173935f357516f9003da36334668dedac538cacfe6a761a7c6eb0f201024de",
@@ -7263,12 +7263,12 @@
     },
     "src/layers/cctv/ground.js": {
       "loaded": true,
-      "lines": 86,
-      "branches": 24,
+      "lines": 82,
+      "branches": 21,
       "functions": 2,
       "totals": {
         "lines": 430,
-        "branches": 52,
+        "branches": 61,
         "functions": 18
       },
       "sha": "81777969cb041291c1d2eb892b79e22902c13ee60161c4a3334bc36b7f38af69",
@@ -7358,7 +7358,7 @@
       "functions": 0,
       "totals": {
         "lines": 424,
-        "branches": 94,
+        "branches": 95,
         "functions": 20
       },
       "sha": "0d35da96da7ea6e8cb3fd7894d8ba0422dad5e3c45817ee7e95409a5bee387e2",
@@ -7488,13 +7488,13 @@
     },
     "src/layers/cctv/videoPlayback.js": {
       "loaded": true,
-      "lines": 36,
-      "branches": 5,
-      "functions": 5,
+      "lines": 33,
+      "branches": 6,
+      "functions": 4,
       "totals": {
         "lines": 137,
-        "branches": 30,
-        "functions": 14
+        "branches": 35,
+        "functions": 15
       },
       "sha": "6aef4bd5b164932cd0f317b503ac4e444fa1fba9097f2ba933e369dd9a182b13",
       "untrue": false,
@@ -7793,7 +7793,7 @@
       "functions": 0,
       "totals": {
         "lines": 29,
-        "branches": 13,
+        "branches": 14,
         "functions": 3
       },
       "sha": "5754af5fba35a0c395883fda32961fad2dfb06473708a39c9cb4ac96366f3ce3",
@@ -7853,7 +7853,7 @@
       "functions": 3,
       "totals": {
         "lines": 348,
-        "branches": 110,
+        "branches": 111,
         "functions": 20
       },
       "sha": "2c4b71b7e13fd00f6866e55cdfda7295c1738c02beafa0509bfb0ae83617ad49",
@@ -7928,7 +7928,7 @@
       "functions": 0,
       "totals": {
         "lines": 195,
-        "branches": 72,
+        "branches": 73,
         "functions": 14
       },
       "sha": "f0c374d2021c0a07cb287536736991f687c614ec5d11f187f24b6521a6e9196b",
@@ -8073,12 +8073,12 @@
     },
     "src/layers/flights/tracking.js": {
       "loaded": true,
-      "lines": 59,
+      "lines": 53,
       "branches": 71,
-      "functions": 8,
+      "functions": 4,
       "totals": {
         "lines": 1553,
-        "branches": 326,
+        "branches": 340,
         "functions": 76
       },
       "sha": "34e07662a92a2ab976d95e5db956840c6323d1bfe8bddee8522017366fc2435e",
@@ -8536,21 +8536,6 @@
       "origin": "pre-spec",
       "since": "2026-09-15"
     },
-    "src/layers/launches/satelliteIntents.js": {
-      "loaded": true,
-      "lines": 0,
-      "branches": 1,
-      "functions": 0,
-      "totals": {
-        "lines": 156,
-        "branches": 56,
-        "functions": 14
-      },
-      "sha": "20c0c4506fc9607f683839d5e559256915f0f71227f4f1f14f7b2c0bf0716054",
-      "untrue": false,
-      "origin": "upstream-sync-11",
-      "since": "2026-11-21"
-    },
     "src/layers/launches/selection.js": {
       "loaded": true,
       "lines": 40,
@@ -8793,12 +8778,12 @@
     },
     "src/layers/military/queries.js": {
       "loaded": true,
-      "lines": 67,
-      "branches": 57,
-      "functions": 6,
+      "lines": 59,
+      "branches": 61,
+      "functions": 5,
       "totals": {
         "lines": 888,
-        "branches": 225,
+        "branches": 230,
         "functions": 31
       },
       "sha": "7c3b422d441c66b2578d29038b2fd9f8d4f05af6ef1fbdc4f2a38d9c075c6829",
@@ -8899,11 +8884,11 @@
     "src/layers/news/model.js": {
       "loaded": true,
       "lines": 11,
-      "branches": 42,
+      "branches": 39,
       "functions": 2,
       "totals": {
         "lines": 795,
-        "branches": 260,
+        "branches": 263,
         "functions": 70
       },
       "sha": "f40e779fe9461fbb242cffd712732c6dea4b98f3c2b3a868eb00d714081764de",
@@ -9153,13 +9138,13 @@
     },
     "src/layers/radio/navigation.js": {
       "loaded": true,
-      "lines": 186,
-      "branches": 13,
-      "functions": 8,
+      "lines": 155,
+      "branches": 24,
+      "functions": 5,
       "totals": {
         "lines": 373,
-        "branches": 42,
-        "functions": 18
+        "branches": 57,
+        "functions": 19
       },
       "sha": "5cd0c87aa975db3f14c7551d550be1413ad509bd085fcfca3ba539f596b84433",
       "untrue": false,
@@ -9233,7 +9218,7 @@
       "functions": 1,
       "totals": {
         "lines": 623,
-        "branches": 170,
+        "branches": 171,
         "functions": 44
       },
       "sha": "7147014088cdd66c9aa508b8abdb035367cb33e52e495fc8c9d41814a5adb689",
@@ -9683,7 +9668,7 @@
       "functions": 0,
       "totals": {
         "lines": 765,
-        "branches": 167,
+        "branches": 170,
         "functions": 23
       },
       "sha": "844dcbeb7da73b2fa9db95d6306ceeea0ac569ece7930bae3c4ed93a49985293",
@@ -10058,7 +10043,7 @@
       "functions": 1,
       "totals": {
         "lines": 698,
-        "branches": 128,
+        "branches": 130,
         "functions": 26
       },
       "sha": "28afccf6db486847dd98a8af803ba20593668fbb121494c66d24796265e3ce6e",
@@ -10073,7 +10058,7 @@
       "functions": 1,
       "totals": {
         "lines": 1514,
-        "branches": 574,
+        "branches": 575,
         "functions": 41
       },
       "sha": "7aacd2ca76702e90bf2f03a67d486b2756461b0557b9c24575533f7b470421b1",
@@ -10223,7 +10208,7 @@
       "functions": 0,
       "totals": {
         "lines": 124,
-        "branches": 33,
+        "branches": 34,
         "functions": 13
       },
       "sha": "76ec18e8118b4df534604fdbcee55cbec7362b743bfb97563f2f149903ee92d3",
@@ -10268,7 +10253,7 @@
       "functions": 0,
       "totals": {
         "lines": 102,
-        "branches": 39,
+        "branches": 41,
         "functions": 7
       },
       "sha": "25daa304cd5c797ad2297084e6f4d568cebffe999ea34963ba0410c66e6a09dc",
@@ -10298,7 +10283,7 @@
       "functions": 1,
       "totals": {
         "lines": 185,
-        "branches": 47,
+        "branches": 48,
         "functions": 23
       },
       "sha": "672972cae78cb055d3c91d5adb823c9732ea06b5f37df9489ac7fd60c55e704d",
@@ -10594,11 +10579,11 @@
     "src/layers/streetLevel/sequenceCones.js": {
       "loaded": true,
       "lines": 0,
-      "branches": 4,
+      "branches": 3,
       "functions": 0,
       "totals": {
         "lines": 250,
-        "branches": 51,
+        "branches": 58,
         "functions": 18
       },
       "sha": "c4374f5319473bcdeb9463fba2ee18f951cb17f0461120eb3476824a9b23017b",
@@ -10988,7 +10973,7 @@
       "functions": 0,
       "totals": {
         "lines": 129,
-        "branches": 65,
+        "branches": 66,
         "functions": 5
       },
       "sha": "881da6401e7452ff3b26c6f00bbf1f22fbbb47ed84ec25b2535231008aacbc2a",
@@ -11903,7 +11888,7 @@
       "functions": 0,
       "totals": {
         "lines": 350,
-        "branches": 191,
+        "branches": 192,
         "functions": 16
       },
       "sha": "c0d820bad11d1765e30a4ad74f4e4acdfb368d7035a1f7721980966fac4287c8",
@@ -12668,7 +12653,7 @@
       "functions": 3,
       "totals": {
         "lines": 3064,
-        "branches": 886,
+        "branches": 887,
         "functions": 113
       },
       "sha": "7c007eb4f6e7793b201206bb6b2c7cd2d72c730ec856a5ce6de0f61d90769d07",
@@ -12709,11 +12694,11 @@
     "src/panelStackLayout.js": {
       "loaded": true,
       "lines": 0,
-      "branches": 16,
+      "branches": 15,
       "functions": 1,
       "totals": {
         "lines": 158,
-        "branches": 51,
+        "branches": 53,
         "functions": 13
       },
       "sha": "5dfc35cc9dd6554b642fec0dc4b130b909d7b49c0e1cd72d8a2f14d4b83ae06e",
@@ -12829,7 +12814,7 @@
     "src/render/cesium/camera.js": {
       "loaded": true,
       "lines": 6,
-      "branches": 9,
+      "branches": 8,
       "functions": 2,
       "totals": {
         "lines": 764,
@@ -12904,11 +12889,11 @@
     "src/render/cesium/commandDrag.js": {
       "loaded": true,
       "lines": 0,
-      "branches": 2,
+      "branches": 1,
       "functions": 0,
       "totals": {
         "lines": 83,
-        "branches": 27,
+        "branches": 29,
         "functions": 6
       },
       "sha": "41c75a5738abc123b22071311b2ccb52015728bf867b691beed4ae7f48e05c39",
@@ -13728,12 +13713,12 @@
     },
     "src/render/conformance/vectorTileFixture.js": {
       "loaded": true,
-      "lines": 8,
+      "lines": 1,
       "branches": 4,
       "functions": 0,
       "totals": {
         "lines": 89,
-        "branches": 22,
+        "branches": 29,
         "functions": 11
       },
       "sha": "d4a97b20b046ca18c99797d5ee9dca8cc7b8c003940b6b4ce7b8c1d2755fbcab",
@@ -13973,7 +13958,7 @@
       "functions": 0,
       "totals": {
         "lines": 84,
-        "branches": 28,
+        "branches": 31,
         "functions": 8
       },
       "sha": "3c009f0ceced95e3fe7366c99186515e30de83ac61d7920cf7d5c2c6e7e36f04",
@@ -14993,7 +14978,7 @@
       "functions": 1,
       "totals": {
         "lines": 934,
-        "branches": 363,
+        "branches": 364,
         "functions": 53
       },
       "sha": "470b34af9f5681963aa7ec9f18223efb198065b8feb53330f6a76668ca076fa8",
@@ -15173,7 +15158,7 @@
       "functions": 0,
       "totals": {
         "lines": 292,
-        "branches": 86,
+        "branches": 87,
         "functions": 20
       },
       "sha": "d0a0d364c1c9107d222d6df6bc9572c9b4cac981c42c39e24957e7c96abae45e",
@@ -16988,7 +16973,7 @@
       "functions": 0,
       "totals": {
         "lines": 98,
-        "branches": 31,
+        "branches": 32,
         "functions": 6
       },
       "sha": "029e240e8f32e9b5e76eacad56a5a1d9196322ae05d082e62bf82da61b3d6bda",
@@ -17311,21 +17296,6 @@
       "origin": "pre-spec",
       "since": "2026-09-15"
     },
-    "src/ui/contextBindings.js": {
-      "loaded": true,
-      "lines": 7,
-      "branches": 10,
-      "functions": 0,
-      "totals": {
-        "lines": 76,
-        "branches": 28,
-        "functions": 7
-      },
-      "sha": "edb321413bd27c7450303dac52effcaf0a90fdf1732a0866cfed5322a193100c",
-      "untrue": false,
-      "origin": "pre-spec",
-      "since": "2026-09-15"
-    },
     "src/ui/contextCard.js": {
       "loaded": true,
       "lines": 2,
@@ -17371,21 +17341,6 @@
       "origin": "pre-spec",
       "since": "2026-09-15"
     },
-    "src/ui/contextLayerTabs.js": {
-      "loaded": true,
-      "lines": 0,
-      "branches": 1,
-      "functions": 0,
-      "totals": {
-        "lines": 93,
-        "branches": 19,
-        "functions": 10
-      },
-      "sha": "0b9ac0929410b459332d8f4133deb6326ec110ecc7e9291ce025590541a64e90",
-      "untrue": false,
-      "origin": "upstream-sync-11",
-      "since": "2026-11-21"
-    },
     "src/ui/contextListBody.js": {
       "loaded": true,
       "lines": 2,
@@ -17427,21 +17382,6 @@
         "functions": 8
       },
       "sha": "35bd13d79323dfd904367569b21aeb65682a245ab9f3316e0dd98bc69c3be0fd",
-      "untrue": false,
-      "origin": "upstream-sync-11",
-      "since": "2026-11-21"
-    },
-    "src/ui/contextSearch.js": {
-      "loaded": true,
-      "lines": 0,
-      "branches": 1,
-      "functions": 0,
-      "totals": {
-        "lines": 31,
-        "branches": 8,
-        "functions": 4
-      },
-      "sha": "ebcf343cf52a3aad8e4d470d06a3c7edfe4211c79c4c396451c4173ea2e36a01",
       "untrue": false,
       "origin": "upstream-sync-11",
       "since": "2026-11-21"
@@ -17813,7 +17753,7 @@
       "functions": 0,
       "totals": {
         "lines": 67,
-        "branches": 19,
+        "branches": 20,
         "functions": 8
       },
       "sha": "c352d89a29875a7771c877aec2dfec2c7d0f33f9c978821643bc7dad0285b780",
@@ -17828,7 +17768,7 @@
       "functions": 13,
       "totals": {
         "lines": 335,
-        "branches": 66,
+        "branches": 67,
         "functions": 28
       },
       "sha": "561a90945104f8e62529d56c635e628865aa66f5d67f1012c7470c9c3b162b95",
@@ -17989,11 +17929,11 @@
     "src/ui/liveControls.js": {
       "loaded": true,
       "lines": 6,
-      "branches": 17,
+      "branches": 14,
       "functions": 0,
       "totals": {
         "lines": 374,
-        "branches": 107,
+        "branches": 104,
         "functions": 35
       },
       "sha": "0adde35032aa1c2f3ee77b5c3be08e48c1f374068cdd0a94996eb27dec3f7ed4",
@@ -18123,12 +18063,12 @@
     },
     "src/ui/navigationController.js": {
       "loaded": true,
-      "lines": 22,
-      "branches": 18,
-      "functions": 5,
+      "lines": 14,
+      "branches": 15,
+      "functions": 4,
       "totals": {
         "lines": 251,
-        "branches": 52,
+        "branches": 59,
         "functions": 25
       },
       "sha": "d1754c39e7853cc7496711b90b9e014acee6b55a71d541aff1d956db3d6e8bb1",
@@ -18214,11 +18154,11 @@
     "src/ui/ownerFlag.js": {
       "loaded": true,
       "lines": 2,
-      "branches": 5,
+      "branches": 4,
       "functions": 0,
       "totals": {
         "lines": 125,
-        "branches": 48,
+        "branches": 50,
         "functions": 10
       },
       "sha": "93de15c79395fbed7601d7861d05aef6a4736b27ff919d638b75af0fb07424ed",
@@ -18248,7 +18188,7 @@
       "functions": 0,
       "totals": {
         "lines": 66,
-        "branches": 28,
+        "branches": 31,
         "functions": 7
       },
       "sha": "b573314e8f84e8fbd9d597fe3f5dd248fc1af9a1485ed968fd8bafefd179455c",
@@ -18353,7 +18293,7 @@
       "functions": 1,
       "totals": {
         "lines": 194,
-        "branches": 55,
+        "branches": 62,
         "functions": 10
       },
       "sha": "499a257bbd21137ac4b01aa2185315ca02213fbcde917469bc255af6c66202f9",
@@ -18466,21 +18406,6 @@
       "origin": "pre-spec",
       "since": "2026-09-15"
     },
-    "src/ui/radioPanelPlacement.js": {
-      "loaded": true,
-      "lines": 0,
-      "branches": 1,
-      "functions": 0,
-      "totals": {
-        "lines": 11,
-        "branches": 12,
-        "functions": 1
-      },
-      "sha": "2a99568e7c644ba9cde47496d18a53e0db92b387ce7276a93a36c70a5637e309",
-      "untrue": false,
-      "origin": "gates-coverage-race",
-      "since": "2026-10-03"
-    },
     "src/ui/radioPresentation.js": {
       "loaded": true,
       "lines": 9,
@@ -18548,7 +18473,7 @@
       "functions": 0,
       "totals": {
         "lines": 71,
-        "branches": 17,
+        "branches": 20,
         "functions": 7
       },
       "sha": "5fea63b5bb83a20a0d8264849aa2146ac5e65a05f45f7b59b05dab622cf6e684",
@@ -18758,7 +18683,7 @@
       "functions": 2,
       "totals": {
         "lines": 716,
-        "branches": 158,
+        "branches": 160,
         "functions": 37
       },
       "sha": "6e4bab84dd00ab979f272af5b3c47002ce62fa474395700f08cd99437871a924",
@@ -18987,21 +18912,6 @@
         "functions": 8
       },
       "sha": "6f303ed563eda194ce0d921d1b6533d067c17648f321818483c42d1264bbee31",
-      "untrue": false,
-      "origin": "upstream-sync-11",
-      "since": "2026-11-21"
-    },
-    "src/ui/stores/streetLevel.js": {
-      "loaded": true,
-      "lines": 0,
-      "branches": 1,
-      "functions": 0,
-      "totals": {
-        "lines": 89,
-        "branches": 11,
-        "functions": 9
-      },
-      "sha": "4222fa874681fc94e00825d07d56263921d5640ee3bb5a6943732ad7f3331377",
       "untrue": false,
       "origin": "upstream-sync-11",
       "since": "2026-11-21"
@@ -20089,11 +19999,11 @@
     "src/voice/speech.js": {
       "loaded": true,
       "lines": 56,
-      "branches": 91,
+      "branches": 89,
       "functions": 10,
       "totals": {
         "lines": 1295,
-        "branches": 547,
+        "branches": 551,
         "functions": 91
       },
       "sha": "0155255b22d1618e186de4cb8e3fbe90182aedb15ecaa88375e2d4bad6294a6f",
@@ -37791,17 +37701,6 @@
       "origin": "upstream-sync-16",
       "since": "2026-12-05"
     },
-    "src/rightRailPolicy.test.mjs": {
-      "names": {
-        "Cockpit expansion is independent of whether a track was already selected": 1,
-        "desktop side rails hide collapsed panels in every HUD layout, never on phones or beside Cockpit": 1,
-        "explicit Contacts and Cockpit actions expand Global Context after success": 1,
-        "failed or unrelated actions never expand Global Context": 1,
-        "restoration and programmatic replay preserve the saved Global Context collapse state": 1
-      },
-      "origin": "pre-spec",
-      "since": "2026-09-15"
-    },
     "src/routeCinematics.test.mjs": {
       "names": {
         "a COLD corridor never descends blind — the seed holds until terrain lands": 1,
@@ -40857,23 +40756,6 @@
       "origin": "upstream-sync-16",
       "since": "2026-12-05"
     },
-    "src/ui/awarenessPanel.test.mjs": {
-      "names": {
-        "a late error from a previous photo’s image does not hide the current one": 1,
-        "a live repaint keeps a focused contact by identity and never retargets another": 1,
-        "a photo whose image fails to load is hidden until another arrives": 1,
-        "a reorder that drops focus from a moved contact restores the same contact": 1,
-        "a repaint that disables the focused control continues at the note": 1,
-        "a repaint that leaves focus outside the panel does not pull it back": 1,
-        "a standby view replaces the initial copy": 1,
-        "a tracked flight’s photo shows under its name, credited and linked to its page": 1,
-        "before the layer publishes, the panel shows its initial markup": 1,
-        "no photo renders without one": 1,
-        "results render the rows, controls and names as text, and buttons call the layer": 1
-      },
-      "origin": "upstream-sync-11",
-      "since": "2026-11-21"
-    },
     "src/ui/bhoteKoshiPanelView.test.mjs": {
       "names": {
         "a later presentation updates the controls in place": 1,
@@ -41086,23 +40968,6 @@
         "the scene summary types in, then holds the whole text": 1,
         "the tools follow whether the layer is on": 1,
         "the tools group into View, Auto-hop, Calibration and Scene summary, in plain words": 1
-      },
-      "origin": "upstream-sync-11",
-      "since": "2026-11-21"
-    },
-    "src/ui/cctvPicker.test.mjs": {
-      "names": {
-        "a camera activated under a focused picker counts against the note": 1,
-        "a disabled layer has no note": 1,
-        "a focused picker keeps its options until it lets go": 1,
-        "a focused picker that empties is disabled and shows the note": 1,
-        "an active id without its camera record leaves the pick alone": 1,
-        "losing the active camera clears the pick": 1,
-        "other panel updates leave the picker alone": 1,
-        "the active camera is the one picked": 1,
-        "the last camera outside the view, added under focus, drops the note": 1,
-        "the picker closes with the count of cameras outside the view": 1,
-        "with no camera in view, the closed picker shows the note": 1
       },
       "origin": "upstream-sync-11",
       "since": "2026-11-21"
@@ -44050,39 +43915,6 @@
       },
       "origin": "upstream-sync-16",
       "since": "2026-12-05"
-    },
-    "src/ui/radioPanel.test.mjs": {
-      "names": {
-        "a Radio lifecycle in transition marks Enable busy without disabling it": 1,
-        "a render puts back the published tag after a refused pick": 1,
-        "a toggle that ends mid-transition does not leave Enable marked idle": 1,
-        "a volume the person is dragging is not rewritten; its readout follows the drag": 1,
-        "before RadioControls renders, the panel shows its initial markup": 1,
-        "focused RTL-SDR fields keep what the person typed or picked": 1,
-        "tag options show localized text and names": 1,
-        "the RTL-SDR card renders what LocalSdrControls presents": 1,
-        "the markup’s tag option stands until the categories first change": 1,
-        "the panel renders the presented directory, station, transport and playback": 1
-      },
-      "origin": "upstream-sync-11",
-      "since": "2026-11-21"
-    },
-    "src/ui/radioPanelActions.test.mjs": {
-      "names": {
-        "a refused station tag puts the select back on the kept tag": 1,
-        "an accepted station tag stays picked": 1,
-        "the panel’s Enable, transport and volume call RadioControls": 1
-      },
-      "origin": "upstream-sync-11",
-      "since": "2026-11-21"
-    },
-    "src/ui/radioPanelPlacement.test.mjs": {
-      "names": {
-        "all themes keep the same Radio controls nested in Context": 1,
-        "placement is inert before the complete shell exists": 1
-      },
-      "origin": "upstream-sync",
-      "since": "2026-09-25"
     },
     "src/ui/radioPresentation.playbackError.test.mjs": {
       "names": {

@@ -4538,6 +4538,12 @@
   "location-presets-008": [
     "src/ui/locationControls.test.mjs › [location-presets-008] a choice of the Tampa preset flies to the downtown view"
   ],
+  "motion-model-guards-001": [
+    "src/data/motionModel.forkBackfill.test.mjs › [motion-model-guards-001] no forward fix without a position, a time, a later new time or a contact that moves"
+  ],
+  "motion-model-guards-002": [
+    "src/data/motionModel.forkBackfill.test.mjs › [motion-model-guards-002] a forward fix takes the new kinematics, else the old ones, else zero"
+  ],
   "osh-001": [
     "src/data/oshProxy.test.mjs › [osh-001] reports no key on the status route when OSH_URL is not set"
   ],
@@ -7418,6 +7424,9 @@
     "src/data/skywatchThumbnails.test.mjs › [skywatch-thumbnails-015] logs with console.log when the test gives no log option",
     "src/data/skywatchThumbnails.test.mjs › [skywatch-thumbnails-015] writes no line for an answer of the image store or of a step before the upstream request",
     "src/data/skywatchThumbnails.test.mjs › [skywatch-thumbnails-015] writes one line for a good image and for each failure, with the time"
+  ],
+  "slider-markup-001": [
+    "src/ui/kit/UiSlider.forkBackfill.test.mjs › [slider-markup-001] server markup carries the model, and a null model keeps the value of the caller"
   ],
   "spec-lint-001": [
     "src/tooling/spec/specLint.test.mjs › [spec-lint-001] stops for a scenario without a WHEN line"
