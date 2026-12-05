@@ -5,13 +5,14 @@
 - [x] 1.3 Add `shippedLocales.js` to the fork boundary groups.
 - [x] 1.4 Search the merged tree for faults in the behavior of the fork that no test finds.
 - [x] 1.5 Hold the clock still in the upstream test `radioStations.test.mjs`.
+- [x] 1.6 Write the test of slider-markup-001.
 
 ## 2. Host evidence
 
 - [x] 2.1 Run each test file alone in the image.
 - [x] 2.2 Run `make precheck`.
 - [x] 2.3 Run `make lint`.
-- [ ] 2.4 Run `openspec validate --specs`.
+- [x] 2.4 Run `openspec validate --specs`.
 
 ## 3. Lead work in the image
 

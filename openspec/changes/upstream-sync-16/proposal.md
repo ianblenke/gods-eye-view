@@ -15,13 +15,14 @@ Upstream has many more commits after that point. Later syncs merge them.
 - Resolve the 8 conflicts of the merge by hand.
 - Add the new upstream module `src/i18n/shippedLocales.js` to the fork boundary groups `reticulum` and `osh-layer`.
 - Hold the clock still in the upstream test `radioStations.test.mjs`, because it failed on a slow machine.
+- Add the backfill scenario `slider-markup-001`, because upstream changed the only test of one branch.
 - Run the adopt command for each upstream file that the merge brings and that has a coverage gap.
 
 ## Capabilities
 
 ### New Capabilities
 
-None.
+- `slider-markup`: the value of the range slider in server markup. It is a backfill.
 
 ### Modified Capabilities
 
@@ -29,7 +30,7 @@ None.
 
 ## Impact
 
-Rule 23: the change adds no code file of the fork.
+Rule 23: the change adds the test file `src/ui/kit/UiSlider.forkBackfill.test.mjs` that the fork writes. It adds the file to `openspec/ownership.json`.
 
 Rule 25: the change retires no scenario and writes no scenario again.
 

@@ -34,6 +34,17 @@ The test now holds `performance.now` at one value, so the component does not sto
 
 The command `make findings` wrote the record for this merge. It removed the entries of two test files that still exist, `trafficTiming.test.mjs` and `previewServing.test.mjs`. A live timer depends on the time of a run. So the change puts the two entries back.
 
+### D8: One backfill test keeps the coverage of the slider
+
+Upstream changed `radioMarkup.test.mjs`. After that, no test covered each branch of the server value in `UiSlider.js`. So the ledger lost it. The change adds one fork test for the server markup.
+
+Each code change below makes the test of `slider-markup-001` fail:
+
+- The server value function always gives no value.
+- The server value function gives the model also when the model is null.
+
+Purpose at archive time of `slider-markup`: Give the server markup of the range slider the value of its model or of its caller.
+
 ## Risks
 
 An upstream change to a shape that a fork layer reads can break the layer while the tests pass. After the merge, a search agent that can only read searched the tree for such faults. It found no confirmed fault at run time. It did not run a browser.
