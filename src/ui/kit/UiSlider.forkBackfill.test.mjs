@@ -10,6 +10,13 @@ const render = (props) =>
   );
 
 test('[slider-markup-001] server markup carries the model, and a null model keeps the value of the caller', async () => {
-  assert.match(await render({ modelValue: 40 }), / value="40"/);
-  assert.match(await render({ modelValue: null, value: '7' }), / value="7"/);
+  // A held slider takes another directive, so each case runs for both.
+  for (const hold of [false, true]) {
+    assert.match(await render({ hold, modelValue: 40 }), / value="40"/);
+    assert.match(await render({ hold, modelValue: 0 }), / value="0"/);
+    assert.match(
+      await render({ hold, modelValue: null, value: '7' }),
+      / value="7"/,
+    );
+  }
 });

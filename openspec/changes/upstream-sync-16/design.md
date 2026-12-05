@@ -6,7 +6,7 @@ The shared ancestor with the fork is `6d4230ff0`, the last commit of the fifteen
 
 ### D1: Stop after the large upstream feature
 
-The merge stops at `a5a748bd9`, the merge of pull request 1967. The owner has the plan for this stop. The later upstream commits are many, and they include a release. A later sync merges them.
+The merge stops at `a5a748bd9`, the merge of pull request 1967. The lead told the owner of this stop before the work. The later upstream commits are many, and they include a release. A later sync merges them.
 
 ### D2: Keep the two sides of each list conflict
 
@@ -28,20 +28,22 @@ The script `qa-camera-controls.mjs` keeps the QA header of the fork and takes th
 
 The upstream test `radioStations.test.mjs` failed in the first findings run. The component `RadioStations.vue` stops after 4 milliseconds of work and continues with a timer. The test does not wait for that timer. So a slow machine gives a list that is not complete.
 
-The test now holds `performance.now` at one value, so the component does not stop. This code change makes the test fail: the clock moves 5 milliseconds at each read.
+The test now holds `performance.now` at one value, until the part that moves the clock on purpose. So the component does not stop before that part. This code change makes the test fail: the clock moves 5 milliseconds each time that the component reads it.
 
 ### D7: The record of upstream test findings
 
-The command `make findings` wrote the record for this merge. It removed the entries of two test files that still exist, `trafficTiming.test.mjs` and `previewServing.test.mjs`. A live timer depends on the time of a run. So the change puts the two entries back.
+The command `make findings` wrote the record for this merge. It removed the entries of two test files that still exist, `trafficTiming.test.mjs` and `previewServing.test.mjs`. The result for a live timer can change from run to run. So the change puts the two entries back.
 
 ### D8: One backfill test keeps the coverage of the slider
 
-Upstream changed `radioMarkup.test.mjs`. After that, no test covered each branch of the server value in `UiSlider.js`. So the ledger lost it. The change adds one fork test for the server markup.
+Upstream changed `radioMarkup.test.mjs`. After that, one branch of the server value in `UiSlider.js` had no test. So the ledger reported lost coverage. The change adds one fork test for the server markup.
 
 Each code change below makes the test of `slider-markup-001` fail:
 
 - The server value function always gives no value.
 - The server value function gives the model also when the model is null.
+- The server value function gives no value for a model of 0.
+- The directive of a held slider gives no server value.
 
 Purpose at archive time of `slider-markup`: Give the server markup of the range slider the value of its model or of its caller.
 
@@ -53,13 +55,16 @@ The test now gives the two networks one time. This code change makes the test fa
 
 ### D10: One backfill test keeps the ledger of the motion model
 
-The ratchet command reported lost coverage in `motionModel.js` two times. The merge does not change that file. The branches with no coverage are on the same lines as in the run of the fifteenth sync. But the runtime reports a different total count of branches from run to run: 145, 147, 156 and 158. The ledger records a high total. So a low total reads as lost coverage.
+The ratchet command reported lost coverage in `motionModel.js` two times. The merge does not change that file. The branches with no coverage are on the same lines as in the run of the fifteenth sync. But the runtime reports a different total count of branches from run to run. The ledger recorded a high total, so a low total read as lost coverage.
 
-The change does not edit the ledger by hand and does not change the gate. It adds fork tests for the function `synthesizeForwardKinematicsFix`, which had branches with no test. The tests give a margin over the change of the total.
+The change does not edit the ledger by hand and does not change the gate. It adds fork tests for the function `synthesizeForwardKinematicsFix`, which had branches with no test. In the ratchet run, the open branches of the file went from 20 to 10. A later run with a different total can still report lost coverage (known limit `branch-total`).
 
 The code changes of this list each make one of the two tests fail:
 
 - Remove one of the checks of the position, the time, the epoch, the order of the times or the hold flag.
+- Accept a new time before the newest fix.
+- Give no fix for each defined value of the hold flag.
+- Read a new speed or course of zero as absent.
 - Do not read the time of a fix with no epoch.
 - Do not limit a speed to zero or more.
 - Change one of the zero values for an old speed or course.
