@@ -4539,7 +4539,7 @@
     "src/ui/locationControls.test.mjs › [location-presets-008] a choice of the Tampa preset flies to the downtown view"
   ],
   "motion-model-guards-001": [
-    "src/data/motionModel.forkBackfill.test.mjs › [motion-model-guards-001] no forward fix without a position, a time, a later new time or a contact that moves"
+    "src/data/motionModel.forkBackfill.test.mjs › [motion-model-guards-001] gives no forward fix without a position, a time, a usable epoch or a later new time, or for a contact that holds at its report"
   ],
   "motion-model-guards-002": [
     "src/data/motionModel.forkBackfill.test.mjs › [motion-model-guards-002] a forward fix takes the new kinematics, else the old ones, else zero"

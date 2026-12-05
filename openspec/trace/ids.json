@@ -3410,12 +3410,12 @@
     "change": "tampa-preset"
   },
   "motion-model-guards-001": {
-    "hash": "485707359511a9fbb79d19eae3a96285281fa6675734cbd06217a791b522c199",
+    "hash": "3cfec16c7ae11e0eed1e6a493dbef8bdbf216b908eee9b8a524e36693e6c9a1c",
     "since": "2026-12-05",
     "change": "upstream-sync-16"
   },
   "motion-model-guards-002": {
-    "hash": "cf890397584deea069bd88f5c8cb112f62fa9a6898a6afc067d3014298393b17",
+    "hash": "0dcd61b173c9976ae525774fefbc083f0101d2f269496f832d1f30e52732eb40",
     "since": "2026-12-05",
     "change": "upstream-sync-16"
   },

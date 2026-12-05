@@ -4924,7 +4924,7 @@
     "src/data/localGeojsonCore.js": {
       "loaded": true,
       "lines": 18,
-      "branches": 73,
+      "branches": 72,
       "functions": 2,
       "totals": {
         "lines": 2094,
@@ -12098,7 +12098,7 @@
       "functions": 0,
       "totals": {
         "lines": 815,
-        "branches": 330,
+        "branches": 331,
         "functions": 55
       },
       "sha": "ae825f3fd37fa7617feeb79368c20cd116b48994f68d2878d1d2d84f1c977474",
@@ -16973,7 +16973,7 @@
       "functions": 0,
       "totals": {
         "lines": 98,
-        "branches": 32,
+        "branches": 31,
         "functions": 6
       },
       "sha": "029e240e8f32e9b5e76eacad56a5a1d9196322ae05d082e62bf82da61b3d6bda",

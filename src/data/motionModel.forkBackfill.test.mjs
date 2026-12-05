@@ -16,7 +16,7 @@ const fix = (extra = {}) => ({
 });
 const next = (extra = {}) => ({ epochMs: NEXT, ...extra });
 
-test('[motion-model-guards-001] gives no forward fix without a position, a time, a usable epoch or a later new time, or for a contact that holds at its report', () => {
+test('[motion-model-guards-001] gives no forward fix without a position, a time, an epoch or a later new time, or for a held contact', () => {
   assert.ok(synthesizeForwardKinematicsFix(fix(), next()));
   assert.ok(synthesizeForwardKinematicsFix(fix({ staleHolds: false }), next()));
   for (const [newest, ahead] of [
