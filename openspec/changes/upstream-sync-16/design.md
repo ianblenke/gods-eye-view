@@ -45,6 +45,12 @@ Each code change below makes the test of `slider-markup-001` fail:
 
 Purpose at archive time of `slider-markup`: Give the server markup of the range slider the value of its model or of its caller.
 
+### D9: Give one time to two networks in one upstream test
+
+The upstream test of `airQuality/card.test.mjs` about two networks at one site failed in a ratchet run and in 1 of 4 runs of the file alone. The test made the readings of the two networks at two times. The newer reading wins a pollutant. So a clock step of one millisecond changed the answer.
+
+The test now gives the two networks one time. This code change makes the test fail: the second network gets a time one millisecond later. After the correction, 60 runs of the file had no failure.
+
 ## Risks
 
 An upstream change to a shape that a fork layer reads can break the layer while the tests pass. After the merge, a search agent that can only read searched the tree for such faults. It found no confirmed fault at run time. It did not run a browser.

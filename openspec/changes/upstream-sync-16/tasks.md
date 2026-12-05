@@ -6,6 +6,7 @@
 - [x] 1.4 Search the merged tree for faults in the behavior of the fork that no test finds.
 - [x] 1.5 Hold the clock still in the upstream test `radioStations.test.mjs`.
 - [x] 1.6 Write the test of slider-markup-001.
+- [x] 1.7 Give one time to the two networks in the upstream air quality card test.
 
 ## 2. Host evidence
 

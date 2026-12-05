@@ -16,6 +16,7 @@ Upstream has many more commits after that point. Later syncs merge them.
 - Add the new upstream module `src/i18n/shippedLocales.js` to the fork boundary groups `reticulum` and `osh-layer`.
 - Hold the clock still in the upstream test `radioStations.test.mjs`, because it failed on a slow machine.
 - Add the backfill scenario `slider-markup-001`, because upstream changed the only test of one branch.
+- Give one time to the two networks of one upstream test in `airQuality/card.test.mjs`, because a clock step made it fail.
 - Run the adopt command for each upstream file that the merge brings and that has a coverage gap.
 
 ## Capabilities

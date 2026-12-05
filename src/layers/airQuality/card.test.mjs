@@ -422,9 +422,16 @@ test('in the AQI view two networks at one site pool their pollutants into one in
   // The national monitor reports PM2.5 (56); OpenAQ's copy of the site,
   // 10 m away, also reports NO2 at 400 µg/m³ (212 ppb, an index of 122).
   const nearby = { ...CAPE_TOWN, lat: CAPE_TOWN.lat + 0.0001 };
+  // One time for the two networks: the newer reading wins a pollutant, so a
+  // clock tick between the two lists changed the answer.
+  const observedMs = Date.now() - 10 * 60_000;
+  const at = (rows, ms) => rows.map((row) => ({ ...row, observedMs: ms }));
   const { layer } = cardHarness({
-    national: station('national', CAPE_TOWN, { 'PM2.5': 12 }),
-    openaq: station('openaq', nearby, { 'PM2.5': 12, NO2: 400 }),
+    national: at(station('national', CAPE_TOWN, { 'PM2.5': 12 }), observedMs),
+    openaq: at(
+      station('openaq', nearby, { 'PM2.5': 12, NO2: 400 }),
+      observedMs,
+    ),
   });
   await layer.update();
   await flush();
