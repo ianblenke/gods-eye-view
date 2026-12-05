@@ -8,16 +8,16 @@ import { createLocalAdsbEnrichment } from './enrichment.js';
 import { adsbdbProxy } from '../../../server/providers/aircraft/enrichment.js';
 import { createFlightSource } from '../../sources/live/standalone.js';
 
-const turns = async () => {
-  for (let i = 0; i < 6; i += 1)
-    await new Promise((resolve) => setImmediate(resolve));
+const tick = () => new Promise((resolve) => setImmediate(resolve));
+const settle = async () => {
+  for (let i = 0; i < 6; i += 1) await tick();
 };
-
-// A slow machine needs more than a fixed count of turns: the proxy reads and
-// writes its cache file, so each step waits for real input and output.
-const settle = async (done) => {
-  for (let i = 0; i < 400 && !done(); i += 1)
-    await new Promise((resolve) => setTimeout(resolve, 5));
+// The lookup crosses the proxy, a body read and the queue: wait for its
+// outcome, not for a fixed number of ticks, so a slow runner cannot leave a
+// call behind for the next case's fetch.
+const settleUntil = async (done) => {
+  for (let i = 0; i < 1000 && !done(); i += 1) await tick();
+  await settle();
 };
 
 for (const failure of ['503', '429', 'timeout']) {
@@ -56,21 +56,22 @@ for (const failure of ['503', '429', 'timeout']) {
     });
 
     let handler = null;
+    let proxyAnswers = 0;
     adsbdbProxy().configureServer({
       middlewares: { use: (_path, fn) => (handler = fn) },
     });
-    let answered = 0;
     const proxyFetch = async (input) => {
       const url = String(input);
       assert.ok(url.startsWith('/api/adsbdb/'));
       const req = { url: url.slice('/api/adsbdb'.length) };
-      const response = await new Promise((resolve) => {
+      return new Promise((resolve) => {
         let status = 200;
         const res = {
           writeHead(s) {
             status = s;
           },
           end(body) {
+            proxyAnswers += 1;
             resolve(
               new Response(body, {
                 status,
@@ -81,8 +82,6 @@ for (const failure of ['503', '429', 'timeout']) {
         };
         handler(req, res);
       });
-      answered += 1;
-      return response;
     };
     const clock = { now: 100_000 };
     const enrichment = createLocalAdsbEnrichment({
@@ -92,15 +91,13 @@ for (const failure of ['503', '429', 'timeout']) {
     t.after(() => enrichment.destroy());
 
     enrichment.request({ icao: 'abc9f1' });
-    // The queue records the failure after the answer, so wait for the answer and then for the turns of the queue.
-    await settle(() => answered === 1);
-    await turns();
+    await settleUntil(() => proxyAnswers >= 1);
     assert.equal(upstreamCalls, 1);
 
     healthy = true;
     clock.now += ENRICH_RETRY_COOLDOWN_MS + 1;
     enrichment.request({ icao: 'abc9f1' });
-    await settle(() => enrichment.get('abc9f1')?.typeCode === 'B407');
+    await settleUntil(() => enrichment.get('abc9f1')?.typeCode);
     assert.equal(
       upstreamCalls,
       2,

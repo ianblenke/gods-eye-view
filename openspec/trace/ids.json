@@ -3409,6 +3409,16 @@
     "since": "2026-10-11",
     "change": "tampa-preset"
   },
+  "motion-model-guards-001": {
+    "hash": "9c0b80713a6910f110866d2cad35a8c57e95bbb0b5164670b12e7124c9d0b9f7",
+    "since": "2026-12-05",
+    "change": "upstream-sync-16"
+  },
+  "motion-model-guards-002": {
+    "hash": "0dcd61b173c9976ae525774fefbc083f0101d2f269496f832d1f30e52732eb40",
+    "since": "2026-12-05",
+    "change": "upstream-sync-16"
+  },
   "osh-001": {
     "hash": "f03ccb41a7a278d75f8d994cf5005dcc4d6660b42d2d42420c6824c0c4814255",
     "since": "2026-09-17",
@@ -5893,6 +5903,11 @@
     "hash": "17ebc1370a5ef05596ebe112fe231e2c41288672e804a7b752645c09cf93c1ee",
     "since": "2026-10-21",
     "change": "skywatch-thumbnails"
+  },
+  "slider-markup-001": {
+    "hash": "fd2d9471e4ca01f2ef698b223de027cda789725b06082ed68e840be086e9b956",
+    "since": "2026-12-05",
+    "change": "upstream-sync-16"
   },
   "spec-lint-001": {
     "hash": "ec7912f39317f0ce6b8cdce5090db617e1d5779148ff69a574f1218281a1738d",
