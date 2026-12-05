@@ -51,6 +51,22 @@ The upstream test of `airQuality/card.test.mjs` about two networks at one site f
 
 The test now gives the two networks one time. This code change makes the test fail: the second network gets a time one millisecond later. After the correction, 60 runs of the file had no failure.
 
+### D10: One backfill test keeps the ledger of the motion model
+
+The ratchet command reported lost coverage in `motionModel.js` two times. The merge does not change that file. The branches with no coverage are on the same lines as in the run of the fifteenth sync. But the runtime reports a different total count of branches from run to run: 145, 147, 156 and 158. The ledger records a high total. So a low total reads as lost coverage.
+
+The change does not edit the ledger by hand and does not change the gate. It adds fork tests for the function `synthesizeForwardKinematicsFix`, which had branches with no test. The tests give a margin over the change of the total.
+
+The code changes of this list each make one of the two tests fail:
+
+- Remove one of the checks of the position, the time, the epoch, the order of the times or the hold flag.
+- Do not read the time of a fix with no epoch.
+- Do not limit a speed to zero or more.
+- Change one of the zero values for an old speed or course.
+- Do not keep the old speed or course.
+
+Purpose at archive time of `motion-model-guards`: Say when the motion model makes a forward fix, and which speed and course the fix takes.
+
 ## Risks
 
 An upstream change to a shape that a fork layer reads can break the layer while the tests pass. After the merge, a search agent that can only read searched the tree for such faults. It found no confirmed fault at run time. It did not run a browser.

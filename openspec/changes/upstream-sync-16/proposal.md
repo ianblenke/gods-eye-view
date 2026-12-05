@@ -17,6 +17,7 @@ Upstream has many more commits after that point. Later syncs merge them.
 - Hold the clock still in the upstream test `radioStations.test.mjs`, because it failed on a slow machine.
 - Add the backfill scenario `slider-markup-001`, because upstream changed the only test of one branch.
 - Give one time to the two networks of one upstream test in `airQuality/card.test.mjs`, because a clock step made it fail.
+- Add the backfill scenarios `motion-model-guards-001` and `motion-model-guards-002`, because the ratchet command reported lost coverage in `motionModel.js`.
 - Run the adopt command for each upstream file that the merge brings and that has a coverage gap.
 
 ## Capabilities
@@ -24,6 +25,7 @@ Upstream has many more commits after that point. Later syncs merge them.
 ### New Capabilities
 
 - `slider-markup`: the value of the range slider in server markup. It is a backfill.
+- `motion-model-guards`: the forward fix of the motion model. It is a backfill.
 
 ### Modified Capabilities
 
@@ -32,6 +34,8 @@ None.
 ## Impact
 
 Rule 23: the change adds the test file `src/ui/kit/UiSlider.forkBackfill.test.mjs` that the fork writes. It adds the file to `openspec/ownership.json`.
+
+Rule 23: the change also adds the test file `src/data/motionModel.forkBackfill.test.mjs` to the fork and to `openspec/ownership.json`.
 
 Rule 25: the change retires no scenario and writes no scenario again.
 
@@ -44,4 +48,5 @@ The change adds no route and no QA script of the fork.
 - Known limit `osh-overlap`: by the CSS numbers, the open Context column can cover up to 18 pixels of the OSH panel.
 - Known limit `no-browser`: no person and no browser run examined the merged user interface.
 - Known limit `load-timing`: one adopt run failed in the upstream test `nominatimGuardLifecycle.test.mjs`. The test passed three times alone and in the next adopt run. This change does not edit it.
+- Known limit `branch-total`: the total count of branches of a file can change from run to run, so the ledger can report lost coverage for an unchanged file. This change does not repair the gate.
 - Known limit `later-upstream`: upstream has more commits after `a5a748bd9`. Later syncs merge them.

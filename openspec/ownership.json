@@ -175,6 +175,7 @@
     "src/director/document.forkBackfill.test.mjs",
     "src/testSupport/fakeGlobePort.forkBackfill.test.mjs",
     "src/ui/kit/UiSlider.forkBackfill.test.mjs",
+    "src/data/motionModel.forkBackfill.test.mjs",
     "src/layers/ghostMaps/records.forkBackfill.test.mjs",
     "src/layers/perimeters/cards.forkBackfill.test.mjs",
     "src/ui/contextActions.forkBackfill.test.mjs",
