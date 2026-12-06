@@ -1,61 +1,16 @@
 {
   "version": 1,
   "files": {
-    "src/ui/bhoteKoshiPanelView.test.mjs": [
-      "GATES-TEST-LEAK"
-    ],
-    "src/ui/views/panels/DrawSwatches.test.mjs": [
-      "GATES-TEST-LEAK"
-    ],
     "server/providers/common/textChatServer.test.mjs": [
-      "GATES-TEST-LEAK"
-    ],
-    "src/sdr/controller.test.mjs": [
-      "GATES-TEST-LEAK"
-    ],
-    "src/app/openingIntro.test.mjs": [
-      "GATES-TEST-LEAK"
-    ],
-    "src/hudSummaryGate.test.mjs": [
-      "GATES-TEST-LEAK"
-    ],
-    "src/render/cesium/commandDrag.test.mjs": [
-      "GATES-TEST-LEAK"
-    ],
-    "src/ui/aircraftCardModel.test.mjs": [
-      "GATES-TEST-LEAK"
-    ],
-    "src/ui/views/cardWeatherSignal.test.mjs": [
-      "GATES-TEST-LEAK"
-    ],
-    "src/ui/views/roadFraming.test.mjs": [
-      "GATES-TEST-LEAK"
-    ],
-    "src/data/cctvExplicitPickEndsOpening.test.mjs": [
-      "GATES-TEST-LEAK"
-    ],
-    "src/layers/recentImagery/source.test.mjs": [
-      "GATES-TEST-LEAK"
-    ],
-    "src/ui/cctvPickerOpening.test.mjs": [
-      "GATES-TEST-LEAK"
-    ],
-    "src/ui/contextCardFrame.test.mjs": [
-      "GATES-TEST-LEAK"
-    ],
-    "src/ui/livePanel.test.mjs": [
-      "GATES-TEST-LEAK"
-    ],
-    "src/ui/pageRootClasses.test.mjs": [
-      "GATES-TEST-LEAK"
-    ],
-    "src/ui/stationPanel.test.mjs": [
       "GATES-TEST-LEAK"
     ],
     "src/annotations/screenAnnotationRenderer.test.mjs": [
       "GATES-TEST-LEAK"
     ],
     "src/app/embedTerrainTakeover.test.mjs": [
+      "GATES-TEST-LEAK"
+    ],
+    "src/app/openingIntro.test.mjs": [
       "GATES-TEST-LEAK"
     ],
     "src/app/scene.test.mjs": [
@@ -67,10 +22,19 @@
     "src/cockpitSignalFocus.test.mjs": [
       "GATES-TEST-LEAK"
     ],
+    "src/contextTabKeyboard.test.mjs": [
+      "GATES-TEST-LEAK"
+    ],
     "src/data/aisLiveVessels.test.mjs": [
       "GATES-TEST-LEAK"
     ],
-    "src/data/bhoteKoshiPanelView.test.mjs": [
+    "src/data/cctv.test.mjs": [
+      "GATES-TEST-LEAK"
+    ],
+    "src/data/cctvExplicitPickEndsOpening.test.mjs": [
+      "GATES-TEST-LEAK"
+    ],
+    "src/data/cctvSceneQuiet.test.mjs": [
       "GATES-TEST-LEAK"
     ],
     "src/data/firmsHorizonCull.test.mjs": [
@@ -85,6 +49,9 @@
     "src/data/satelliteClass.test.mjs": [
       "GATES-TEST-LEAK"
     ],
+    "src/data/tr3bRegistry.test.mjs": [
+      "GATES-TEST-LEAK"
+    ],
     "src/data/trackedModelForm.test.mjs": [
       "GATES-TEST-LEAK"
     ],
@@ -92,6 +59,9 @@
       "GATES-TEST-LEAK"
     ],
     "src/firstRunLauncherView.test.mjs": [
+      "GATES-TEST-LEAK"
+    ],
+    "src/hudSummaryGate.test.mjs": [
       "GATES-TEST-LEAK"
     ],
     "src/layers/awareness/directionOverlay.test.mjs": [
@@ -107,6 +77,9 @@
       "GATES-TEST-LEAK"
     ],
     "src/layers/launches/replayOverlay.test.mjs": [
+      "GATES-TEST-LEAK"
+    ],
+    "src/layers/recentImagery/source.test.mjs": [
       "GATES-TEST-LEAK"
     ],
     "src/layers/satellites/cockpitSubject.test.mjs": [
@@ -133,7 +106,13 @@
     "src/overlays/worldOverlayActionsView.test.mjs": [
       "GATES-TEST-LEAK"
     ],
+    "src/render/cesium/commandDrag.test.mjs": [
+      "GATES-TEST-LEAK"
+    ],
     "src/render/cesium/input.test.mjs": [
+      "GATES-TEST-LEAK"
+    ],
+    "src/rightRailLayout.test.mjs": [
       "GATES-TEST-LEAK"
     ],
     "src/scenes/dataPacks/presentationView.test.mjs": [
@@ -146,6 +125,9 @@
       "GATES-TEST-LEAK"
     ],
     "src/scenes/sharingDialogs.test.mjs": [
+      "GATES-TEST-LEAK"
+    ],
+    "src/sdr/controller.test.mjs": [
       "GATES-TEST-LEAK"
     ],
     "src/stories/boot.test.mjs": [
@@ -166,22 +148,58 @@
     "src/streetLevelReplacement.test.mjs": [
       "GATES-TEST-LEAK"
     ],
-    "src/textChatServer.test.mjs": [
-      "GATES-TEST-LEAK"
-    ],
     "src/tooling/previewServing.test.mjs": [
       "GATES-TEST-LEAK"
     ],
     "src/tooling/transitQa.test.mjs": [
       "GATES-TEST-LEAK"
     ],
-    "src/ui/awarenessPanel.test.mjs": [
+    "src/ui/aircraftCardModel.test.mjs": [
+      "GATES-TEST-LEAK"
+    ],
+    "src/ui/aircraftModelHeroCallouts.test.mjs": [
+      "GATES-TEST-LEAK"
+    ],
+    "src/ui/airportLinks.test.mjs": [
+      "GATES-TEST-LEAK"
+    ],
+    "src/ui/altitudeGraph.test.mjs": [
+      "GATES-TEST-LEAK"
+    ],
+    "src/ui/bhoteKoshiPanelView.test.mjs": [
+      "GATES-TEST-LEAK"
+    ],
+    "src/ui/cameraCredit.test.mjs": [
+      "GATES-TEST-LEAK"
+    ],
+    "src/ui/cameraList.test.mjs": [
+      "GATES-TEST-LEAK"
+    ],
+    "src/ui/cardFocus.test.mjs": [
+      "GATES-TEST-LEAK"
+    ],
+    "src/ui/cardHistory.test.mjs": [
+      "GATES-TEST-LEAK"
+    ],
+    "src/ui/cardMap.test.mjs": [
+      "GATES-TEST-LEAK"
+    ],
+    "src/ui/cctvFrameTime.test.mjs": [
       "GATES-TEST-LEAK"
     ],
     "src/ui/cctvPanel.test.mjs": [
       "GATES-TEST-LEAK"
     ],
-    "src/ui/cctvPicker.test.mjs": [
+    "src/ui/cctvPickerOpening.test.mjs": [
+      "GATES-TEST-LEAK"
+    ],
+    "src/ui/cctvStreamPreview.test.mjs": [
+      "GATES-TEST-LEAK"
+    ],
+    "src/ui/cityFilterChips.test.mjs": [
+      "GATES-TEST-LEAK"
+    ],
+    "src/ui/closeUpMap.test.mjs": [
       "GATES-TEST-LEAK"
     ],
     "src/ui/cockpitBridge.test.mjs": [
@@ -220,7 +238,19 @@
     "src/ui/commandDock.test.mjs": [
       "GATES-TEST-LEAK"
     ],
+    "src/ui/contextCardFrame.test.mjs": [
+      "GATES-TEST-LEAK"
+    ],
+    "src/ui/contextDockLayout.test.mjs": [
+      "GATES-TEST-LEAK"
+    ],
+    "src/ui/contextLists.test.mjs": [
+      "GATES-TEST-LEAK"
+    ],
     "src/ui/contextPanel.test.mjs": [
+      "GATES-TEST-LEAK"
+    ],
+    "src/ui/contextRadioSheet.test.mjs": [
       "GATES-TEST-LEAK"
     ],
     "src/ui/creditLineHeight.test.mjs": [
@@ -235,6 +265,18 @@
     "src/ui/displayPanelActions.test.mjs": [
       "GATES-TEST-LEAK"
     ],
+    "src/ui/dockedCamera.test.mjs": [
+      "GATES-TEST-LEAK"
+    ],
+    "src/ui/entityContextBridge.test.mjs": [
+      "GATES-TEST-LEAK"
+    ],
+    "src/ui/entityHeroSize.test.mjs": [
+      "GATES-TEST-LEAK"
+    ],
+    "src/ui/entityPreviewDock.test.mjs": [
+      "GATES-TEST-LEAK"
+    ],
     "src/ui/frameRateView.test.mjs": [
       "GATES-TEST-LEAK"
     ],
@@ -247,6 +289,12 @@
     "src/ui/imagerySplitView.test.mjs": [
       "GATES-TEST-LEAK"
     ],
+    "src/ui/itemCharts.test.mjs": [
+      "GATES-TEST-LEAK"
+    ],
+    "src/ui/kit/ContextListCard.test.mjs": [
+      "GATES-TEST-LEAK"
+    ],
     "src/ui/layerFinder.test.mjs": [
       "GATES-TEST-LEAK"
     ],
@@ -256,10 +304,19 @@
     "src/ui/layerPanel/layerRows.test.mjs": [
       "GATES-TEST-LEAK"
     ],
+    "src/ui/livePanel.test.mjs": [
+      "GATES-TEST-LEAK"
+    ],
+    "src/ui/localConditionsCredit.test.mjs": [
+      "GATES-TEST-LEAK"
+    ],
     "src/ui/localePickerView.test.mjs": [
       "GATES-TEST-LEAK"
     ],
     "src/ui/missionPanels.test.mjs": [
+      "GATES-TEST-LEAK"
+    ],
+    "src/ui/nearbyMissions.test.mjs": [
       "GATES-TEST-LEAK"
     ],
     "src/ui/newsPanel.test.mjs": [
@@ -268,16 +325,28 @@
     "src/ui/omnibarGuide.test.mjs": [
       "GATES-TEST-LEAK"
     ],
+    "src/ui/pageRootClasses.test.mjs": [
+      "GATES-TEST-LEAK"
+    ],
     "src/ui/panelChromeButtons.test.mjs": [
+      "GATES-TEST-LEAK"
+    ],
+    "src/ui/placeCard.test.mjs": [
       "GATES-TEST-LEAK"
     ],
     "src/ui/providerSettings.test.mjs": [
       "GATES-TEST-LEAK"
     ],
-    "src/ui/radioPanel.test.mjs": [
+    "src/ui/radioContext.test.mjs": [
       "GATES-TEST-LEAK"
     ],
-    "src/ui/radioPanelActions.test.mjs": [
+    "src/ui/radioFold.test.mjs": [
+      "GATES-TEST-LEAK"
+    ],
+    "src/ui/radioFoldActions.test.mjs": [
+      "GATES-TEST-LEAK"
+    ],
+    "src/ui/radioSource.test.mjs": [
       "GATES-TEST-LEAK"
     ],
     "src/ui/radioTuner.test.mjs": [
@@ -290,6 +359,9 @@
       "GATES-TEST-LEAK"
     ],
     "src/ui/railEdgeScroll.test.mjs": [
+      "GATES-TEST-LEAK"
+    ],
+    "src/ui/railScrollers.test.mjs": [
       "GATES-TEST-LEAK"
     ],
     "src/ui/recentImagery.test.mjs": [
@@ -307,7 +379,19 @@
     "src/ui/sdrCardActions.test.mjs": [
       "GATES-TEST-LEAK"
     ],
+    "src/ui/shellEntityLookup.test.mjs": [
+      "GATES-TEST-LEAK"
+    ],
+    "src/ui/spotHazards.test.mjs": [
+      "GATES-TEST-LEAK"
+    ],
+    "src/ui/stationPanel.test.mjs": [
+      "GATES-TEST-LEAK"
+    ],
     "src/ui/statusChipsView.test.mjs": [
+      "GATES-TEST-LEAK"
+    ],
+    "src/ui/stores/pinned.test.mjs": [
       "GATES-TEST-LEAK"
     ],
     "src/ui/storiesCredit.test.mjs": [
@@ -316,13 +400,31 @@
     "src/ui/storiesView.test.mjs": [
       "GATES-TEST-LEAK"
     ],
+    "src/ui/streetLevelCard.test.mjs": [
+      "GATES-TEST-LEAK"
+    ],
     "src/ui/streetLevelControls.test.mjs": [
+      "GATES-TEST-LEAK"
+    ],
+    "src/ui/streetPhotoCredit.test.mjs": [
+      "GATES-TEST-LEAK"
+    ],
+    "src/ui/streetViewHero.test.mjs": [
       "GATES-TEST-LEAK"
     ],
     "src/ui/styleParameters.test.mjs": [
       "GATES-TEST-LEAK"
     ],
+    "src/ui/styles/listCardDetail.test.mjs": [
+      "GATES-TEST-LEAK"
+    ],
+    "src/ui/tileWrap.test.mjs": [
+      "GATES-TEST-LEAK"
+    ],
     "src/ui/toastView.test.mjs": [
+      "GATES-TEST-LEAK"
+    ],
+    "src/ui/views/cardWeatherSignal.test.mjs": [
       "GATES-TEST-LEAK"
     ],
     "src/ui/views/intelHudView.test.mjs": [
@@ -337,6 +439,9 @@
     "src/ui/views/panels/DrawMarkList.test.mjs": [
       "GATES-TEST-LEAK"
     ],
+    "src/ui/views/panels/DrawSwatches.test.mjs": [
+      "GATES-TEST-LEAK"
+    ],
     "src/ui/views/panels/GeoImport.test.mjs": [
       "GATES-TEST-LEAK"
     ],
@@ -344,6 +449,9 @@
       "GATES-TEST-LEAK"
     ],
     "src/ui/views/panels/WorldTimeline.test.mjs": [
+      "GATES-TEST-LEAK"
+    ],
+    "src/ui/views/roadFraming.test.mjs": [
       "GATES-TEST-LEAK"
     ],
     "src/ui/weatherPanel.test.mjs": [
@@ -392,15 +500,6 @@
       "GATES-TEST-LEAK"
     ],
     "src/voice/voiceControlView.test.mjs": [
-      "GATES-TEST-LEAK"
-    ],
-    "src/data/tr3bRegistry.test.mjs": [
-      "GATES-TEST-LEAK"
-    ],
-    "src/ui/cctvFrameTime.test.mjs": [
-      "GATES-TEST-LEAK"
-    ],
-    "src/ui/shellEntityLookup.test.mjs": [
       "GATES-TEST-LEAK"
     ]
   }
